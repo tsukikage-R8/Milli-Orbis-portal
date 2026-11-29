@@ -1,40 +1,13 @@
 {
-  "updatedAt": "2026-11-29T12:43:37.285Z",
+  "updatedAt": "2026-11-29T22:18:34.790Z",
   "streams": [
     {
-      "id": "cWd96-zgg04",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【 雑談 】最近の振り返りと、誕生日グッズにサイン入れ♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/cWd96-zgg04/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T11:03:13Z",
-      "status": "live"
-    },
-    {
-      "id": "9y8AwmTDTFQ",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "title": "【歌枠】リクエストタイム多めかも🎶【音ノ瀬らこ /ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/9y8AwmTDTFQ/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T11:31:21Z",
-      "status": "live"
-    },
-    {
-      "id": "oHbby6pyjdk",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "title": "【#ののとノクターン】第3回のゲストはミセカイ様！┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/oHbby6pyjdk/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T12:00:40Z",
-      "status": "live"
-    },
-    {
-      "id": "9GaLPKl-ono",
+      "id": "jf3PjID7JpE",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
-      "title": "【#にじぷかぬふ誕生日2026】カウントダウン！一緒に迎えるぞ！",
-      "thumb": "https://i.ytimg.com/vi/9GaLPKl-ono/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T14:00:00Z",
+      "title": "【#にじぷかぬふ誕生日2026】お披露目＆告知あり！✨浮かれぬふです！",
+      "thumb": "https://i.ytimg.com/vi/jf3PjID7JpE/hqdefault.jpg",
+      "scheduledStartTime": "2026-11-30T11:00:00Z",
       "status": "upcoming"
     },
     {
@@ -139,13 +112,33 @@
   ],
   "videos": [
     {
+      "id": "9GaLPKl-ono",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【#にじぷかぬふ誕生日2026】カウントダウン！一緒に迎えるぞ！😊",
+      "thumb": "https://i.ytimg.com/vi/9GaLPKl-ono/hqdefault.jpg",
+      "publishedAt": "2026-11-29T17:43:22Z",
+      "live": false
+    },
+    {
+      "id": "YXYmwhleB04",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 APEX 】ゆるりとキャラ練習！【 ゆらぎゆら/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/YXYmwhleB04/hqdefault.jpg",
+      "publishedAt": "2026-11-29T16:45:28Z",
+      "live": false
+    },
+    {
       "id": "oHbby6pyjdk",
       "memberId": "nono",
       "member": "音ノ乃のの",
       "channelTitle": "音ノ乃のの / NononoNono",
       "title": "【#ののとノクターン】第3回のゲストはミセカイ様！┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/oHbby6pyjdk/hqdefault.jpg?v=6b0c054a",
-      "publishedAt": "2026-11-29T12:00:40Z",
+      "thumb": "https://i.ytimg.com/vi/oHbby6pyjdk/hqdefault.jpg",
+      "publishedAt": "2026-11-29T13:59:00Z",
       "live": false
     },
     {
@@ -154,8 +147,18 @@
       "member": "音ノ瀬らこ",
       "channelTitle": "音ノ瀬らこ / Otonose Raco",
       "title": "【歌枠】リクエストタイム多めかも🎶【音ノ瀬らこ /ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/9y8AwmTDTFQ/hqdefault.jpg?v=6b0c08a2",
-      "publishedAt": "2026-11-29T11:31:21Z",
+      "thumb": "https://i.ytimg.com/vi/9y8AwmTDTFQ/hqdefault.jpg",
+      "publishedAt": "2026-11-29T13:58:23Z",
+      "live": false
+    },
+    {
+      "id": "jf3PjID7JpE",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【#にじぷかぬふ誕生日2026】お披露目＆告知あり！✨浮かれぬふです！",
+      "thumb": "https://i.ytimg.com/vi/jf3PjID7JpE/hqdefault.jpg?v=6b0c2cdd",
+      "publishedAt": "2026-11-29T13:47:07Z",
       "live": false
     },
     {
@@ -164,19 +167,9 @@
       "member": "ゆらぎゆら",
       "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
       "title": "【 雑談 】最近の振り返りと、誕生日グッズにサイン入れ♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/cWd96-zgg04/hqdefault.jpg?v=6b09501c",
-      "publishedAt": "2026-11-29T11:03:13Z",
+      "thumb": "https://i.ytimg.com/vi/cWd96-zgg04/hqdefault.jpg",
+      "publishedAt": "2026-11-29T13:08:57Z",
       "live": true
-    },
-    {
-      "id": "YXYmwhleB04",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 APEX 】ゆるりとキャラ練習！【 ゆらぎゆら/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/YXYmwhleB04/hqdefault.jpg?v=6b0bdfb1",
-      "publishedAt": "2026-11-29T10:14:15Z",
-      "live": false
     },
     {
       "id": "xugbPnmvuf8",
@@ -417,55 +410,7 @@
       "thumb": "https://i.ytimg.com/vi/3TaRTsiJKDM/hqdefault.jpg",
       "publishedAt": "2026-11-26T23:45:48Z",
       "live": false
-    },
-    {
-      "id": "AInQgd85za4",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】登録者47万人耐久‼️【音ノ瀬らこ /ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/AInQgd85za4/hqdefault.jpg",
-      "publishedAt": "2026-11-26T15:28:06Z",
-      "live": false
-    },
-    {
-      "id": "aQ5MJqDX2zo",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【歌枠】一時間だけ歌う！！リクエストOK！！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/aQ5MJqDX2zo/hqdefault.jpg",
-      "publishedAt": "2026-11-26T11:14:27Z",
-      "live": false
     }
   ],
-  "live": [
-    {
-      "id": "cWd96-zgg04",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【 雑談 】最近の振り返りと、誕生日グッズにサイン入れ♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/cWd96-zgg04/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T11:03:13Z",
-      "status": "live"
-    },
-    {
-      "id": "9y8AwmTDTFQ",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "title": "【歌枠】リクエストタイム多めかも🎶【音ノ瀬らこ /ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/9y8AwmTDTFQ/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T11:31:21Z",
-      "status": "live"
-    },
-    {
-      "id": "oHbby6pyjdk",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "title": "【#ののとノクターン】第3回のゲストはミセカイ様！┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/oHbby6pyjdk/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T12:00:40Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }
