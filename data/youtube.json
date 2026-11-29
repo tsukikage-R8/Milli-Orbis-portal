@@ -1,41 +1,32 @@
 {
-  "updatedAt": "2026-11-29T00:51:15.465Z",
+  "updatedAt": "2026-11-29T12:43:37.285Z",
   "streams": [
-    {
-      "id": "ajFu5VLHpBg",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【 NTE 】 大絶賛と噂の最新ストーリー！第9章「再会の虚数解」Ver.1.5【 ゆらぎゆら / ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/ajFu5VLHpBg/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T03:00:00Z",
-      "status": "upcoming"
-    },
-    {
-      "id": "EWkwqV4SYrk",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "title": "〖 ゼルダの伝説 時のオカリナ 〗おいおいどうなっちまったんだこの世界は#4〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/EWkwqV4SYrk/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T04:00:00Z",
-      "status": "upcoming"
-    },
     {
       "id": "cWd96-zgg04",
       "memberId": "yura",
       "member": "ゆらぎゆら",
       "title": "【 雑談 】最近の振り返りと、誕生日グッズにサイン入れ♪【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/cWd96-zgg04/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T11:00:00Z",
-      "status": "upcoming"
+      "scheduledStartTime": "2026-11-29T11:03:13Z",
+      "status": "live"
     },
     {
-      "id": "TAKa1F9qzRs",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【雑談＋歌】まほろのおやすみラジオ #1【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/TAKa1F9qzRs/hqdefault.jpg",
-      "scheduledStartTime": "2026-11-29T13:00:00Z",
-      "status": "upcoming"
+      "id": "9y8AwmTDTFQ",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "title": "【歌枠】リクエストタイム多めかも🎶【音ノ瀬らこ /ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/9y8AwmTDTFQ/hqdefault.jpg",
+      "scheduledStartTime": "2026-11-29T11:31:21Z",
+      "status": "live"
+    },
+    {
+      "id": "oHbby6pyjdk",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "title": "【#ののとノクターン】第3回のゲストはミセカイ様！┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/oHbby6pyjdk/hqdefault.jpg",
+      "scheduledStartTime": "2026-11-29T12:00:40Z",
+      "status": "live"
     },
     {
       "id": "9GaLPKl-ono",
@@ -92,12 +83,30 @@
       "status": "upcoming"
     },
     {
+      "id": "mZl7QBu4ZlM",
+      "memberId": "koma",
+      "member": "小廻こま",
+      "title": "【告知】🪄ファンタジー異世界コレクション販売中！",
+      "thumb": "https://i.ytimg.com/vi/mZl7QBu4ZlM/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-21T13:30:00Z",
+      "status": "upcoming"
+    },
+    {
       "id": "gjos7ccWkac",
       "memberId": "nono",
       "member": "音ノ乃のの",
       "title": "【📢お知らせ】音ノ乃のの×タイクレコラボレーション！🤍",
       "thumb": "https://i.ytimg.com/vi/gjos7ccWkac/hqdefault.jpg",
       "scheduledStartTime": "2026-12-31T14:59:00Z",
+      "status": "upcoming"
+    },
+    {
+      "id": "wi3Lp_BsT3M",
+      "memberId": "koma",
+      "member": "小廻こま",
+      "title": "‧₊˚✦ ミリプロ 公式VISAカード誕生 ✦˚₊‧",
+      "thumb": "https://i.ytimg.com/vi/wi3Lp_BsT3M/hqdefault.jpg",
+      "scheduledStartTime": "2027-01-01T13:30:00Z",
       "status": "upcoming"
     },
     {
@@ -130,13 +139,113 @@
   ],
   "videos": [
     {
+      "id": "oHbby6pyjdk",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "【#ののとノクターン】第3回のゲストはミセカイ様！┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/oHbby6pyjdk/hqdefault.jpg?v=6b0c054a",
+      "publishedAt": "2026-11-29T12:00:40Z",
+      "live": false
+    },
+    {
+      "id": "9y8AwmTDTFQ",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【歌枠】リクエストタイム多めかも🎶【音ノ瀬らこ /ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/9y8AwmTDTFQ/hqdefault.jpg?v=6b0c08a2",
+      "publishedAt": "2026-11-29T11:31:21Z",
+      "live": false
+    },
+    {
+      "id": "cWd96-zgg04",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 雑談 】最近の振り返りと、誕生日グッズにサイン入れ♪【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/cWd96-zgg04/hqdefault.jpg?v=6b09501c",
+      "publishedAt": "2026-11-29T11:03:13Z",
+      "live": true
+    },
+    {
+      "id": "YXYmwhleB04",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 APEX 】ゆるりとキャラ練習！【 ゆらぎゆら/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/YXYmwhleB04/hqdefault.jpg?v=6b0bdfb1",
+      "publishedAt": "2026-11-29T10:14:15Z",
+      "live": false
+    },
+    {
+      "id": "xugbPnmvuf8",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】真のスナイパーは誰だ！罰ゲーム鬼ごっこをしたらまさかの結果にｗｗｗ",
+      "thumb": "https://i.ytimg.com/vi/xugbPnmvuf8/hqdefault.jpg",
+      "publishedAt": "2026-11-29T10:00:06Z",
+      "live": false
+    },
+    {
       "id": "EWkwqV4SYrk",
       "memberId": "tsukuri",
       "member": "眠雲ツクリ",
       "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
       "title": "〖 ゼルダの伝説 時のオカリナ 〗おいおいどうなっちまったんだこの世界は#4〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/EWkwqV4SYrk/hqdefault.jpg?v=6b0b0fd8",
-      "publishedAt": "2026-11-28T17:31:02Z",
+      "thumb": "https://i.ytimg.com/vi/EWkwqV4SYrk/hqdefault.jpg",
+      "publishedAt": "2026-11-29T09:17:30Z",
+      "live": false
+    },
+    {
+      "id": "pVBax348dks",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【読めたらすごい！？】漢字のみの歌詞で曲を当てろ！【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/pVBax348dks/hqdefault.jpg",
+      "publishedAt": "2026-11-29T09:01:29Z",
+      "live": false
+    },
+    {
+      "id": "1YJdSJ_HQnA",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "リズムに合わせて攻撃！目隠しガード対決！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/1YJdSJ_HQnA/hqdefault.jpg",
+      "publishedAt": "2026-11-29T09:00:32Z",
+      "live": false
+    },
+    {
+      "id": "X62oJ88B3lY",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "14年前と今の歌声を比べてみた！【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/X62oJ88B3lY/hqdefault.jpg",
+      "publishedAt": "2026-11-29T09:00:16Z",
+      "live": false
+    },
+    {
+      "id": "M9haEEmdfug",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "週末の宿題、やらなきゃいけない作業、溜まってる人、強制集合。【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/M9haEEmdfug/hqdefault.jpg",
+      "publishedAt": "2026-11-29T08:22:16Z",
+      "live": false
+    },
+    {
+      "id": "ajFu5VLHpBg",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 NTE 】 大絶賛と噂の最新ストーリー！第9章「再会の虚数解」Ver.1.5【 ゆらぎゆら / ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/ajFu5VLHpBg/hqdefault.jpg",
+      "publishedAt": "2026-11-29T07:41:18Z",
       "live": false
     },
     {
@@ -240,26 +349,6 @@
       "live": false
     },
     {
-      "id": "ajFu5VLHpBg",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 NTE 】 大絶賛と噂の最新ストーリー！第9章「再会の虚数解」Ver.1.5【 ゆらぎゆら / ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/ajFu5VLHpBg/hqdefault.jpg?v=6b096258",
-      "publishedAt": "2026-11-27T10:58:30Z",
-      "live": false
-    },
-    {
-      "id": "cWd96-zgg04",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 雑談 】最近の振り返りと、誕生日グッズにサイン入れ♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/cWd96-zgg04/hqdefault.jpg?v=6b09501c",
-      "publishedAt": "2026-11-27T09:40:42Z",
-      "live": true
-    },
-    {
       "id": "WYrs1SDEhQk",
       "memberId": "aoi",
       "member": "海琳あおい",
@@ -330,16 +419,6 @@
       "live": false
     },
     {
-      "id": "DibA3dcHrYc",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 NTE 】 番外編！「あの日の私たちへ」ネコトリ！！！！やるぞ！！！！！！！【 ゆらぎゆら / ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/DibA3dcHrYc/hqdefault.jpg",
-      "publishedAt": "2026-11-26T17:00:58Z",
-      "live": false
-    },
-    {
       "id": "AInQgd85za4",
       "memberId": "raco",
       "member": "音ノ瀬らこ",
@@ -358,77 +437,35 @@
       "thumb": "https://i.ytimg.com/vi/aQ5MJqDX2zo/hqdefault.jpg",
       "publishedAt": "2026-11-26T11:14:27Z",
       "live": false
-    },
-    {
-      "id": "HfJ2u2J6W1A",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【小廻こま と】1文字で何の曲か当てろゲーム！【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/HfJ2u2J6W1A/hqdefault.jpg",
-      "publishedAt": "2026-11-26T09:00:38Z",
-      "live": false
-    },
-    {
-      "id": "kyUFG7Psf1A",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【アニメ】NET CHOOSE SHOW #ミリプロ #anime",
-      "thumb": "https://i.ytimg.com/vi/kyUFG7Psf1A/hqdefault.jpg",
-      "publishedAt": "2026-11-26T09:00:01Z",
-      "live": false
-    },
-    {
-      "id": "3aS-CpvGl8E",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【いんぐりっしゅ難しい】『FOCUS』歌ってみた 【#海琳あおい /ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/3aS-CpvGl8E/hqdefault.jpg",
-      "publishedAt": "2026-11-25T09:01:28Z",
-      "live": false
-    },
-    {
-      "id": "91FF306eTqI",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】誰もいない！？絶対に終わらない水中かくれんぼ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/91FF306eTqI/hqdefault.jpg",
-      "publishedAt": "2026-11-25T09:00:30Z",
-      "live": false
-    },
-    {
-      "id": "Dy0dnm9r6lU",
-      "memberId": "koma",
-      "member": "小廻こま",
-      "channelTitle": "小廻こま / Komawari Koma",
-      "title": "【音ノ瀬らこと】1文字目で何の曲か当てろ！【小廻こま/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Dy0dnm9r6lU/hqdefault.jpg",
-      "publishedAt": "2026-11-25T09:00:22Z",
-      "live": false
-    },
-    {
-      "id": "Ys4J9Z40Y_4",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "二日酔いVTuberのリアル",
-      "thumb": "https://i.ytimg.com/vi/Ys4J9Z40Y_4/hqdefault.jpg",
-      "publishedAt": "2026-11-25T09:00:07Z",
-      "live": false
-    },
-    {
-      "id": "FtXr-g454HU",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【Apex Legends】お昼のソロランク頑張るぞ～～！！！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/FtXr-g454HU/hqdefault.jpg",
-      "publishedAt": "2026-11-25T06:06:46Z",
-      "live": false
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "cWd96-zgg04",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【 雑談 】最近の振り返りと、誕生日グッズにサイン入れ♪【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/cWd96-zgg04/hqdefault.jpg",
+      "scheduledStartTime": "2026-11-29T11:03:13Z",
+      "status": "live"
+    },
+    {
+      "id": "9y8AwmTDTFQ",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "title": "【歌枠】リクエストタイム多めかも🎶【音ノ瀬らこ /ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/9y8AwmTDTFQ/hqdefault.jpg",
+      "scheduledStartTime": "2026-11-29T11:31:21Z",
+      "status": "live"
+    },
+    {
+      "id": "oHbby6pyjdk",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "title": "【#ののとノクターン】第3回のゲストはミセカイ様！┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/oHbby6pyjdk/hqdefault.jpg",
+      "scheduledStartTime": "2026-11-29T12:00:40Z",
+      "status": "live"
+    }
+  ]
 }
