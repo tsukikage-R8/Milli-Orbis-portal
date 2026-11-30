@@ -542,8 +542,8 @@ window.KARAOKE_SHAZAM = {
   },
   "_LPhVs1jP6I": {
     "status": "error",
-    "attempts": 2,
-    "attemptedAt": "2026-11-29T23:00:49.898298+00:00",
+    "attempts": 3,
+    "attemptedAt": "2026-11-30T05:27:07.983391+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 522: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 403: Forbidden / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> /"
   },
   "6Rf-D8KntDM": {
@@ -595,9 +595,9 @@ window.KARAOKE_SHAZAM = {
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 522: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 403: Forbidden / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> /"
   },
   "DmS-DyRfP8s": {
-    "status": "error",
-    "attempts": 4,
-    "attemptedAt": "2026-11-29T23:00:21.837775+00:00",
+    "status": "skip",
+    "attempts": 5,
+    "attemptedAt": "2026-11-30T05:26:39.246503+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 522: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 403: Forbidden / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> /"
   },
   "TLNp-TOBy7U": {
@@ -620,8 +620,8 @@ window.KARAOKE_SHAZAM = {
   },
   "9y8AwmTDTFQ": {
     "status": "error",
-    "attempts": 3,
-    "attemptedAt": "2026-11-29T22:59:54.234847+00:00",
+    "attempts": 4,
+    "attemptedAt": "2026-11-30T05:26:10.668817+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 522: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 403: Forbidden / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> /"
   }
 };
