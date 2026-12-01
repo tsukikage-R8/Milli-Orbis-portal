@@ -536,8 +536,8 @@ window.KARAOKE_SHAZAM = {
   },
   "YR3-NjMBTDI": {
     "status": "error",
-    "attempts": 3,
-    "attemptedAt": "2026-12-01T05:34:25.645411+00:00",
+    "attempts": 4,
+    "attemptedAt": "2026-12-01T13:16:28.971716+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 522: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 403: Forbidden / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> /"
   },
   "_LPhVs1jP6I": {
@@ -548,14 +548,14 @@ window.KARAOKE_SHAZAM = {
   },
   "6Rf-D8KntDM": {
     "status": "error",
-    "attempts": 1,
-    "attemptedAt": "2026-12-01T05:33:28.016087+00:00",
+    "attempts": 2,
+    "attemptedAt": "2026-12-01T13:15:33.019352+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 522: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 403: Forbidden / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> /"
   },
   "Gsb_F_eqvic": {
     "status": "error",
-    "attempts": 1,
-    "attemptedAt": "2026-12-01T05:33:56.833523+00:00",
+    "attempts": 2,
+    "attemptedAt": "2026-12-01T13:16:01.103966+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 522: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 403: Forbidden / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> /"
   },
   "td5z0ck7Ihg": {
