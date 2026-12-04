@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-03T17:34:13.893Z",
+  "updatedAt": "2026-12-04T10:01:15.436Z",
   "streams": [
+    {
+      "id": "en0uqeqsaeo",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 司書のお仕事：魔導図書館を片付けろ！ 】3072冊？余裕。⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/en0uqeqsaeo/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-04T10:00:14Z",
+      "status": "live"
+    },
     {
       "id": "GS1Wp0TDkEc",
       "memberId": "akubi",
@@ -84,6 +93,46 @@
     }
   ],
   "videos": [
+    {
+      "id": "en0uqeqsaeo",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 司書のお仕事：魔導図書館を片付けろ！ 】3072冊？余裕。⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/en0uqeqsaeo/hqdefault.jpg?v=6b11b77b",
+      "publishedAt": "2026-12-04T10:00:14Z",
+      "live": false
+    },
+    {
+      "id": "6tiOa-1LscY",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【 ナマケモノ 】眠雲ツクリのShortsオリ曲歌ってみた！【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/6tiOa-1LscY/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:00:29Z",
+      "live": false
+    },
+    {
+      "id": "YIym7zLiYMg",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】安全な床を選んで生き残れ！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/YIym7zLiYMg/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:00:28Z",
+      "live": false
+    },
+    {
+      "id": "mo509bZjIV4",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "『ハロ/ハワユ』最後までハモリにつられず歌える？【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/mo509bZjIV4/hqdefault.jpg",
+      "publishedAt": "2026-12-04T09:00:15Z",
+      "live": false
+    },
     {
       "id": "ZzVFmzAjtGU",
       "memberId": "nono",
@@ -343,47 +392,17 @@
       "thumb": "https://i.ytimg.com/vi/9y8AwmTDTFQ/hqdefault.jpg",
       "publishedAt": "2026-11-29T13:58:23Z",
       "live": false
-    },
-    {
-      "id": "cWd96-zgg04",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 雑談 】最近の振り返りと、誕生日グッズにサイン入れ♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/cWd96-zgg04/hqdefault.jpg",
-      "publishedAt": "2026-11-29T13:08:57Z",
-      "live": true
-    },
-    {
-      "id": "xugbPnmvuf8",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】真のスナイパーは誰だ！罰ゲーム鬼ごっこをしたらまさかの結果にｗｗｗ",
-      "thumb": "https://i.ytimg.com/vi/xugbPnmvuf8/hqdefault.jpg",
-      "publishedAt": "2026-11-29T10:00:06Z",
-      "live": false
-    },
-    {
-      "id": "EWkwqV4SYrk",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 ゼルダの伝説 時のオカリナ 〗おいおいどうなっちまったんだこの世界は#4〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/EWkwqV4SYrk/hqdefault.jpg",
-      "publishedAt": "2026-11-29T09:17:30Z",
-      "live": false
-    },
-    {
-      "id": "pVBax348dks",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【読めたらすごい！？】漢字のみの歌詞で曲を当てろ！【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/pVBax348dks/hqdefault.jpg",
-      "publishedAt": "2026-11-29T09:01:29Z",
-      "live": false
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "en0uqeqsaeo",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 司書のお仕事：魔導図書館を片付けろ！ 】3072冊？余裕。⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/en0uqeqsaeo/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-04T10:00:14Z",
+      "status": "live"
+    }
+  ]
 }

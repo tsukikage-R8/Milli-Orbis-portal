@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-04T10:01:15.436Z",
+  "updatedAt": "2026-12-04T19:57:49.078Z",
   "streams": [
-    {
-      "id": "en0uqeqsaeo",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 司書のお仕事：魔導図書館を片付けろ！ 】3072冊？余裕。⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/en0uqeqsaeo/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-04T10:00:14Z",
-      "status": "live"
-    },
     {
       "id": "GS1Wp0TDkEc",
       "memberId": "akubi",
@@ -94,13 +85,23 @@
   ],
   "videos": [
     {
+      "id": "-X8LUQbRZuQ",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【歌枠】機材新しくしてみた！【音ノ瀬らこ /ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/-X8LUQbRZuQ/hqdefault.jpg",
+      "publishedAt": "2026-12-04T16:05:28Z",
+      "live": false
+    },
+    {
       "id": "en0uqeqsaeo",
       "memberId": "rei",
       "member": "夕霧レイ",
       "channelTitle": "夕霧レイ / YugiriRay",
       "title": "【 司書のお仕事：魔導図書館を片付けろ！ 】3072冊？余裕。⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/en0uqeqsaeo/hqdefault.jpg?v=6b11b77b",
-      "publishedAt": "2026-12-04T10:00:14Z",
+      "thumb": "https://i.ytimg.com/vi/en0uqeqsaeo/hqdefault.jpg",
+      "publishedAt": "2026-12-04T14:48:02Z",
       "live": false
     },
     {
@@ -382,27 +383,7 @@
       "thumb": "https://i.ytimg.com/vi/oHbby6pyjdk/hqdefault.jpg",
       "publishedAt": "2026-11-29T13:59:00Z",
       "live": false
-    },
-    {
-      "id": "9y8AwmTDTFQ",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】リクエストタイム多めかも🎶【音ノ瀬らこ /ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/9y8AwmTDTFQ/hqdefault.jpg",
-      "publishedAt": "2026-11-29T13:58:23Z",
-      "live": false
     }
   ],
-  "live": [
-    {
-      "id": "en0uqeqsaeo",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 司書のお仕事：魔導図書館を片付けろ！ 】3072冊？余裕。⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/en0uqeqsaeo/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-04T10:00:14Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }
