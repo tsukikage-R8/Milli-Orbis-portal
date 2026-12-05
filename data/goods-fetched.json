@@ -880,9 +880,9 @@
       "rawOrder": "2026年11月3日 〜 2026年12月3日",
       "rawShip": "2027年6月上旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
       "inventory-policy-denied",
       "ゆらぎゆら",
@@ -914,9 +914,9 @@
       "rawOrder": "2026年11月3日 〜 2026年12月3日",
       "rawShip": "2026年11月3日 〜 2026年12月3日"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
       "inventory-policy-denied",
       "ゆらぎゆら",
@@ -948,9 +948,9 @@
       "rawOrder": "2026年11月3日 〜 2026年12月3日",
       "rawShip": null
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
       "inventory-policy-denied",
       "ゆらぎゆら"
@@ -981,9 +981,9 @@
       "rawOrder": "2026年11月3日 〜 2026年12月3日",
       "rawShip": "2027年6月上旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
       "inventory-policy-denied",
       "ゆらぎゆら",
@@ -1015,9 +1015,9 @@
       "rawOrder": "2026年11月3日 〜 2026年12月3日",
       "rawShip": "2027年6月上旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
       "inventory-policy-denied",
       "ゆらぎゆら",
@@ -1049,9 +1049,9 @@
       "rawOrder": "2026年11月3日 〜 2026年12月3日",
       "rawShip": "2027年6月上旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
       "inventory-policy-denied",
       "ゆらぎゆら",
@@ -1083,9 +1083,9 @@
       "rawOrder": "2026年11月3日 〜 2026年12月3日",
       "rawShip": "2027年6月上旬頃まで"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
       "inventory-policy-denied",
       "ゆらぎゆら",
@@ -1117,9 +1117,9 @@
       "rawOrder": "2026年11月3日 〜 2026年12月3日",
       "rawShip": null
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
       "inventory-policy-denied",
       "ゆらぎゆら"
@@ -1150,9 +1150,9 @@
       "rawOrder": "2026年11月3日 〜 2026年12月3日",
       "rawShip": "2026年11月3日 〜 2026年12月3日"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
       "inventory-policy-denied",
       "ゆらぎゆら",
@@ -1184,9 +1184,9 @@
       "rawOrder": "2026年11月3日 〜 2026年12月3日",
       "rawShip": "2026年11月3日 〜 2026年12月3日"
     },
-    "status": "onSale",
+    "status": "soldout",
     "permanent": false,
-    "tag": "まもなく終了",
+    "tag": "販売終了",
     "tags": [
       "inventory-policy-denied",
       "ゆらぎゆら",
