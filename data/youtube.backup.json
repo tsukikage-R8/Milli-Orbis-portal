@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:57:49.078Z",
+  "updatedAt": "2026-12-05T12:43:58.149Z",
   "streams": [
     {
       "id": "GS1Wp0TDkEc",
@@ -84,6 +84,26 @@
     }
   ],
   "videos": [
+    {
+      "id": "n4aSJXRSkYY",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【ボカロ懐メロ大集合‼️】2012年ボカロ曲メドレー 歌ってみた！！！ 【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/n4aSJXRSkYY/hqdefault.jpg",
+      "publishedAt": "2026-12-05T09:01:05Z",
+      "live": false
+    },
+    {
+      "id": "2yH5LKdOJVc",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【アニメ】ジェスチャーゲーム #ミリプロ #anime",
+      "thumb": "https://i.ytimg.com/vi/2yH5LKdOJVc/hqdefault.jpg",
+      "publishedAt": "2026-12-05T09:00:35Z",
+      "live": false
+    },
     {
       "id": "-X8LUQbRZuQ",
       "memberId": "raco",
@@ -345,16 +365,6 @@
       "live": false
     },
     {
-      "id": "LRvOLMX9Ef0",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】わずかな足跡がヒント！隠れた犯人を見つけろ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/LRvOLMX9Ef0/hqdefault.jpg",
-      "publishedAt": "2026-11-30T09:00:01Z",
-      "live": false
-    },
-    {
       "id": "9GaLPKl-ono",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
@@ -372,16 +382,6 @@
       "title": "【 APEX 】ゆるりとキャラ練習！【 ゆらぎゆら/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/YXYmwhleB04/hqdefault.jpg",
       "publishedAt": "2026-11-29T16:45:28Z",
-      "live": false
-    },
-    {
-      "id": "oHbby6pyjdk",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "【#ののとノクターン】第3回のゲストはミセカイ様！┊︎#音ノ乃のの #ののん家",
-      "thumb": "https://i.ytimg.com/vi/oHbby6pyjdk/hqdefault.jpg",
-      "publishedAt": "2026-11-29T13:59:00Z",
       "live": false
     }
   ],
