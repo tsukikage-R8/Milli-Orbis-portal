@@ -3119,6 +3119,17 @@ window.KARAOKE = [
     }
   },
   {
+    "id": "K-_AeM8Yt0k",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-08-21",
+    "title": "〖 歌枠 〗好きなアニソンを聴け〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 10885,
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Listen to your favorite anime song [Nemugumo Tsukuri / MilliPro]"
+    }
+  },
+  {
     "id": "U1Pib59TnEQ",
     "memberId": "raco",
     "publishedAt": "2025-08-20",
@@ -3141,6 +3152,17 @@ window.KARAOKE = [
     }
   },
   {
+    "id": "HkGkcPLOAPU",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-08-18",
+    "title": "〖 告知アリ！ 〗高評価3000耐久歌枠〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 7959,
+    "songs": [],
+    "en": {
+      "title": "〖 Announcement ant! 〗Highly rated 3000 endurance song frame〖 Nemugumo Tsukuri / Millipro〗"
+    }
+  },
+  {
     "id": "WWynw4BqYe8",
     "memberId": "yura",
     "publishedAt": "2025-08-17",
@@ -3149,6 +3171,17 @@ window.KARAOKE = [
     "songs": [],
     "en": {
       "title": "[Vertical singing frame] Let's just say a little bit! [Yuragiyura / Millipro]"
+    }
+  },
+  {
+    "id": "dlk8PPJfRj0",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-08-16",
+    "title": "〖 カゲプロ歌枠 〗メカクシ完了（一日遅れ）〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 5682,
+    "songs": [],
+    "en": {
+      "title": "〖 Kagepro song frame 〗 Mekakushi completed (one day late) 〖 Nemugumo Tsukuri / Milipro 〗"
     }
   },
   {
@@ -3207,6 +3240,17 @@ window.KARAOKE = [
     }
   },
   {
+    "id": "Fmi__XJC4j8",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-08-09",
+    "title": "〖 歌枠 〗お昼なにたべよ〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 4,
+    "songs": [],
+    "en": {
+      "title": "〖 Song frame 〗What to eat for lunch〖 Nemugumo Tsukuri / MilliPro〗"
+    }
+  },
+  {
     "id": "4X5-PGJGRy8",
     "memberId": "raco",
     "publishedAt": "2025-08-06",
@@ -3226,6 +3270,17 @@ window.KARAOKE = [
     "songs": [],
     "en": {
       "title": "[Song frame] Highly rated 2500 endurance! ! I want many people to know about it 🫶 [Yuragi Yura / MilliPro Nova]"
+    }
+  },
+  {
+    "id": "-04_M7QpSvA",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-08-03",
+    "title": "〖 歌枠 〗 八月一発目はこうじゃろ〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 8826,
+    "songs": [],
+    "en": {
+      "title": "〖 Song frame 〗 The first shot in August is like this 〖 Nemugumo Tsukuri / Millipro 〗"
     }
   },
   {
@@ -3270,6 +3325,17 @@ window.KARAOKE = [
     "songs": [],
     "en": {
       "title": "[#MilliPro Summer 2025] Weaving the sounds of summer [Yuragi Yura / MilliPro]"
+    }
+  },
+  {
+    "id": "QtEdfJl7ln8",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-08-01",
+    "title": "〖 #ミリプロサマー2025 〗夏の思い出作ってあげる。〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 2711,
+    "songs": [],
+    "en": {
+      "title": "〖 #MilliProSummer2025 〗We will make summer memories. 〖 Nemugumo Tsukuri / MilliPro 〗"
     }
   },
   {
@@ -3328,6 +3394,17 @@ window.KARAOKE = [
     }
   },
   {
+    "id": "y24GlFS9zz0",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-07-21",
+    "title": "〖 歌枠 〗 ラッキー７万人耐久〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 10704,
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Lucky 70,000 people endurance〖 Nemugumo Tsukuri / MilliPro〗"
+    }
+  },
+  {
     "id": "Jrz5sQulroY",
     "memberId": "raco",
     "publishedAt": "2025-07-19",
@@ -3361,6 +3438,17 @@ window.KARAOKE = [
     }
   },
   {
+    "id": "7qIRHYVAG84",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-07-16",
+    "title": "〖 歌枠 〗 週の真ん中なので歌う〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 7849,
+    "songs": [],
+    "en": {
+      "title": "[Song frame] It's the middle of the week, so I'll sing it. [Nemugumo Tsukuri / MilliPro]"
+    }
+  },
+  {
     "id": "V6RkJfGQPbg",
     "memberId": "yura",
     "publishedAt": "2025-07-14",
@@ -3391,6 +3479,17 @@ window.KARAOKE = [
     "songs": [],
     "en": {
       "title": "[Vertical song frame] Almost 240,000 people! [Rako Otonose/MilliPro]"
+    }
+  },
+  {
+    "id": "sZrGuETYpWY",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-07-12",
+    "title": "〖 歌枠 〗乗れる波は乗れってばっちゃんが言ってた 〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 5720,
+    "songs": [],
+    "en": {
+      "title": "[Song Frame] Bacchan said, “Ride the waves you can ride.” [Nemugumo Tsukuri / MilliPro]"
     }
   },
   {
@@ -3471,6 +3570,28 @@ window.KARAOKE = [
     }
   },
   {
+    "id": "OsAowO2rwX8",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-06-30",
+    "title": "〖 歌枠 〗とても素敵な 〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 6669,
+    "songs": [],
+    "en": {
+      "title": "〖 Song frame 〗 Very nice 〖 Nemugumo Tsukuri / Millipro 〗"
+    }
+  },
+  {
+    "id": "yz_8qLw4Z7A",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-06-28",
+    "title": "〖 歌枠 〗げりら・げりら・げりら 〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 6978,
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Gerilla, Gerilla, Gerilla [Nemugumo Tsukuri / Millipro]"
+    }
+  },
+  {
     "id": "thd6HrG3nIY",
     "memberId": "raco",
     "publishedAt": "2025-06-27",
@@ -3545,6 +3666,17 @@ window.KARAOKE = [
     "songs": [],
     "en": {
       "title": "[Vertical song frame] Before I knew it, there were over 230,000 people...! [Rako Otonose/MilliPro]"
+    }
+  },
+  {
+    "id": "A7j3NpJ0vzI",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-06-19",
+    "title": "〖 歌枠 〗ちょこっとだけ歌うなどしたりだとか 〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 6453,
+    "songs": [],
+    "en": {
+      "title": "〖Singing frame〗Sometimes I sing a little bit. 〖Nemugumo Tsukuri / MilliPro〗"
     }
   },
   {
@@ -3658,6 +3790,17 @@ window.KARAOKE = [
     }
   },
   {
+    "id": "u4xILjkPxsk",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-06-06",
+    "title": "〖 歌枠 〗登録者５万人行くまで終われま5 〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 4683,
+    "songs": [],
+    "en": {
+      "title": "[Song frame] It's over until we reach 50,000 subscribers 5 [Nemugumo Tsukuri / MilliPro]"
+    }
+  },
+  {
     "id": "6fEdITRecTQ",
     "memberId": "raco",
     "publishedAt": "2025-06-04",
@@ -3666,6 +3809,17 @@ window.KARAOKE = [
     "songs": [],
     "en": {
       "title": "[Vertical song frame] 220,000 subscribers soon! ? Let's sing! [Rako Otonose/MilliPro]"
+    }
+  },
+  {
+    "id": "AjiIhR7vnvs",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-06-03",
+    "title": "〖 歌枠 〗高評価800いくまで終われま8→2222いってもうた 〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 5372,
+    "songs": [],
+    "en": {
+      "title": "〖 Song frame 〗 High rating 800 I can't finish until it reaches 8 → 2222 〖 Nemugumo Tsukuri / Millipro 〗"
     }
   },
   {
@@ -3680,6 +3834,17 @@ window.KARAOKE = [
     }
   },
   {
+    "id": "VU-9c7e7F1Y",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-06-02",
+    "title": "〖 歌枠 〗収益化ありがとうFOREVER 〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 6443,
+    "songs": [],
+    "en": {
+      "title": "〖 Song frame 〗 Thank you for monetizing FOREVER 〖 Nemugumo Tsukuri / Millipro 〗"
+    }
+  },
+  {
     "id": "MbNuGPV0AY4",
     "memberId": "yura",
     "publishedAt": "2025-05-30",
@@ -3688,6 +3853,17 @@ window.KARAOKE = [
     "songs": [],
     "en": {
       "title": "[Morning miscellaneous! Vertical] Sudden song frame [Yuragi Yura / MilliPro]"
+    }
+  },
+  {
+    "id": "AJzuJ1BQGFk",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-05-30",
+    "title": "〖 縦型歌枠 〗この歌枠は縦型なんだ 〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 7963,
+    "songs": [],
+    "en": {
+      "title": "[Vertical song frame] This song frame is vertical. [Nemugumo Tsukuri / MilliPro]"
     }
   },
   {
@@ -3732,6 +3908,17 @@ window.KARAOKE = [
     "songs": [],
     "en": {
       "title": "[Song frame] Apparently it's better not to accumulate stress. [Otononono]"
+    }
+  },
+  {
+    "id": "ceAlqDW8CwE",
+    "memberId": "tsukuri",
+    "publishedAt": "2025-05-19",
+    "title": "〖 歌枠 〗あたしのことが知りたいなら歌を聴け 〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 5619,
+    "songs": [],
+    "en": {
+      "title": "[Song frame] If you want to know about me, listen to the song [Nemugumo Tsukuri / MilliPro]"
     }
   },
   {
