@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:30:09.511Z",
+  "updatedAt": "2026-12-06T04:30:14.975Z",
   "streams": [
     {
       "id": "GS1Wp0TDkEc",
@@ -84,6 +84,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "qPga-3fvhXU",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【チンチロ】勝っても地獄！？ご褒美と罰ゲームをかけた運ゲーがヤバすぎたwww",
+      "thumb": "https://i.ytimg.com/vi/qPga-3fvhXU/hqdefault.jpg",
+      "publishedAt": "2026-12-06T03:27:10Z",
+      "live": false
+    },
     {
       "id": "n4aSJXRSkYY",
       "memberId": "aoi",
@@ -322,16 +332,6 @@
       "title": "【君は読める？】ボカロ歌詞漢字クイズ✏️【眠雲ツクリ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/DQwBfL2LQZc/hqdefault.jpg",
       "publishedAt": "2026-12-01T09:00:28Z",
-      "live": false
-    },
-    {
-      "id": "ER-tkUst8Z0",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【アニメ】ひとくちちょうだい！ #ミリプロ #anime",
-      "thumb": "https://i.ytimg.com/vi/ER-tkUst8Z0/hqdefault.jpg",
-      "publishedAt": "2026-12-01T09:00:09Z",
       "live": false
     },
     {
