@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:31:46.006Z",
+  "updatedAt": "2026-12-07T14:20:35.995Z",
   "streams": [
     {
       "id": "3II2FazqeBE",
@@ -7,8 +7,8 @@
       "member": "鹿乃まほろ",
       "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-07T13:00:00Z",
-      "status": "upcoming"
+      "scheduledStartTime": "2026-12-07T13:03:17Z",
+      "status": "live"
     },
     {
       "id": "GS1Wp0TDkEc",
@@ -100,7 +100,37 @@
       "channelTitle": "鹿乃まほろ / Kano Mahoro",
       "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg?v=6b15bf94",
-      "publishedAt": "2026-12-06T20:03:30Z",
+      "publishedAt": "2026-12-07T13:03:17Z",
+      "live": false
+    },
+    {
+      "id": "ZOZLJq_alh8",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "疑　似　サ　イ　ン　会",
+      "thumb": "https://i.ytimg.com/vi/ZOZLJq_alh8/hqdefault.jpg",
+      "publishedAt": "2026-12-07T12:22:15Z",
+      "live": false
+    },
+    {
+      "id": "d8GHIy2N9zw",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "メランコリーキッチン covered by 音ノ乃のの",
+      "thumb": "https://i.ytimg.com/vi/d8GHIy2N9zw/hqdefault.jpg",
+      "publishedAt": "2026-12-07T12:00:24Z",
+      "live": false
+    },
+    {
+      "id": "MVeOgS0ky04",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【アニメ】普通VS天才 #ミリプロ #anime",
+      "thumb": "https://i.ytimg.com/vi/MVeOgS0ky04/hqdefault.jpg",
+      "publishedAt": "2026-12-07T09:00:28Z",
       "live": false
     },
     {
@@ -234,16 +264,6 @@
       "live": false
     },
     {
-      "id": "dB_KyOObKxQ",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "目を閉じて真剣勝負！白熱のリズムバトル！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/dB_KyOObKxQ/hqdefault.jpg",
-      "publishedAt": "2026-12-03T09:00:17Z",
-      "live": false
-    },
-    {
       "id": "P-8JXsD-6-8",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
@@ -372,27 +392,17 @@
       "thumb": "https://i.ytimg.com/vi/DQwBfL2LQZc/hqdefault.jpg",
       "publishedAt": "2026-12-01T09:00:28Z",
       "live": false
-    },
-    {
-      "id": "jf3PjID7JpE",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【#にじぷかぬふ誕生日2026】お披露目＆告知あり！✨浮かれぬふです！",
-      "thumb": "https://i.ytimg.com/vi/jf3PjID7JpE/hqdefault.jpg",
-      "publishedAt": "2026-11-30T12:05:21Z",
-      "live": false
-    },
-    {
-      "id": "PQaZLjczEGQ",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "キミに100パーセント / 虹深°ぬふ（cover）",
-      "thumb": "https://i.ytimg.com/vi/PQaZLjczEGQ/hqdefault.jpg",
-      "publishedAt": "2026-11-30T12:00:14Z",
-      "live": false
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "3II2FazqeBE",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-07T13:03:17Z",
+      "status": "live"
+    }
+  ]
 }

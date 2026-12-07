@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-06T16:39:04.825Z",
+  "updatedAt": "2026-12-07T01:31:46.006Z",
   "streams": [
+    {
+      "id": "3II2FazqeBE",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-07T13:00:00Z",
+      "status": "upcoming"
+    },
     {
       "id": "GS1Wp0TDkEc",
       "memberId": "akubi",
@@ -84,6 +93,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "3II2FazqeBE",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg?v=6b15bf94",
+      "publishedAt": "2026-12-06T20:03:30Z",
+      "live": false
+    },
     {
       "id": "FYf8uQaHmsE",
       "memberId": "aoi",
@@ -372,16 +391,6 @@
       "title": "キミに100パーセント / 虹深°ぬふ（cover）",
       "thumb": "https://i.ytimg.com/vi/PQaZLjczEGQ/hqdefault.jpg",
       "publishedAt": "2026-11-30T12:00:14Z",
-      "live": false
-    },
-    {
-      "id": "ArLXqYepT2A",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "汚部屋の片付けをするVTuberのリアル",
-      "thumb": "https://i.ytimg.com/vi/ArLXqYepT2A/hqdefault.jpg",
-      "publishedAt": "2026-11-30T09:00:01Z",
       "live": false
     }
   ],
