@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-08",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -2967,6 +2967,17 @@ window.SONGS = {
       "en": {
         "title": "I'm the cutest in the world"
       }
+    },
+    {
+      "title": "メランコリーキッチン",
+      "key": "メランコリキッチン",
+      "urls": [
+        {
+          "id": "d8GHIy2N9zw",
+          "memberId": "nono",
+          "publishedAt": "2026-12-07"
+        }
+      ]
     },
     {
       "title": "slash",
