@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-07T14:20:35.995Z",
+  "updatedAt": "2026-12-08T04:41:11.967Z",
   "streams": [
-    {
-      "id": "3II2FazqeBE",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-07T13:03:17Z",
-      "status": "live"
-    },
     {
       "id": "GS1Wp0TDkEc",
       "memberId": "akubi",
@@ -99,8 +90,8 @@
       "member": "鹿乃まほろ",
       "channelTitle": "鹿乃まほろ / Kano Mahoro",
       "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg?v=6b15bf94",
-      "publishedAt": "2026-12-07T13:03:17Z",
+      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
+      "publishedAt": "2026-12-07T22:27:11Z",
       "live": false
     },
     {
@@ -394,15 +385,5 @@
       "live": false
     }
   ],
-  "live": [
-    {
-      "id": "3II2FazqeBE",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【Brick by Brick: Tidy Up the Small Town!】深夜のチルゲーは最高です【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/3II2FazqeBE/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-07T13:03:17Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }
