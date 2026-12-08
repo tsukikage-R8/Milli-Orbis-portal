@@ -589,15 +589,15 @@ window.KARAOKE_SHAZAM = {
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "Q2qHtxGlF4A": {
-    "status": "error",
-    "attempts": 4,
-    "attemptedAt": "2026-12-08T05:23:18.432437+00:00",
+    "status": "skip",
+    "attempts": 5,
+    "attemptedAt": "2026-12-08T20:33:10.648592+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "DmS-DyRfP8s": {
-    "status": "error",
-    "attempts": 4,
-    "attemptedAt": "2026-12-08T05:23:11.068825+00:00",
+    "status": "skip",
+    "attempts": 5,
+    "attemptedAt": "2026-12-08T20:33:02.883882+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "TLNp-TOBy7U": {
@@ -620,8 +620,8 @@ window.KARAOKE_SHAZAM = {
   },
   "9y8AwmTDTFQ": {
     "status": "error",
-    "attempts": 3,
-    "attemptedAt": "2026-12-08T05:23:03.610348+00:00",
+    "attempts": 4,
+    "attemptedAt": "2026-12-08T20:32:55.033463+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "28sWbaiMtbA": {
