@@ -6,10 +6,7 @@ window.KARAOKE = [
     "publishedAt": "2026-12-09",
     "title": "【歌枠】ついに配信ができるぞーー‼️【雨夜リズ/ミリプロ】",
     "duration": 9408,
-    "songs": [],
-    "en": {
-      "title": "[Song Frame] We can finally stream!! ️ [Ameya Liz/MilliPro]"
-    }
+    "songs": []
   },
   {
     "id": "-X8LUQbRZuQ",
@@ -17,10 +14,7 @@ window.KARAOKE = [
     "publishedAt": "2026-12-04",
     "title": "【歌枠】機材新しくしてみた！【音ノ瀬らこ /ミリプロ】",
     "duration": 9665,
-    "songs": [],
-    "en": {
-      "title": "[Song frame] I tried new equipment! [Rako Otonose/MilliPro]"
-    }
+    "songs": []
   },
   {
     "id": "28sWbaiMtbA",
@@ -28,10 +22,7 @@ window.KARAOKE = [
     "publishedAt": "2026-12-01",
     "title": "【歌枠】朝から元気をおすそわけ～！！【音ノ瀬らこ /ミリプロ】",
     "duration": 5983,
-    "songs": [],
-    "en": {
-      "title": "[Song frame] Let's cheer you up in the morning! ! [Rako Otonose/MilliPro]"
-    }
+    "songs": []
   },
   {
     "id": "yiKmWvKDU7U",
@@ -39,10 +30,7 @@ window.KARAOKE = [
     "publishedAt": "2026-12-01",
     "title": "【歌枠】朝から元気をおすそわけ～！！【音ノ瀬らこ /ミリプロ】",
     "duration": 183,
-    "songs": [],
-    "en": {
-      "title": "[Song frame] Let's cheer you up in the morning! ! [Rako Otonose/MilliPro]"
-    }
+    "songs": []
   },
   {
     "id": "9y8AwmTDTFQ",
@@ -50,10 +38,7 @@ window.KARAOKE = [
     "publishedAt": "2026-11-29",
     "title": "【歌枠】リクエストタイム多めかも🎶【音ノ瀬らこ /ミリプロ】",
     "duration": 8407,
-    "songs": [],
-    "en": {
-      "title": "[Song frame] There may be a lot of request time 🎶 [Rako Otonose / MilliPro]"
-    }
+    "songs": []
   },
   {
     "id": "AInQgd85za4",
@@ -61,10 +46,7 @@ window.KARAOKE = [
     "publishedAt": "2026-11-26",
     "title": "【歌枠】登録者47万人耐久‼️【音ノ瀬らこ /ミリプロ】",
     "duration": 12790,
-    "songs": [],
-    "en": {
-      "title": "[Song Frame] Endurance for 470,000 subscribers! ️ [Rako Otonose / MilliPro]"
-    }
+    "songs": []
   },
   {
     "id": "lDqoVxt0ZTA",
@@ -151,7 +133,7 @@ window.KARAOKE = [
     "duration": 8143,
     "songs": [],
     "en": {
-      "title": "[Song Frame] Last distribution before moving!! ️ [Ameya Liz/MilliPro]"
+      "title": "[Song Frame] Last distribution before moving!! ️ [Ameya Liz/Millipro]"
     }
   },
   {
@@ -404,7 +386,7 @@ window.KARAOKE = [
     "duration": 8282,
     "songs": [],
     "en": {
-      "title": "〖 Song frame 〗 Singing party to enjoy autumn in 3D at home 〖 Nemugumo Tsukuri / Millipro 〗"
+      "title": "[Song frame] Singing party to enjoy autumn in 3D at home [Nemugumo Tsukuri / Millipro]"
     }
   },
   {
@@ -459,7 +441,7 @@ window.KARAOKE = [
     "duration": 6892,
     "songs": [],
     "en": {
-      "title": "[Song frame] Super hot announcement! Sing Nyo ⟡.· [Rei Yugiri/MilliPro]"
+      "title": "[Song frame] Super hot announcement! Singing ⟡.· [Rei Yugiri/MilliPro]"
     }
   },
   {
@@ -624,7 +606,7 @@ window.KARAOKE = [
     "duration": 7532,
     "songs": [],
     "en": {
-      "title": "[Song frame] Changed to song frame after recovery┊︎#Otononono#Nononya"
+      "title": "[Song frame] Changed to song frame after recovering from illness ┊︎ #Otononono #Nononya"
     }
   },
   {
