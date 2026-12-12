@@ -626,8 +626,8 @@ window.KARAOKE_SHAZAM = {
   },
   "28sWbaiMtbA": {
     "status": "error",
-    "attempts": 3,
-    "attemptedAt": "2026-12-12T17:45:47.039898+00:00",
+    "attempts": 4,
+    "attemptedAt": "2026-12-12T19:43:17.180686+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "yiKmWvKDU7U": {
@@ -638,14 +638,20 @@ window.KARAOKE_SHAZAM = {
   },
   "-X8LUQbRZuQ": {
     "status": "error",
-    "attempts": 1,
-    "attemptedAt": "2026-12-12T17:45:39.086604+00:00",
+    "attempts": 2,
+    "attemptedAt": "2026-12-12T19:43:09.947333+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "TkAxQl9XdOw": {
     "status": "skip",
     "attempts": 5,
     "attemptedAt": "2026-12-11T07:28:20.434920+00:00",
+    "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
+  },
+  "7xEEDr_2y54": {
+    "status": "error",
+    "attempts": 1,
+    "attemptedAt": "2026-12-12T19:43:02.734844+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   }
 };
