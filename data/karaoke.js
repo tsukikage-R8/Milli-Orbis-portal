@@ -1,6 +1,14 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "NfH8zC9jEVk",
+    "memberId": "tsukuri",
+    "publishedAt": "2026-12-13",
+    "title": "〖 歌枠 〗リハビリ歌、ってやつ〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 0,
+    "songs": []
+  },
+  {
     "id": "7xEEDr_2y54",
     "memberId": "raco",
     "publishedAt": "2026-12-12",
@@ -510,7 +518,10 @@ window.KARAOKE = [
     "publishedAt": "2026-08-18",
     "title": "水曜ゆらゆら歌枠｜夏！夏！歌！老人会！【 ゆらぎゆら / ミリプロ 】",
     "duration": 7054,
-    "songs": []
+    "songs": [],
+    "en": {
+      "title": "Wednesday Yurayura song slot | Summer! summer! song! Elderly people’s party! [Yuragiyura / Millipro]"
+    }
   },
   {
     "id": "vos7X7sJ5Dg",
