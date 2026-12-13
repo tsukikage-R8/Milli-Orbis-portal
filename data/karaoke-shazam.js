@@ -638,8 +638,8 @@ window.KARAOKE_SHAZAM = {
   },
   "-X8LUQbRZuQ": {
     "status": "error",
-    "attempts": 2,
-    "attemptedAt": "2026-12-12T19:43:09.947333+00:00",
+    "attempts": 3,
+    "attemptedAt": "2026-12-13T08:57:33.338597+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "TkAxQl9XdOw": {
@@ -650,8 +650,14 @@ window.KARAOKE_SHAZAM = {
   },
   "7xEEDr_2y54": {
     "status": "error",
+    "attempts": 2,
+    "attemptedAt": "2026-12-13T08:57:25.605152+00:00",
+    "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
+  },
+  "NfH8zC9jEVk": {
+    "status": "error",
     "attempts": 1,
-    "attemptedAt": "2026-12-12T19:43:02.734844+00:00",
+    "attemptedAt": "2026-12-13T08:57:17.630089+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   }
 };
