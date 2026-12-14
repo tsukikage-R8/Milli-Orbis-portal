@@ -1,14 +1,32 @@
 {
-  "updatedAt": "2026-12-12T19:01:15.284Z",
+  "updatedAt": "2026-12-13T08:15:11.271Z",
   "streams": [
     {
-      "id": "KUgIxSaNbYU",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【 朝活┆おはゆら🌞 】デート服が帰ってきたぞ～！プチお披露目✨【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/KUgIxSaNbYU/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-12T23:00:00Z",
-      "status": "upcoming"
+      "id": "DUE13vIfsdA",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "title": "【昼活】いぇーい┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/DUE13vIfsdA/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T05:31:56Z",
+      "status": "live"
+    },
+    {
+      "id": "uNAksrsLwQM",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 VCRSTORY 】初GTA！夕霧レイ、行きます ⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/uNAksrsLwQM/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T08:01:05Z",
+      "status": "live"
+    },
+    {
+      "id": "jHfmw6onSQU",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "title": "【#VCRSTORY】今日からはじまる街でどんな生活する？【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/jHfmw6onSQU/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T08:01:05Z",
+      "status": "live"
     },
     {
       "id": "MLSblfYMr7Y",
@@ -16,16 +34,34 @@
       "member": "甘狼このみ",
       "title": "【VCR STORY】新しい街で、どんな日々を過ごすんだろうな【#あまかみらいぶ】",
       "thumb": "https://i.ytimg.com/vi/MLSblfYMr7Y/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-13T08:45:00Z",
+      "scheduledStartTime": "2026-12-13T08:01:40Z",
+      "status": "live"
+    },
+    {
+      "id": "nMHr-5ef8yY",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "title": "【 #VCRSTORY🌈Day1 】緊張の街散策！ドキドキ！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/nMHr-5ef8yY/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T08:06:59Z",
+      "status": "live"
+    },
+    {
+      "id": "q_zsrHRGokg",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆Day１】初めての街！はじめてのGTA！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/q_zsrHRGokg/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T08:30:00Z",
       "status": "upcoming"
     },
     {
-      "id": "jHfmw6onSQU",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【#VCR STORY】今日からはじまる街でどんな生活する？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/jHfmw6onSQU/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-13T09:00:00Z",
+      "id": "NfH8zC9jEVk",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "title": "〖 歌枠 〗リハビリ歌、ってやつ〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/NfH8zC9jEVk/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T12:00:00Z",
       "status": "upcoming"
     },
     {
@@ -121,13 +157,93 @@
   ],
   "videos": [
     {
+      "id": "NfH8zC9jEVk",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 歌枠 〗リハビリ歌、ってやつ〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/NfH8zC9jEVk/hqdefault.jpg?v=6b1e529b",
+      "publishedAt": "2026-12-13T08:08:56Z",
+      "live": false
+    },
+    {
+      "id": "nMHr-5ef8yY",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day1 】緊張の街散策！ドキドキ！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/nMHr-5ef8yY/hqdefault.jpg?v=6b1e4903",
+      "publishedAt": "2026-12-13T08:06:59Z",
+      "live": false
+    },
+    {
+      "id": "MLSblfYMr7Y",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "【VCR STORY】新しい街で、どんな日々を過ごすんだろうな【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/MLSblfYMr7Y/hqdefault.jpg?v=6b1d77bb",
+      "publishedAt": "2026-12-13T08:01:40Z",
+      "live": false
+    },
+    {
+      "id": "uNAksrsLwQM",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 VCRSTORY 】初GTA！夕霧レイ、行きます ⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/uNAksrsLwQM/hqdefault.jpg?v=6b1e316d",
+      "publishedAt": "2026-12-13T08:01:05Z",
+      "live": false
+    },
+    {
       "id": "jHfmw6onSQU",
       "memberId": "mahoro",
       "member": "鹿乃まほろ",
       "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【#VCR STORY】今日からはじまる街でどんな生活する？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/jHfmw6onSQU/hqdefault.jpg?v=6b1d8d85",
-      "publishedAt": "2026-12-12T18:08:03Z",
+      "title": "【#VCRSTORY】今日からはじまる街でどんな生活する？【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/jHfmw6onSQU/hqdefault.jpg?v=6b1e25d5",
+      "publishedAt": "2026-12-13T08:01:05Z",
+      "live": false
+    },
+    {
+      "id": "DUE13vIfsdA",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "channelTitle": "音ノ乃のの / NononoNono",
+      "title": "【昼活】いぇーい┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/DUE13vIfsdA/hqdefault.jpg?v=6b1e2dbc",
+      "publishedAt": "2026-12-13T05:31:56Z",
+      "live": false
+    },
+    {
+      "id": "q_zsrHRGokg",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆Day１】初めての街！はじめてのGTA！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/q_zsrHRGokg/hqdefault.jpg?v=6b1e267f",
+      "publishedAt": "2026-12-13T05:00:44Z",
+      "live": false
+    },
+    {
+      "id": "IEquoqKveIo",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【格付け】自信満々のVTuberたちにメンバーやスタッフからのリアルな評価を突きつけてみたwww",
+      "thumb": "https://i.ytimg.com/vi/IEquoqKveIo/hqdefault.jpg",
+      "publishedAt": "2026-12-13T02:16:32Z",
+      "live": false
+    },
+    {
+      "id": "KUgIxSaNbYU",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【 朝活┆おはゆら🌞 】デート服が帰ってきたぞ～！プチお披露目✨【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/KUgIxSaNbYU/hqdefault.jpg",
+      "publishedAt": "2026-12-13T01:53:21Z",
       "live": false
     },
     {
@@ -138,16 +254,6 @@
       "title": "【PUKEY GODDESS SHOT TRICK】飲酒対決！なんか可愛い悪魔と酒が飲めると聞いて♪ ⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/-fYkPaqYvDs/hqdefault.jpg",
       "publishedAt": "2026-12-12T16:15:52Z",
-      "live": false
-    },
-    {
-      "id": "MLSblfYMr7Y",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "【VCR STORY】新しい街で、どんな日々を過ごすんだろうな【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/MLSblfYMr7Y/hqdefault.jpg?v=6b1d77bb",
-      "publishedAt": "2026-12-12T14:37:17Z",
       "live": false
     },
     {
@@ -168,16 +274,6 @@
       "title": "ドパガキーズと餃子焼きまくりパーティーなう❕(ぬふ欠席です)",
       "thumb": "https://i.ytimg.com/vi/A7spYFe1pHg/hqdefault.jpg",
       "publishedAt": "2026-12-12T13:46:24Z",
-      "live": false
-    },
-    {
-      "id": "KUgIxSaNbYU",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 朝活┆おはゆら🌞 】デート服が帰ってきたぞ～！プチお披露目✨【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/KUgIxSaNbYU/hqdefault.jpg?v=6b1d497a",
-      "publishedAt": "2026-12-12T13:17:44Z",
       "live": false
     },
     {
@@ -341,16 +437,6 @@
       "live": false
     },
     {
-      "id": "X7kG3pGtzhE",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【ナマケモノ】眠雲ツクリのShortオリ曲歌ってみた！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/X7kG3pGtzhE/hqdefault.jpg",
-      "publishedAt": "2026-12-11T09:00:27Z",
-      "live": false
-    },
-    {
       "id": "-p6Nxn_2l1Q",
       "memberId": "official",
       "member": "ミリプロ公式",
@@ -369,57 +455,53 @@
       "thumb": "https://i.ytimg.com/vi/HJeCe1tH4lA/hqdefault.jpg",
       "publishedAt": "2026-12-10T16:39:02Z",
       "live": false
-    },
-    {
-      "id": "qV72oHj7s4A",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【雑談】すぱちゃを読んだり喋りたいよなァ",
-      "thumb": "https://i.ytimg.com/vi/qV72oHj7s4A/hqdefault.jpg",
-      "publishedAt": "2026-12-10T15:09:11Z",
-      "live": true
-    },
-    {
-      "id": "8UwPwFT6v0E",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "『晴る』歌ってみた【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/8UwPwFT6v0E/hqdefault.jpg",
-      "publishedAt": "2026-12-10T09:00:27Z",
-      "live": false
-    },
-    {
-      "id": "rSsSLHtFwNE",
-      "memberId": "liz",
-      "member": "雨夜リズ",
-      "channelTitle": "雨夜リズ / Amayo Liz",
-      "title": "【4人で】だんだんハモる『アンノウン・マザーグース』歌ってみた#shorts 【雨夜リズ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/rSsSLHtFwNE/hqdefault.jpg",
-      "publishedAt": "2026-12-10T09:00:26Z",
-      "live": false
-    },
-    {
-      "id": "gfzPMMrT6M0",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【ワードウルフ】1人だけ違うお題でもバレずに話せる？【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/gfzPMMrT6M0/hqdefault.jpg",
-      "publishedAt": "2026-12-10T09:00:26Z",
-      "live": false
-    },
-    {
-      "id": "TkAxQl9XdOw",
-      "memberId": "liz",
-      "member": "雨夜リズ",
-      "channelTitle": "雨夜リズ / Amayo Liz",
-      "title": "【歌枠】ついに配信ができるぞーー‼️【雨夜リズ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/TkAxQl9XdOw/hqdefault.jpg",
-      "publishedAt": "2026-12-09T15:44:06Z",
-      "live": true
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "DUE13vIfsdA",
+      "memberId": "nono",
+      "member": "音ノ乃のの",
+      "title": "【昼活】いぇーい┊︎#音ノ乃のの #ののん家",
+      "thumb": "https://i.ytimg.com/vi/DUE13vIfsdA/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T05:31:56Z",
+      "status": "live"
+    },
+    {
+      "id": "uNAksrsLwQM",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 VCRSTORY 】初GTA！夕霧レイ、行きます ⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/uNAksrsLwQM/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T08:01:05Z",
+      "status": "live"
+    },
+    {
+      "id": "jHfmw6onSQU",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "title": "【#VCRSTORY】今日からはじまる街でどんな生活する？【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/jHfmw6onSQU/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T08:01:05Z",
+      "status": "live"
+    },
+    {
+      "id": "MLSblfYMr7Y",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "title": "【VCR STORY】新しい街で、どんな日々を過ごすんだろうな【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/MLSblfYMr7Y/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T08:01:40Z",
+      "status": "live"
+    },
+    {
+      "id": "nMHr-5ef8yY",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "title": "【 #VCRSTORY🌈Day1 】緊張の街散策！ドキドキ！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/nMHr-5ef8yY/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-13T08:06:59Z",
+      "status": "live"
+    }
+  ]
 }
