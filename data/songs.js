@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -923,6 +923,11 @@ window.SONGS = {
       "title": "夏色えがおで1,2,Jump!",
       "key": "夏色えがおで1,2,jump!",
       "urls": [
+        {
+          "id": "g4qGSYgxHLU",
+          "memberId": "koma",
+          "publishedAt": "2026-12-16"
+        },
         {
           "id": "g4qGSYgxHLU",
           "memberId": "nuhu",
