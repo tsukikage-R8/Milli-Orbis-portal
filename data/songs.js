@@ -1082,7 +1082,7 @@ window.SONGS = {
         }
       ],
       "en": {
-        "title": "Femme Fatale／Komawarikoma × Nemugumo Tsukuri × Ameya Liz (cover)"
+        "title": "Femme Fatale/Komai Koma × Nemugumo Tsukuri × Ameya Liz (cover)"
       }
     },
     {

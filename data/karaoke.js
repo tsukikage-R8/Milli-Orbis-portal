@@ -30,7 +30,7 @@ window.KARAOKE = [
     "duration": 6193,
     "songs": [],
     "en": {
-      "title": "〖 Song frame 〗I want to say goodbye to everyone, song frame week as much as possible 〖 Nemugumo Tsukuri / MilliPro〗"
+      "title": "〖 Song frame 〗I want to say goodbye to everyone, as much as possible during the song frame week 〖 Nemugumo Tsukuri / MilliPro〗"
     }
   },
   {
@@ -774,7 +774,7 @@ window.KARAOKE = [
     "duration": 6516,
     "songs": [],
     "en": {
-      "title": "[Song Frame] It’s been a while since we’ve seen 3D Ameya 🌂 [Ameya Riz/MilliPro]"
+      "title": "[Song frame] It's been a while since I've seen 3D Ameya🌂 [Ameya Liz/MilliPro]"
     }
   },
   {
@@ -983,7 +983,7 @@ window.KARAOKE = [
     "duration": 6892,
     "songs": [],
     "en": {
-      "title": "[Song frame] Super hot announcement! Sing Nyo ⟡.· [Rei Yugiri/MilliPro]"
+      "title": "[Song frame] Super hot announcement! Singing ⟡.· [Rei Yugiri/MilliPro]"
     }
   },
   {
