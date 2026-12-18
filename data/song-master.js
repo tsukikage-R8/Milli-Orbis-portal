@@ -1926,12 +1926,12 @@ window.SONG_MASTER = {
       }
     },
     "君がいる世界へ一花依世界日本語版": {
-      "title": "一花依世界",
-      "artist": "洛天依",
-      "album": "依如初見",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ac/b0/68/acb06846-0c4f-d0f7-801c-678b0e37efd0/193017072921.jpg/600x600bb.jpg",
+      "title": "ブルーアンバー",
+      "artist": "back number",
+      "album": "ブルーアンバー - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/b9/bc/d5b9bc67-dc87-e451-1ccb-67f3e8b77aa6/25UMGIM41036.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "Ichikayori world"
+        "title": "blue amber"
       }
     },
     "メルティランドナイトメア": {
@@ -2106,12 +2106,12 @@ window.SONG_MASTER = {
       }
     },
     "ハロハワユいました": {
-      "title": "シャルル",
-      "artist": "96猫",
-      "album": "O2O",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0f/99/87/0f99875e-1689-639e-4e52-9ff6afa60714/jacket_SRXX02478B00Z_550.jpg/600x600bb.jpg",
+      "title": "ドーナツホール (COVER)",
+      "artist": "米津玄師",
+      "album": "YANKEE",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/1e/4d/9d1e4da0-f56e-5375-a780-7dd04f06479b/00600406441225.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "charles"
+        "title": "Donut hole (COVER)"
       }
     },
     "愛言葉iii": {
@@ -2295,12 +2295,12 @@ window.SONG_MASTER = {
       }
     },
     "忘れじの言の葉": {
-      "title": "忘れじの言の葉 (2022) [Instrumental]",
+      "title": "忘れじの言の葉 (feat. 安次嶺希和子) [2022]",
       "artist": "未来古代楽団",
       "album": "忘れじの言の葉/エデンの揺り籃 - EP",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/cc/ab/7b/ccab7b42-73c4-9d24-b586-dc5b499dda0b/859758664794_cover.png/600x600bb.jpg",
       "en": {
-        "title": "Forgotten Words (2022) [Instrumental]"
+        "title": "Forgotten Words (feat. Kiwako Ajimine) [2022]"
       }
     },
     "you": {
@@ -2886,10 +2886,10 @@ window.SONG_MASTER = {
       }
     },
     "すぱなチャット": {
-      "title": "SHAMPOO",
-      "artist": "PUNPEE, BIM & Elle Teresa",
-      "album": "Iced Out - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/2f/d4/3f2fd442-0514-722f-1dba-dd0f2403a098/4573268541708_cover.png/600x600bb.jpg"
+      "title": "Streamer",
+      "artist": "すとぷり",
+      "album": "Streamer - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/23/6c/30/236c30da-7cc3-24bd-d526-0dcf2eccf69a/20UMGIM70644.rgb.jpg/600x600bb.jpg"
     },
     "名言": {
       "title": "名言",
@@ -3012,13 +3012,10 @@ window.SONG_MASTER = {
       }
     },
     "お披露目2": {
-      "title": "ノーダウト",
-      "artist": "Official髭男dism",
-      "album": "ノーダウト - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/96/f6/f996f6a8-565d-9b10-890a-699ad454cd3e/PCCA_70529.jpg/600x600bb.jpg",
-      "en": {
-        "title": "no doubt"
-      }
+      "title": "Butter",
+      "artist": "BTS",
+      "album": "Butter - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/fe/92/d6fe9214-3d65-cecf-2290-5e52d5f36279/21UMGIM63543.rgb.jpg/600x600bb.jpg"
     },
     "お披露目3": {
       "title": "高嶺の花子さん",
