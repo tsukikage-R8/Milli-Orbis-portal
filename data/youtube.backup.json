@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-17T23:12:52.540Z",
+  "updatedAt": "2026-12-18T02:54:48.466Z",
   "streams": [
+    {
+      "id": "9s6Lh06dD6Q",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "title": "【#VCRSTORY】今日はどんな出会いがあるのかな？【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/9s6Lh06dD6Q/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-18T08:45:00Z",
+      "status": "upcoming"
+    },
     {
       "id": "nfc3-dDlpJY",
       "memberId": "yura",
@@ -84,6 +93,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "9s6Lh06dD6Q",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【#VCRSTORY】今日はどんな出会いがあるのかな？【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/9s6Lh06dD6Q/hqdefault.jpg?v=6b248e4f",
+      "publishedAt": "2026-12-18T01:37:16Z",
+      "live": false
+    },
     {
       "id": "nfc3-dDlpJY",
       "memberId": "yura",
@@ -372,16 +391,6 @@
       "title": "〖 歌枠 〗みんなにお帰りを言いたい、可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
       "thumb": "https://i.ytimg.com/vi/q0NJ6eFXIm8/hqdefault.jpg",
       "publishedAt": "2026-12-15T09:22:19Z",
-      "live": false
-    },
-    {
-      "id": "dcXBDzq772g",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】チャンスは3回！隠れた犯人を探し出せ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/dcXBDzq772g/hqdefault.jpg",
-      "publishedAt": "2026-12-15T09:00:07Z",
       "live": false
     }
   ],
