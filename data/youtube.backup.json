@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:38:42.370Z",
+  "updatedAt": "2026-12-17T17:22:42.110Z",
   "streams": [
     {
       "id": "NaKGTNjKRpE",
@@ -26,49 +26,13 @@
       }
     },
     {
-      "id": "WooB0_1PP6E",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈Day5 】ドーパミンを求めて【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/WooB0_1PP6E/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-17T10:15:53Z",
-      "status": "live",
-      "en": {
-        "title": "[#VCRSTORY🌈Day5] In search of dopamine [Niji Fuka°nufu/Millipro]"
-      }
-    },
-    {
-      "id": "0UGRr7EcR24",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "title": "【白銀の城】話題の新作RPGで遊ぶぞ～～～！！【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/0UGRr7EcR24/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-17T11:00:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[Silver Castle] Let's play the popular new RPG! ! [#Amakamirive]"
-      }
-    },
-    {
-      "id": "xlcX8YzT7Zo",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "title": "〖 アルタ-Aeruta- 〗ダンジョン×パン屋経営!?初見プレイでやってみる！〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/xlcX8YzT7Zo/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-17T11:00:00Z",
-      "status": "upcoming",
-      "en": {
-        "title": "[Aeruta] Dungeon x Bakery management!? Try it out for the first time! 〖 Nemugumo Tsukuri / MilliPro 〗"
-      }
-    },
-    {
       "id": "7mCw_gIheU0",
       "memberId": "konomi",
       "member": "甘狼このみ",
       "title": "【VCR STORY ￤ 5日目】今日は何人救えるかな🎶【#あまかみらいぶ】",
       "thumb": "https://i.ytimg.com/vi/7mCw_gIheU0/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-17T13:00:00Z",
-      "status": "upcoming",
+      "scheduledStartTime": "2026-12-17T14:31:37Z",
+      "status": "live",
       "en": {
         "title": "[VCR STORY ￤ Day 5] How many people can you save today? 🎶 [#Amakamirive]"
       }
@@ -106,7 +70,7 @@
       "scheduledStartTime": "2027-01-11T13:30:00Z",
       "status": "upcoming",
       "en": {
-        "title": "[Announcement] 🎄Christmas collection now on sale!"
+        "title": "[Notice] 🎄Christmas collection now on sale!"
       }
     },
     {
@@ -160,13 +124,52 @@
   ],
   "videos": [
     {
+      "id": "0UGRr7EcR24",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "【白銀の城】話題の新作RPGで遊ぶぞ～～～！！【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/0UGRr7EcR24/hqdefault.jpg",
+      "publishedAt": "2026-12-17T14:55:02Z",
+      "live": false,
+      "en": {
+        "title": "[Silver Castle] Let's play the popular new RPG! ! [#Amakamirive]"
+      }
+    },
+    {
+      "id": "7mCw_gIheU0",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "【VCR STORY ￤ 5日目】今日は何人救えるかな🎶【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/7mCw_gIheU0/hqdefault.jpg?v=6b23a063",
+      "publishedAt": "2026-12-17T14:31:37Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY ￤ Day 5] How many people can you save today? 🎶 [#Amakamirive]"
+      }
+    },
+    {
+      "id": "xlcX8YzT7Zo",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 アルタ-Aeruta- 〗ダンジョン×パン屋経営!?初見プレイでやってみる！〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/xlcX8YzT7Zo/hqdefault.jpg",
+      "publishedAt": "2026-12-17T12:43:47Z",
+      "live": false,
+      "en": {
+        "title": "[Aeruta] Dungeon x Bakery management!? Try it out for the first time! 〖 Nemugumo Tsukuri / MilliPro 〗"
+      }
+    },
+    {
       "id": "WooB0_1PP6E",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
       "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
       "title": "【 #VCRSTORY🌈Day5 】ドーパミンを求めて【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/WooB0_1PP6E/hqdefault.jpg?v=6b23b364",
-      "publishedAt": "2026-12-17T10:15:53Z",
+      "thumb": "https://i.ytimg.com/vi/WooB0_1PP6E/hqdefault.jpg",
+      "publishedAt": "2026-12-17T12:29:54Z",
       "live": false,
       "en": {
         "title": "[#VCRSTORY🌈Day5] In search of dopamine [Niji Fuka°nufu/Millipro]"
@@ -222,19 +225,6 @@
       "live": false,
       "en": {
         "title": "[VCR STORY┆DAY 05] Full power mechanic today too!! ️ [Yuragiyura/MilliPro]"
-      }
-    },
-    {
-      "id": "7mCw_gIheU0",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "【VCR STORY ￤ 5日目】今日は何人救えるかな🎶【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/7mCw_gIheU0/hqdefault.jpg?v=6b23a063",
-      "publishedAt": "2026-12-17T08:42:09Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY ￤ Day 5] How many people can you save today? 🎶 [#Amakamirive]"
       }
     },
     {
@@ -455,7 +445,7 @@
       "publishedAt": "2026-12-15T18:20:10Z",
       "live": false,
       "en": {
-        "title": "[#VCRSTORY🌈Day3] Let's increase the lemon sour ~🍋 [Niji Deep ° Nufu/MilliPro]"
+        "title": "[#VCRSTORY🌈Day3] Let's increase the lemon sour ~🍋 [Niji Deep ° Nufu/Millipro]"
       }
     },
     {
@@ -498,19 +488,6 @@
       }
     },
     {
-      "id": "0UGRr7EcR24",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "【白銀の城】話題の新作RPGで遊ぶぞ～～～！！【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/0UGRr7EcR24/hqdefault.jpg?v=6b21147f",
-      "publishedAt": "2026-12-15T10:20:45Z",
-      "live": false,
-      "en": {
-        "title": "[Silver Castle] Let's play the popular new RPG! ! [#Amakamirive]"
-      }
-    },
-    {
       "id": "q0NJ6eFXIm8",
       "memberId": "tsukuri",
       "member": "眠雲ツクリ",
@@ -520,7 +497,7 @@
       "publishedAt": "2026-12-15T09:22:19Z",
       "live": false,
       "en": {
-        "title": "〖 Song frame 〗I want to say goodbye to everyone, song frame week as much as possible 〖 Nemugumo Tsukuri / MilliPro〗"
+        "title": "〖 Song frame 〗I want to say goodbye to everyone, as much as possible during the song frame week 〖 Nemugumo Tsukuri / MilliPro〗"
       }
     },
     {
@@ -534,19 +511,6 @@
       "live": false,
       "en": {
         "title": "[Minecraft] 3 chances! Find the hidden culprit! [#MilliPro]"
-      }
-    },
-    {
-      "id": "E4aXYhOeA9g",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "「液タブってPCないと使えないの？」☞実は・・・【Kamvas Pad 12】#HUION",
-      "thumb": "https://i.ytimg.com/vi/E4aXYhOeA9g/hqdefault.jpg",
-      "publishedAt": "2026-12-15T09:00:03Z",
-      "live": false,
-      "en": {
-        "title": "\"Can I use a liquid tablet without a PC?\" ☞Actually... [Kamvas Pad 12] #HUION"
       }
     }
   ],
@@ -576,15 +540,15 @@
       }
     },
     {
-      "id": "WooB0_1PP6E",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈Day5 】ドーパミンを求めて【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/WooB0_1PP6E/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-17T10:15:53Z",
+      "id": "7mCw_gIheU0",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "title": "【VCR STORY ￤ 5日目】今日は何人救えるかな🎶【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/7mCw_gIheU0/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-17T14:31:37Z",
       "status": "live",
       "en": {
-        "title": "[#VCRSTORY🌈Day5] In search of dopamine [Niji Fuka°nufu/Millipro]"
+        "title": "[VCR STORY ￤ Day 5] How many people can you save today? 🎶 [#Amakamirive]"
       }
     }
   ]

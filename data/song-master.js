@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-album-arts.js（変更しないでください） */
 window.SONG_MASTER = {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "songs": {
     "123": {
       "title": "1・2・3",
@@ -12,10 +12,7 @@ window.SONG_MASTER = {
       "title": "キミに100パーセント",
       "artist": "きゃりーぱみゅぱみゅ",
       "album": "KPP BEST",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/95/66/e99566e8-5082-1a6c-7036-6d4cff858474/190295960759.jpg/600x600bb.jpg",
-      "en": {
-        "title": "100% for you"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/95/66/e99566e8-5082-1a6c-7036-6d4cff858474/190295960759.jpg/600x600bb.jpg"
     },
     "ぼうけんのしょがきえました！": {
       "title": "花占い",
@@ -33,19 +30,13 @@ window.SONG_MASTER = {
       "title": "ニア",
       "artist": "夏代孝明",
       "album": "Gänger",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7b/1d/32/7b1d328b-5d4e-e9ab-7989-892dac2fd8e2/VICL-65067.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Near"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7b/1d/32/7b1d328b-5d4e-e9ab-7989-892dac2fd8e2/VICL-65067.jpg/600x600bb.jpg"
     },
     "真生活": {
       "title": "真生活",
       "artist": "案山子",
       "album": "rouge",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/20/ce/7a/20ce7a9d-cbcf-d3ca-4418-76f98b740b3b/859755338063_cover.jpg/600x600bb.jpg",
-      "en": {
-        "title": "true life"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/20/ce/7a/20ce7a9d-cbcf-d3ca-4418-76f98b740b3b/859755338063_cover.jpg/600x600bb.jpg"
     },
     "セレナデ-なとり": {
       "title": "セレナーデ",
@@ -57,10 +48,7 @@ window.SONG_MASTER = {
       "title": "鬼ノ宴",
       "artist": "友成空",
       "album": "鬼ノ宴 - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b6/03/7c/b6037c92-4729-1d43-f4d9-da33c37b66da/ANTCD-A0000012397.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Oni no Banquet"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b6/03/7c/b6037c92-4729-1d43-f4d9-da33c37b66da/ANTCD-A0000012397.jpg/600x600bb.jpg"
     },
     "月の浮かぶ海": {
       "title": "月の浮かぶ海",
@@ -114,10 +102,7 @@ window.SONG_MASTER = {
       "title": "天ノ弱",
       "artist": "ウォルピスカーター",
       "album": "これからもウォルピス社の提供でお送りします。",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/59/b9/99/59b9994b-2f2c-50c6-8454-2966e1bea186/SCGA-00081.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Ten no Weak"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/59/b9/99/59b9994b-2f2c-50c6-8454-2966e1bea186/SCGA-00081.jpg/600x600bb.jpg"
     },
     "henceforth": {
       "title": "Henceforth",
@@ -129,19 +114,13 @@ window.SONG_MASTER = {
       "title": "デビットビット",
       "artist": "アボガド6",
       "album": "デビットビット - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/c2/1e/27c21e39-4772-cc21-e142-c198ffc12312/4570216291470_Cover.jpg/600x600bb.jpg",
-      "en": {
-        "title": "debit bit"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/c2/1e/27c21e39-4772-cc21-e142-c198ffc12312/4570216291470_Cover.jpg/600x600bb.jpg"
     },
     "これから": {
       "title": "これから",
       "artist": "コレサワ",
       "album": "コレカラー",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b2/63/32/b26332ff-3199-e549-efa1-54f6996f9f54/CRCP-40522.jpg/600x600bb.jpg",
-      "en": {
-        "title": "from now"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b2/63/32/b26332ff-3199-e549-efa1-54f6996f9f54/CRCP-40522.jpg/600x600bb.jpg"
     },
     "狂乱heykids!!": {
       "title": "狂乱 Hey Kids!!",
@@ -168,19 +147,13 @@ window.SONG_MASTER = {
       "title": "サウダージ",
       "artist": "ポルノグラフィティ",
       "album": "サウダージ - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/78/f2/bb/78f2bb53-bef0-9ab2-6cc2-7a89af8eb2ac/jacket_SRCL04901B00Z_550.jpg/600x600bb.jpg",
-      "en": {
-        "title": "saudade"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/78/f2/bb/78f2bb53-bef0-9ab2-6cc2-7a89af8eb2ac/jacket_SRCL04901B00Z_550.jpg/600x600bb.jpg"
     },
     "ラグトレイン": {
       "title": "ラグトレイン",
       "artist": "稲葉曇",
       "album": "ラグトレイン - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/ac/d1/b4acd1c8-b1b7-ef7b-cf6f-8516f91a59b5/088792_J.jpg/600x600bb.jpg",
-      "en": {
-        "title": "rag train"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/ac/d1/b4acd1c8-b1b7-ef7b-cf6f-8516f91a59b5/088792_J.jpg/600x600bb.jpg"
     },
     "surges＆": {
       "title": "Surges",
@@ -196,12 +169,9 @@ window.SONG_MASTER = {
     },
     "おもかげ": {
       "title": "おもかげ",
-      "artist": "KG",
-      "album": "Brand New Days",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/65/df/c5/65dfc5d3-8437-3329-c876-08f64f764906/825646279241.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Omokage"
-      }
+      "artist": "林原めぐみ",
+      "album": "Northern lights - EP",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/5a/09/cc/mzi.pbyoqgta.jpg/600x600bb.jpg"
     },
     "iii": {
       "title": "I I I",
@@ -219,28 +189,19 @@ window.SONG_MASTER = {
       "title": "八月の夜",
       "artist": "Silent Siren",
       "album": "八月の夜 - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/0f/bf/f9/0fbff976-495a-53ff-41ec-aec034cde80c/mucd5304_T_0707.jpg/600x600bb.jpg",
-      "en": {
-        "title": "August night"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/0f/bf/f9/0fbff976-495a-53ff-41ec-aec034cde80c/mucd5304_T_0707.jpg/600x600bb.jpg"
     },
     "ハッピシンセサイザ": {
       "title": "ハッピーシンセサイザ",
       "artist": "伊東歌詞太郎",
       "album": "二律背反",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/ff/19/e9/ff19e98c-fc5b-63b7-e41d-63d657357081/TFCC-86506.jpg/600x600bb.jpg",
-      "en": {
-        "title": "happy synthesizer"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/ff/19/e9/ff19e98c-fc5b-63b7-e41d-63d657357081/TFCC-86506.jpg/600x600bb.jpg"
     },
     "スパクル": {
       "title": "スパークル",
       "artist": "幾田りら",
       "album": "スパークル - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e1/e7/d2/e1e7d23c-bd17-7b05-b32c-4b23f0623685/196626142849.jpg/600x600bb.jpg",
-      "en": {
-        "title": "sparkle"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e1/e7/d2/e1e7d23c-bd17-7b05-b32c-4b23f0623685/196626142849.jpg/600x600bb.jpg"
     },
     "ライラック": {
       "title": "ライラック",
@@ -285,16 +246,13 @@ window.SONG_MASTER = {
       "title": "イケナイ太陽",
       "artist": "ORANGE RANGE",
       "album": "イケナイ太陽 - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/05/9d/f2/059df254-f389-2b79-133d-6a0ed2fadbdb/jacket_SRCL06599B00Z_550.jpg/600x600bb.jpg",
-      "en": {
-        "title": "naughty sun"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/05/9d/f2/059df254-f389-2b79-133d-6a0ed2fadbdb/jacket_SRCL06599B00Z_550.jpg/600x600bb.jpg"
     },
     "夏色えがおで1,2,jump!": {
-      "title": "夏色えがおで1,2,Jump! (ELI Mix)",
-      "artist": "絢瀬絵里(CV.南條愛乃)",
-      "album": "ラブライブ! Solo Live! Collection from μ's 絢瀬絵里 Beloved Ellie",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/5e/a2/1f5ea270-b3ea-bd99-7561-5da49cca4994/4540774200603.png/600x600bb.jpg"
+      "title": "夏色えがおで1,2,Jump! (MAKI Mix)",
+      "artist": "西木野真姫(CV.Pile)",
+      "album": "ラブライブ! Solo Live! Collection from μ's 西木野真姫 TRUE DIVA",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/aa/3a/75aa3a6b-ef2e-0163-b929-4053a8218926/4540774200597.png/600x600bb.jpg"
     },
     "カゲロウデイズfeat.": {
       "title": "カゲロウデイズ",
@@ -315,10 +273,7 @@ window.SONG_MASTER = {
       "title": "名前のない怪物",
       "artist": "EGOIST",
       "album": "名前のない怪物",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/06/bb/c5/06bbc527-330c-c3e5-0a09-7a8291a699ae/jacket_SRCL08149B00Z_550.jpg/600x600bb.jpg",
-      "en": {
-        "title": "monster with no name"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/06/bb/c5/06bbc527-330c-c3e5-0a09-7a8291a699ae/jacket_SRCL08149B00Z_550.jpg/600x600bb.jpg"
     },
     "あぶく": {
       "title": "あぶく",
@@ -441,10 +396,7 @@ window.SONG_MASTER = {
       "title": "ロミオとシンデレラ",
       "artist": "doriko",
       "album": "ロミオとシンデレラ - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/93/2e/9f/932e9f07-68e9-0d9c-b390-d498507a1d97/PA00106837_0_155685_jacket.jpg/600x600bb.jpg",
-      "en": {
-        "title": "romeo and cinderella"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/93/2e/9f/932e9f07-68e9-0d9c-b390-d498507a1d97/PA00106837_0_155685_jacket.jpg/600x600bb.jpg"
     },
     "愛言葉ⅳ": {
       "title": "愛言葉Ⅳ",
@@ -738,10 +690,7 @@ window.SONG_MASTER = {
       "title": "チェリーポップ",
       "artist": "DECO*27 & 初音ミク",
       "album": "チェリーポップ - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/62/d0/3562d0bf-77ad-0c3e-00af-23e177df1288/4511820-60984.jpg/600x600bb.jpg",
-      "en": {
-        "title": "cherry pop"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/62/d0/3562d0bf-77ad-0c3e-00af-23e177df1288/4511820-60984.jpg/600x600bb.jpg"
     },
     "男の子の目的は何？": {
       "title": "会いたい夜 (feat. Macheri)",
@@ -1287,10 +1236,7 @@ window.SONG_MASTER = {
       "title": "メランコリーキッチン",
       "artist": "米津玄師",
       "album": "YANKEE",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/1e/4d/9d1e4da0-f56e-5375-a780-7dd04f06479b/00600406441225.rgb.jpg/600x600bb.jpg",
-      "en": {
-        "title": "melancholy kitchen"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/1e/4d/9d1e4da0-f56e-5375-a780-7dd04f06479b/00600406441225.rgb.jpg/600x600bb.jpg"
     },
     "slashyama": {
       "title": "slash",
@@ -1326,10 +1272,7 @@ window.SONG_MASTER = {
       "title": "恥ずかしいか青春は",
       "artist": "緑黄色社会",
       "album": "恥ずかしいか青春は - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/90/69/7a906962-bfef-8554-35ad-7f332f2168d7/4547366692822.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Is your youth embarrassing?"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/90/69/7a906962-bfef-8554-35ad-7f332f2168d7/4547366692822.jpg/600x600bb.jpg"
     },
     "恋するフォチュンクッキ＆あつまる＆ぴこぴこぐらむ＆ほし": {
       "title": "恋するフォーチュンクッキー",
@@ -1660,9 +1603,9 @@ window.SONG_MASTER = {
     },
     "キュトなカノジョ": {
       "title": "キュートなカノジョ",
-      "artist": "春猿火",
-      "album": "CREAM PUFF LIVE 2",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/24/18/0d241844-7ee4-5192-cd81-ca07eae4607a/ANTCD-46565.jpg/600x600bb.jpg",
+      "artist": "IZUMI",
+      "album": "PALETTE5",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/92/22/a1922258-5ccd-edba-3fdb-67721181c362/PCSP_03942.jpg/600x600bb.jpg",
       "en": {
         "title": "cute girlfriend"
       }
@@ -1779,13 +1722,10 @@ window.SONG_MASTER = {
       }
     },
     "君がいる世界へ一花依世界日本語版": {
-      "title": "かくれんぼ",
-      "artist": "優里",
-      "album": "かくれんぼ - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/53/46/be534605-c062-2cea-0e91-137f517a1e42/079175_J.jpg/600x600bb.jpg",
-      "en": {
-        "title": "hide and seek"
-      }
+      "title": "ブルーアンバー",
+      "artist": "back number",
+      "album": "ブルーアンバー - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/b9/bc/d5b9bc67-dc87-e451-1ccb-67f3e8b77aa6/25UMGIM41036.rgb.jpg/600x600bb.jpg"
     },
     "メルティランドナイトメア": {
       "title": "メルティランドナイトメア",
@@ -1939,9 +1879,9 @@ window.SONG_MASTER = {
     },
     "会心の一撃": {
       "title": "会心の一撃",
-      "artist": "yosugala",
+      "artist": "YOASOBI",
       "album": "会心の一撃 - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bc/ba/0f/bcba0f7e-4a26-a40f-f2c7-3cccd13f495b/PA00103372_0_153211_jacket.jpg/600x600bb.jpg"
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/74/12/7b741277-744a-e758-7ca5-67fd3adf6566/199806415856.jpg/600x600bb.jpg"
     },
     "テルの唄": {
       "title": "テルーの唄",
@@ -1976,8 +1916,8 @@ window.SONG_MASTER = {
     "やさしさに包まれたなら": {
       "title": "やさしさに包まれたなら",
       "artist": "荒井由実",
-      "album": "MISSLIM",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/52/9c/a0/529ca062-8a63-d1d7-5e6b-6774ba415dc2/00602567988229.rgb.jpg/600x600bb.jpg",
+      "album": "40周年記念ベストアルバム 日本の恋と、ユーミンと。",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a5/9d/29/a59d2913-c2a1-4d9c-78b2-0fa914eb3336/00602567997542.rgb.jpg/600x600bb.jpg",
       "en": {
         "title": "If you are surrounded by kindness"
       }
@@ -2049,10 +1989,7 @@ window.SONG_MASTER = {
       "title": "おきらくスーパースター",
       "artist": "小廻こま",
       "album": "おきらくスーパースター - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/e1/72/6ce17270-d5d0-2a8c-850c-9c27a29b6e8e/PA00223558_0_250996_jacket.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Okiraku Super Star"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/e1/72/6ce17270-d5d0-2a8c-850c-9c27a29b6e8e/PA00223558_0_250996_jacket.jpg/600x600bb.jpg"
     },
     "告知b": {
       "title": "蛾 feat. ハシシ",
