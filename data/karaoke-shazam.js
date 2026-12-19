@@ -614,14 +614,14 @@ window.KARAOKE_SHAZAM = {
   },
   "AInQgd85za4": {
     "status": "error",
-    "attempts": 2,
-    "attemptedAt": "2026-12-19T00:01:25.928360+00:00",
+    "attempts": 3,
+    "attemptedAt": "2026-12-19T00:07:29.081266+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "9y8AwmTDTFQ": {
-    "status": "error",
-    "attempts": 4,
-    "attemptedAt": "2026-12-19T00:00:35.959402+00:00",
+    "status": "skip",
+    "attempts": 5,
+    "attemptedAt": "2026-12-19T00:07:21.002905+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "28sWbaiMtbA": {
@@ -643,9 +643,9 @@ window.KARAOKE_SHAZAM = {
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "TkAxQl9XdOw": {
-    "status": "error",
-    "attempts": 4,
-    "attemptedAt": "2026-12-18T23:59:44.112568+00:00",
+    "status": "skip",
+    "attempts": 5,
+    "attemptedAt": "2026-12-19T00:07:13.023078+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "7xEEDr_2y54": {
