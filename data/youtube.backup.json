@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-20T09:47:23.695Z",
+  "updatedAt": "2026-12-20T16:24:21.062Z",
   "streams": [
-    {
-      "id": "S4masoplTY0",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T08:40:14Z",
-      "status": "live"
-    },
     {
       "id": "C5WXwrcgeXk",
       "memberId": "yura",
@@ -20,22 +11,22 @@
       "status": "live"
     },
     {
-      "id": "E38uFzycMo8",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "title": "〖 30万人耐久歌枠 〗重大告知アリ‼絶対に迎えるぞ‼〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/E38uFzycMo8/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T10:00:00Z",
-      "status": "upcoming"
-    },
-    {
       "id": "bMEaLJ0i8Ck",
       "memberId": "rei",
       "member": "夕霧レイ",
       "title": "【 #8 VCRSTORY 】撃ち合いがんばる！！！⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/bMEaLJ0i8Ck/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T12:00:00Z",
-      "status": "upcoming"
+      "scheduledStartTime": "2026-12-20T13:15:28Z",
+      "status": "live"
+    },
+    {
+      "id": "WQqeJsEHxek",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "title": "【 #VCRSTORY🌈Day8 】絵の依頼をこなすイラストレーター(本職)【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/WQqeJsEHxek/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-20T15:36:57Z",
+      "status": "live"
     },
     {
       "id": "mZl7QBu4ZlM",
@@ -112,6 +103,76 @@
   ],
   "videos": [
     {
+      "id": "sQy-OixJy5Q",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/sQy-OixJy5Q/hqdefault.jpg?v=6b280098",
+      "publishedAt": "2026-12-20T16:21:44Z",
+      "live": false
+    },
+    {
+      "id": "GOvm2sFV-_Q",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/GOvm2sFV-_Q/hqdefault.jpg?v=6b27cd47",
+      "publishedAt": "2026-12-20T16:21:37Z",
+      "live": false
+    },
+    {
+      "id": "WQqeJsEHxek",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day8 】絵の依頼をこなすイラストレーター(本職)【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/WQqeJsEHxek/hqdefault.jpg?v=6b27f558",
+      "publishedAt": "2026-12-20T15:36:57Z",
+      "live": false
+    },
+    {
+      "id": "S4masoplTY0",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg",
+      "publishedAt": "2026-12-20T13:19:42Z",
+      "live": false
+    },
+    {
+      "id": "bMEaLJ0i8Ck",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #8 VCRSTORY 】撃ち合いがんばる！！！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/bMEaLJ0i8Ck/hqdefault.jpg?v=6b27676e",
+      "publishedAt": "2026-12-20T13:15:28Z",
+      "live": false
+    },
+    {
+      "id": "E38uFzycMo8",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 30万人耐久歌枠 〗重大告知アリ‼絶対に迎えるぞ‼〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/E38uFzycMo8/hqdefault.jpg",
+      "publishedAt": "2026-12-20T12:35:53Z",
+      "live": false
+    },
+    {
+      "id": "wdBdOYzfhs8",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【クリスマス🎄】VTuberが3Dでオリジナルケーキを作ったら個性爆発してヤバイｗｗｗ",
+      "thumb": "https://i.ytimg.com/vi/wdBdOYzfhs8/hqdefault.jpg",
+      "publishedAt": "2026-12-20T10:00:07Z",
+      "live": false
+    },
+    {
       "id": "WcRbYtnuMao",
       "memberId": "tsukuri",
       "member": "眠雲ツクリ",
@@ -159,36 +220,6 @@
       "title": "【ボカロ厨集合】難読漢字メドレー歌ってみた！【小廻こま/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/MpRPOH2TYKM/hqdefault.jpg",
       "publishedAt": "2026-12-20T09:00:01Z",
-      "live": false
-    },
-    {
-      "id": "S4masoplTY0",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg?v=6b24d8c6",
-      "publishedAt": "2026-12-20T08:40:14Z",
-      "live": false
-    },
-    {
-      "id": "wdBdOYzfhs8",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【クリスマス🎄】VTuberが3Dでオリジナルケーキを作ったら個性爆発してヤバイｗｗｗ",
-      "thumb": "https://i.ytimg.com/vi/wdBdOYzfhs8/hqdefault.jpg",
-      "publishedAt": "2026-12-20T05:45:53Z",
-      "live": false
-    },
-    {
-      "id": "bMEaLJ0i8Ck",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #8 VCRSTORY 】撃ち合いがんばる！！！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/bMEaLJ0i8Ck/hqdefault.jpg?v=6b27676e",
-      "publishedAt": "2026-12-20T05:28:12Z",
       "live": false
     },
     {
@@ -249,16 +280,6 @@
       "title": "〖 恐応研式 恐怖診断 〗自分体張れます〖 眠雲ツクリ / ミリプロ 〗",
       "thumb": "https://i.ytimg.com/vi/qh7VgRSvoss/hqdefault.jpg",
       "publishedAt": "2026-12-19T13:57:02Z",
-      "live": false
-    },
-    {
-      "id": "E38uFzycMo8",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "〖 30万人耐久歌枠 〗重大告知アリ‼絶対に迎えるぞ‼〖 眠雲ツクリ / ミリプロ 〗",
-      "thumb": "https://i.ytimg.com/vi/E38uFzycMo8/hqdefault.jpg?v=6b265ebe",
-      "publishedAt": "2026-12-19T10:38:52Z",
       "live": false
     },
     {
@@ -362,16 +383,6 @@
       "live": false
     },
     {
-      "id": "GOvm2sFV-_Q",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】飲む前に歌う！！【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/GOvm2sFV-_Q/hqdefault.jpg?v=6b2548ff",
-      "publishedAt": "2026-12-18T14:53:51Z",
-      "live": false
-    },
-    {
       "id": "9s6Lh06dD6Q",
       "memberId": "mahoro",
       "member": "鹿乃まほろ",
@@ -390,38 +401,9 @@
       "thumb": "https://i.ytimg.com/vi/oM59lDPtOc4/hqdefault.jpg",
       "publishedAt": "2026-12-18T11:08:42Z",
       "live": false
-    },
-    {
-      "id": "IGkuG2eFmyk",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "アスノヨゾラ哨戒班 arrange ver. / 海琳あおい (cover)",
-      "thumb": "https://i.ytimg.com/vi/IGkuG2eFmyk/hqdefault.jpg",
-      "publishedAt": "2026-12-18T11:00:08Z",
-      "live": false
-    },
-    {
-      "id": "yNwlvLQeHe0",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【みんなで】デビットビット 歌ってみた【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/yNwlvLQeHe0/hqdefault.jpg",
-      "publishedAt": "2026-12-18T09:00:38Z",
-      "live": false
     }
   ],
   "live": [
-    {
-      "id": "S4masoplTY0",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 TEAMFIGHT TACTICS 】#FAST8 DAY3！本番⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/S4masoplTY0/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-20T08:40:14Z",
-      "status": "live"
-    },
     {
       "id": "C5WXwrcgeXk",
       "memberId": "yura",
@@ -429,6 +411,24 @@
       "title": "【VCR STORY┆DAY 08】出張用の車探すぞ～！！！！【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/C5WXwrcgeXk/hqdefault.jpg",
       "scheduledStartTime": "2026-12-20T09:00:53Z",
+      "status": "live"
+    },
+    {
+      "id": "bMEaLJ0i8Ck",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #8 VCRSTORY 】撃ち合いがんばる！！！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/bMEaLJ0i8Ck/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-20T13:15:28Z",
+      "status": "live"
+    },
+    {
+      "id": "WQqeJsEHxek",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "title": "【 #VCRSTORY🌈Day8 】絵の依頼をこなすイラストレーター(本職)【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/WQqeJsEHxek/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-20T15:36:57Z",
       "status": "live"
     }
   ]
