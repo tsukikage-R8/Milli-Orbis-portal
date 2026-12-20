@@ -1,11 +1,19 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "GOvm2sFV-_Q",
+    "memberId": "raco",
+    "publishedAt": "2026-12-20",
+    "title": "【歌枠】リクエストタイム多めかも？【音ノ瀬らこ/ミリプロ】",
+    "duration": 12793,
+    "songs": []
+  },
+  {
     "id": "E38uFzycMo8",
     "memberId": "tsukuri",
     "publishedAt": "2026-12-19",
     "title": "〖 30万人耐久歌枠 〗重大告知アリ‼絶対に迎えるぞ‼〖 眠雲ツクリ / ミリプロ 〗",
-    "duration": 0,
+    "duration": 8511,
     "songs": []
   },
   {
