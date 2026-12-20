@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-12-19T22:37:16.085Z",
+  "updatedAt": "2026-12-20T02:33:50.204Z",
   "streams": [
     {
       "id": "_6RgT3HKMdM",
       "memberId": "aoi",
       "member": "海琳あおい",
-      "title": "【歌枠】20万人耐久！！いくぞおおおおおおおお！！！！！【海琳あおい/ミリプロ】",
+      "title": "【歌枠】20万人耐久→達成したので記念歌枠🐢🎉【海琳あおい/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/_6RgT3HKMdM/hqdefault.jpg",
       "scheduledStartTime": "2026-12-20T03:00:00Z",
+      "status": "upcoming"
+    },
+    {
+      "id": "C5WXwrcgeXk",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 08】出張用の車探すぞ～！！！！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/C5WXwrcgeXk/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-20T09:00:00Z",
       "status": "upcoming"
     },
     {
@@ -93,6 +102,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "C5WXwrcgeXk",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 08】出張用の車探すぞ～！！！！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/C5WXwrcgeXk/hqdefault.jpg?v=6b273c6a",
+      "publishedAt": "2026-12-20T02:19:41Z",
+      "live": false
+    },
     {
       "id": "gYSFtNozhwA",
       "memberId": "mahoro",
@@ -248,7 +267,7 @@
       "memberId": "aoi",
       "member": "海琳あおい",
       "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "【歌枠】20万人耐久！！いくぞおおおおおおおお！！！！！【海琳あおい/ミリプロ】",
+      "title": "【歌枠】20万人耐久→達成したので記念歌枠🐢🎉【海琳あおい/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/_6RgT3HKMdM/hqdefault.jpg?v=6b257050",
       "publishedAt": "2026-12-18T17:41:32Z",
       "live": false
@@ -381,16 +400,6 @@
       "title": "【VCR STORY┆DAY 05】今日も全力メカニック‼️【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/NaKGTNjKRpE/hqdefault.jpg",
       "publishedAt": "2026-12-17T18:42:29Z",
-      "live": false
-    },
-    {
-      "id": "7mCw_gIheU0",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "【VCR STORY ￤ 5日目】今日は何人救えるかな🎶【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/7mCw_gIheU0/hqdefault.jpg",
-      "publishedAt": "2026-12-17T18:14:46Z",
       "live": false
     }
   ],

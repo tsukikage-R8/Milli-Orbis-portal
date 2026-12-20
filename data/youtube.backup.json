@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-19T16:07:40.712Z",
+  "updatedAt": "2026-12-19T22:37:16.085Z",
   "streams": [
-    {
-      "id": "ba2EgeYOWLk",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈Day7 】まったりカフェ経営～💃【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/ba2EgeYOWLk/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T09:34:54Z",
-      "status": "live"
-    },
-    {
-      "id": "gYSFtNozhwA",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【雑談】今週もお疲れ様！チルゲーをしながらおしゃべりしよう【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/gYSFtNozhwA/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T13:01:05Z",
-      "status": "live"
-    },
-    {
-      "id": "fLHCIZ_x3No",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 07】今日も働く！※帰宅次第【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/fLHCIZ_x3No/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T14:14:25Z",
-      "status": "live"
-    },
-    {
-      "id": "IpdL48N8UiM",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #7 VCRSTORY 】パラゴンにV12積むぞ！！！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/IpdL48N8UiM/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T14:30:02Z",
-      "status": "live"
-    },
     {
       "id": "_6RgT3HKMdM",
       "memberId": "aoi",
@@ -130,14 +94,14 @@
   ],
   "videos": [
     {
-      "id": "IpdL48N8UiM",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #7 VCRSTORY 】パラゴンにV12積むぞ！！！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/IpdL48N8UiM/hqdefault.jpg?v=6b2691a5",
-      "publishedAt": "2026-12-19T14:30:02Z",
-      "live": false
+      "id": "gYSFtNozhwA",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【雑談】今週もお疲れ様！チルゲーをしながらおしゃべりしよう【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/gYSFtNozhwA/hqdefault.jpg",
+      "publishedAt": "2026-12-19T22:17:10Z",
+      "live": true
     },
     {
       "id": "fLHCIZ_x3No",
@@ -145,8 +109,28 @@
       "member": "ゆらぎゆら",
       "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
       "title": "【VCR STORY┆DAY 07】今日も働く！※帰宅次第【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/fLHCIZ_x3No/hqdefault.jpg?v=6b263fcd",
-      "publishedAt": "2026-12-19T14:14:25Z",
+      "thumb": "https://i.ytimg.com/vi/fLHCIZ_x3No/hqdefault.jpg",
+      "publishedAt": "2026-12-19T19:31:28Z",
+      "live": false
+    },
+    {
+      "id": "ba2EgeYOWLk",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day7 】まったりカフェ経営～💃【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ba2EgeYOWLk/hqdefault.jpg",
+      "publishedAt": "2026-12-19T18:42:27Z",
+      "live": false
+    },
+    {
+      "id": "IpdL48N8UiM",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #7 VCRSTORY 】パラゴンにV12積むぞ！！！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/IpdL48N8UiM/hqdefault.jpg",
+      "publishedAt": "2026-12-19T18:29:02Z",
       "live": false
     },
     {
@@ -170,16 +154,6 @@
       "live": false
     },
     {
-      "id": "gYSFtNozhwA",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【雑談】今週もお疲れ様！チルゲーをしながらおしゃべりしよう【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/gYSFtNozhwA/hqdefault.jpg?v=6b262f11",
-      "publishedAt": "2026-12-19T13:01:05Z",
-      "live": true
-    },
-    {
       "id": "E38uFzycMo8",
       "memberId": "tsukuri",
       "member": "眠雲ツクリ",
@@ -187,16 +161,6 @@
       "title": "〖 30万人耐久歌枠 〗重大告知アリ‼絶対に迎えるぞ‼〖 眠雲ツクリ / ミリプロ 〗",
       "thumb": "https://i.ytimg.com/vi/E38uFzycMo8/hqdefault.jpg?v=6b265ebe",
       "publishedAt": "2026-12-19T10:38:52Z",
-      "live": false
-    },
-    {
-      "id": "ba2EgeYOWLk",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【 #VCRSTORY🌈Day7 】まったりカフェ経営～💃【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/ba2EgeYOWLk/hqdefault.jpg?v=6b264e36",
-      "publishedAt": "2026-12-19T09:34:54Z",
       "live": false
     },
     {
@@ -430,42 +394,5 @@
       "live": false
     }
   ],
-  "live": [
-    {
-      "id": "ba2EgeYOWLk",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈Day7 】まったりカフェ経営～💃【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/ba2EgeYOWLk/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T09:34:54Z",
-      "status": "live"
-    },
-    {
-      "id": "gYSFtNozhwA",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "title": "【雑談】今週もお疲れ様！チルゲーをしながらおしゃべりしよう【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/gYSFtNozhwA/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T13:01:05Z",
-      "status": "live"
-    },
-    {
-      "id": "fLHCIZ_x3No",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 07】今日も働く！※帰宅次第【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/fLHCIZ_x3No/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T14:14:25Z",
-      "status": "live"
-    },
-    {
-      "id": "IpdL48N8UiM",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #7 VCRSTORY 】パラゴンにV12積むぞ！！！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/IpdL48N8UiM/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-19T14:30:02Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }

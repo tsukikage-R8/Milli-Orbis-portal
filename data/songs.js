@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-20",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -389,6 +389,61 @@ window.SONGS = {
     }
   ],
   "covers": [
+    {
+      "title": "初めての恋が終わる時 / ryo(supercell) - 鹿乃まほろ cover.",
+      "key": "初めての恋が終わる時ryo-.",
+      "urls": [
+        {
+          "id": "kYnzIRLH6yg",
+          "memberId": "mahoro",
+          "publishedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "title": "アスノヨゾラ哨戒班 arrange ver.",
+      "key": "アスノヨゾラ哨戒班arrangever.",
+      "urls": [
+        {
+          "id": "IGkuG2eFmyk",
+          "memberId": "aoi",
+          "publishedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "title": "スピカ／小廻こま（cover）",
+      "key": "スピカ",
+      "urls": [
+        {
+          "id": "q3tEzgAzLso",
+          "memberId": "koma",
+          "publishedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "title": "恥ずかしいか青春は",
+      "key": "恥ずかしいか青春は",
+      "urls": [
+        {
+          "id": "TPAiqUKKLdc",
+          "memberId": "raco",
+          "publishedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "title": "メランコリーキッチン",
+      "key": "メランコリキッチン",
+      "urls": [
+        {
+          "id": "d8GHIy2N9zw",
+          "memberId": "nono",
+          "publishedAt": "2026-12-20"
+        }
+      ]
+    },
     {
       "title": "キミに100パーセント",
       "key": "キミに100パセント",
@@ -2974,17 +3029,6 @@ window.SONGS = {
       }
     },
     {
-      "title": "メランコリーキッチン",
-      "key": "メランコリキッチン",
-      "urls": [
-        {
-          "id": "d8GHIy2N9zw",
-          "memberId": "nono",
-          "publishedAt": "2026-12-07"
-        }
-      ]
-    },
-    {
       "title": "slash",
       "key": "slashyama",
       "urls": [
@@ -2992,17 +3036,6 @@ window.SONGS = {
           "id": "mFz6EzH2v54",
           "memberId": "nono",
           "publishedAt": "2025-04-22"
-        }
-      ]
-    },
-    {
-      "title": "スピカ／小廻こま（cover）",
-      "key": "スピカ",
-      "urls": [
-        {
-          "id": "q3tEzgAzLso",
-          "memberId": "koma",
-          "publishedAt": "2026-12-15"
         }
       ]
     },
@@ -3030,17 +3063,6 @@ window.SONGS = {
       "en": {
         "title": "A faint flower"
       }
-    },
-    {
-      "title": "恥ずかしいか青春は",
-      "key": "恥ずかしいか青春は",
-      "urls": [
-        {
-          "id": "TPAiqUKKLdc",
-          "memberId": "raco",
-          "publishedAt": "2026-12-12"
-        }
-      ]
     },
     {
       "title": "恋するフォーチュンクッキー",
@@ -3139,17 +3161,6 @@ window.SONGS = {
           "id": "8GrmzSxxJkI",
           "memberId": "liz",
           "publishedAt": "2026-06-27"
-        }
-      ]
-    },
-    {
-      "title": "初めての恋が終わる時 / ryo(supercell) - 鹿乃まほろ cover.",
-      "key": "初めての恋が終わる時ryo-.",
-      "urls": [
-        {
-          "id": "kYnzIRLH6yg",
-          "memberId": "mahoro",
-          "publishedAt": "2026-12-19"
         }
       ]
     },
