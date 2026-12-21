@@ -650,14 +650,14 @@ window.KARAOKE_SHAZAM = {
   },
   "7xEEDr_2y54": {
     "status": "error",
-    "attempts": 3,
-    "attemptedAt": "2026-12-21T12:02:34.685787+00:00",
+    "attempts": 4,
+    "attemptedAt": "2026-12-21T21:09:35.299831+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "NfH8zC9jEVk": {
-    "status": "skip",
-    "attempts": 5,
-    "attemptedAt": "2026-12-14T18:36:02.299204+00:00",
+    "status": "error",
+    "attempts": 1,
+    "attemptedAt": "2026-12-21T21:08:39.968343+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "Kd_qD_KO3cs": {
@@ -730,6 +730,12 @@ window.KARAOKE_SHAZAM = {
     "status": "skip",
     "attempts": 5,
     "attemptedAt": "2026-12-21T03:52:41.380747+00:00",
+    "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
+  },
+  "UPW697-HqGw": {
+    "status": "error",
+    "attempts": 1,
+    "attemptedAt": "2026-12-21T21:07:41.676019+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   }
 };
