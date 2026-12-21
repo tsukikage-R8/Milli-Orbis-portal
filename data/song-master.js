@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-album-arts.js（変更しないでください） */
 window.SONG_MASTER = {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "songs": {
     "123": {
       "title": "1・2・3",
@@ -193,9 +193,9 @@ window.SONG_MASTER = {
     },
     "surges＆": {
       "title": "Surges",
-      "artist": "Orangestar",
+      "artist": "m",
       "album": "Surges - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/93/65/f8936589-9412-28c5-bba5-5de355fe34b7/859757272648_cover.jpg/600x600bb.jpg"
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/8d/1b/d38d1baf-7312-ee15-f952-8fc668c7a9a3/4562424562909.jpg/600x600bb.jpg"
     },
     "helpme,erinnnnnn!!": {
       "title": "Help me, ERINNNNNN!!",
@@ -285,13 +285,10 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/05/9d/f2/059df254-f389-2b79-133d-6a0ed2fadbdb/jacket_SRCL06599B00Z_550.jpg/600x600bb.jpg"
     },
     "夏色えがおで1,2,jump!": {
-      "title": "夏色えがおで1,2,Jump!",
-      "artist": "μ's",
-      "album": "μ's Complete BEST BOX Chapter.01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/42/d5/c642d5f1-c39c-fa71-9e82-0687bb89c8bb/4540774907212.png/600x600bb.jpg",
-      "en": {
-        "title": "Summer color picture 1,2,Jump!"
-      }
+      "title": "夏色えがおで1,2,Jump! (MAKI Mix)",
+      "artist": "西木野真姫(CV.Pile)",
+      "album": "ラブライブ! Solo Live! Collection from μ's 西木野真姫 TRUE DIVA",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/aa/3a/75aa3a6b-ef2e-0163-b929-4053a8218926/4540774200597.png/600x600bb.jpg"
     },
     "カゲロウデイズfeat.": {
       "title": "カゲロウデイズ",
@@ -417,13 +414,10 @@ window.SONG_MASTER = {
       }
     },
     "フィナレ。": {
-      "title": "フィナーレ。",
-      "artist": "eill",
-      "album": "プレロマンス / フィナーレ。 - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5d/c4/3b/5dc43ba7-a92b-af19-6cda-64d366e9407c/PCSP_04381_A.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Finale."
-      }
+      "title": "フィナーレ",
+      "artist": "トビー・フォックス",
+      "album": "UNDERTALE サウンドトラック",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/78/32/dd7832db-4ba8-a363-2838-c14e94b8c986/811576030076.png/600x600bb.jpg"
     },
     "おやすみ泣き声、さよなら姫": {
       "title": "蛍の光",
@@ -1176,10 +1170,13 @@ window.SONG_MASTER = {
       }
     },
     "マシャルマキシマイザ": {
-      "title": "マーシャル・マキシマイザー (feat. 可不)",
-      "artist": "柊マグネタイト",
-      "album": "KAF+YOU KAFU COMPILATION ALBUM シンメトリー",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6a/25/39/6a2539f1-882e-9822-3876-14ec354ca6e6/ANTCD-46511.jpg/600x600bb.jpg"
+      "title": "マーシャル・マキシマイザー",
+      "artist": "吉乃",
+      "album": "PALETTE5",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/92/22/a1922258-5ccd-edba-3fdb-67721181c362/PCSP_03942.jpg/600x600bb.jpg",
+      "en": {
+        "title": "marshall maximizer"
+      }
     },
     "きゅうくらりん": {
       "title": "きゅうくらりん",
@@ -1695,7 +1692,7 @@ window.SONG_MASTER = {
       "title": "执笔江湖",
       "artist": "王富貴",
       "album": "执笔江湖 - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/22/ed/0b/22ed0bd6-9e41-f161-6037-f2ce99b1d45e/4894894710758.jpg/600x600bb.jpg"
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ae/14/f0/ae14f0a3-70b4-7467-0912-03cd423fe492/cover.jpg/600x600bb.jpg"
     },
     "この世界を愛したい.": {
       "title": "優しさの記憶",
@@ -1755,10 +1752,10 @@ window.SONG_MASTER = {
       }
     },
     "ハイタ": {
-      "title": "マリーゴールド",
+      "title": "君はロックを聴かない",
       "artist": "あいみょん",
-      "album": "マリーゴールド - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/34/90/67349087-0609-2be4-4963-fd4682ae8c46/190295600341.jpg/600x600bb.jpg"
+      "album": "青春のエキサイトメント",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/7b/7c/d87b7cfd-c88c-1003-bc5d-883882043e33/190295747138.jpg/600x600bb.jpg"
     },
     "打上花火": {
       "title": "打上花火",
@@ -1803,10 +1800,10 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a9/e1/66/a9e16604-aad7-5de7-64ba-da4e1a52fd59/4562251593312_cover.jpg/600x600bb.jpg"
     },
     "東京レトロいました": {
-      "title": "灯火",
-      "artist": "Vaundy",
-      "album": "strobo",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/89/00/09890002-b2de-3637-39b2-f6c2d34d0e93/197189854859.jpg/600x600bb.jpg"
+      "title": "花束を君に",
+      "artist": "宇多田ヒカル",
+      "album": "Fantôme",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/c7/f7/33c7f769-589b-9c48-fe2f-e2d0a4781ec4/16UMGIM59612.rgb.jpg/600x600bb.jpg"
     },
     "繰り返し一粒いました": {
       "title": "夜に駆ける",
@@ -2249,8 +2246,8 @@ window.SONG_MASTER = {
     "ジングルベル🔔": {
       "title": "ジングルベル (オルゴール)",
       "artist": "azuqilin",
-      "album": "クリスマスオルゴール ベストセレクト",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/ad/a0/34ada0cf-96a8-4c88-a728-ad1caa515113/4550797542284_cover.jpg/600x600bb.jpg"
+      "album": "12月に聴きたい!クリスマスオルゴール 人気曲",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/29/71/042971b6-f512-68cd-3a99-f182b23889a1/4550797542321_cover.jpg/600x600bb.jpg"
     },
     "たばこ": {
       "title": "たばこ",
@@ -2481,10 +2478,10 @@ window.SONG_MASTER = {
       }
     },
     "すぱなチャット": {
-      "title": "SHAMPOO",
-      "artist": "PUNPEE, BIM & Elle Teresa",
-      "album": "Iced Out - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/2f/d4/3f2fd442-0514-722f-1dba-dd0f2403a098/4573268541708_cover.png/600x600bb.jpg"
+      "title": "Streamer",
+      "artist": "すとぷり",
+      "album": "Streamer - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/23/6c/30/236c30da-7cc3-24bd-d526-0dcf2eccf69a/20UMGIM70644.rgb.jpg/600x600bb.jpg"
     },
     "名言": {
       "title": "名言",
@@ -2589,10 +2586,10 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/ab/32/d8ab329d-c809-7049-853f-58a77d7c9bdb/4534530132062.jpg/600x600bb.jpg"
     },
     "お披露目2": {
-      "title": "ノーダウト",
-      "artist": "Official髭男dism",
-      "album": "ノーダウト - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/96/f6/f996f6a8-565d-9b10-890a-699ad454cd3e/PCCA_70529.jpg/600x600bb.jpg"
+      "title": "Dynamite",
+      "artist": "BTS",
+      "album": "Dynamite - EP",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/85/49/39/854939f9-ff03-9d1c-e336-52df61921d4f/20UMGIM71057.rgb.jpg/600x600bb.jpg"
     },
     "お披露目3": {
       "title": "高嶺の花子さん",
