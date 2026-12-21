@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:51:45.064Z",
+  "updatedAt": "2026-12-21T11:17:09.365Z",
   "streams": [
     {
       "id": "mZl7QBu4ZlM",
@@ -75,6 +75,36 @@
     }
   ],
   "videos": [
+    {
+      "id": "4dDX5KvRmsA",
+      "memberId": "liz",
+      "member": "雨夜リズ",
+      "channelTitle": "雨夜リズ / Amayo Liz",
+      "title": "【みんなで】『ブリキノダンス』歌ってみた#shorts 【雨夜リズ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/4dDX5KvRmsA/hqdefault.jpg",
+      "publishedAt": "2026-12-21T09:00:29Z",
+      "live": false
+    },
+    {
+      "id": "abSWxOwUKyw",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】一筆だけで伝えられる！？お絵描き伝言ゲーム！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/abSWxOwUKyw/hqdefault.jpg",
+      "publishedAt": "2026-12-21T09:00:14Z",
+      "live": false
+    },
+    {
+      "id": "a1DckRACnMM",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "【喧嘩勃発💥】Shortsオリ曲『もういっかい！』【音ノ瀬らこ/小廻こま】#ミリプロ",
+      "thumb": "https://i.ytimg.com/vi/a1DckRACnMM/hqdefault.jpg",
+      "publishedAt": "2026-12-21T09:00:03Z",
+      "live": false
+    },
     {
       "id": "OMGIUiUKL2Q",
       "memberId": "nono",
@@ -343,36 +373,6 @@
       "title": "【VCR STORY ￤ 6日目】のんびりまったりいきましょう【#あまかみらいぶ】",
       "thumb": "https://i.ytimg.com/vi/C9KaVExwqAQ/hqdefault.jpg",
       "publishedAt": "2026-12-18T15:42:26Z",
-      "live": false
-    },
-    {
-      "id": "Xd2K0LDoMa8",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【 #VCRSTORY🌈Day6 】Cafe de Cassにメニュー増やしたりする🎶【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Xd2K0LDoMa8/hqdefault.jpg",
-      "publishedAt": "2026-12-18T15:04:15Z",
-      "live": false
-    },
-    {
-      "id": "hIa1WSGTTHE",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】飲む前に歌う！！【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/hIa1WSGTTHE/hqdefault.jpg",
-      "publishedAt": "2026-12-18T14:59:05Z",
-      "live": false
-    },
-    {
-      "id": "9s6Lh06dD6Q",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【#VCRSTORY】今日はどんな出会いがあるのかな？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/9s6Lh06dD6Q/hqdefault.jpg",
-      "publishedAt": "2026-12-18T12:19:42Z",
       "live": false
     }
   ],

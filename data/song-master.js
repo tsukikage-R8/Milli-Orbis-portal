@@ -529,9 +529,9 @@ window.SONG_MASTER = {
     },
     "ロミオとシンデレラ": {
       "title": "ロミオとシンデレラ",
-      "artist": "doriko feat. 初音ミク",
-      "album": "Download (feat.初音ミク)",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7f/12/61/7f1261b0-de22-e103-012c-0563a654da69/825646170524.jpg/600x600bb.jpg",
+      "artist": "doriko",
+      "album": "ロミオとシンデレラ - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/93/2e/9f/932e9f07-68e9-0d9c-b390-d498507a1d97/PA00106837_0_155685_jacket.jpg/600x600bb.jpg",
       "en": {
         "title": "romeo and cinderella"
       }
@@ -705,10 +705,10 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/62/73/ab62738c-48bb-8d63-11f4-7278e56b4ba6/VEATP-34875.jpg/600x600bb.jpg"
     },
     "ヒバナ-deco*27shortby": {
-      "title": "Same Blue",
-      "artist": "Official髭男dism",
-      "album": "Same Blue - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/2b/64/8e2b64e9-85f2-2486-364d-e4b72c40f4c9/PCSP_06085_A.jpg/600x600bb.jpg"
+      "title": "The hole",
+      "artist": "King Gnu",
+      "album": "Sympa",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b4/58/4d/b4584d3a-4c82-ba50-9856-8fd7028f4029/jacket_BVCL00930B00Z_550.jpg/600x600bb.jpg"
     },
     "モニタリング-deco*27shortby": {
       "title": "アゲイン",
@@ -1848,10 +1848,13 @@ window.SONG_MASTER = {
       }
     },
     "嘘つきは恋のはじまりarrangever.40mp": {
-      "title": "Sharon",
-      "artist": "Official髭男dism",
-      "album": "Rejoice",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/35/b0/5e35b0e7-4c59-d77b-5856-5edc4413adae/PCCA_06304_A.jpg/600x600bb.jpg"
+      "title": "バンド",
+      "artist": "back number",
+      "album": "もしも生まれ変わったならそっとこんな声になって",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/23/a7/1023a79c-dc39-dd88-2d4e-6e259455b76f/24UMGIM90423.rgb.jpg/600x600bb.jpg",
+      "en": {
+        "title": "band"
+      }
     },
     "会いたい《想见你想见你想见你》": {
       "title": "输入法记得你",
@@ -2058,12 +2061,12 @@ window.SONG_MASTER = {
       }
     },
     "クライヤいました": {
-      "title": "115万キロのフィルム",
-      "artist": "Official髭男dism",
-      "album": "エスカパレード",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/40/e8/2d/40e82dfb-55b4-7016-1127-357ab78d3f7f/jk.jpg/600x600bb.jpg",
+      "title": "白日",
+      "artist": "King Gnu",
+      "album": "白日 - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/b8/ef/3eb8ef78-c575-eb81-f982-aaec74b5fe53/jacket_BVXX01177B00Z_550.jpg/600x600bb.jpg",
       "en": {
-        "title": "1.15 million kilometers of film"
+        "title": "daylight"
       }
     },
     "アイロニいました": {
@@ -2619,13 +2622,10 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/f9/06/5bf9064c-9e3c-005f-22c8-0ad331a55c84/4547366741339.jpg/600x600bb.jpg"
     },
     "godknows...": {
-      "title": "君がくれた夏",
-      "artist": "家入レオ",
-      "album": "5th Anniversary Best",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/83/3d/f3/833df3eb-081b-fa44-79bf-45b4d9aefa7c/VEATP-34005.jpg/600x600bb.jpg",
-      "en": {
-        "title": "The summer you gave me"
-      }
+      "title": "LOOP",
+      "artist": "SIRUP",
+      "album": "SIRUP EP2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/0e/54/d70e54e8-fd86-ecc8-7eb7-106bb130120b/4538182763476_cov.jpg/600x600bb.jpg"
     },
     "気まぐれロマンティック": {
       "title": "気まぐれロマンティック",
@@ -3030,10 +3030,13 @@ window.SONG_MASTER = {
       }
     },
     "お披露目2": {
-      "title": "Dynamite",
-      "artist": "BTS",
-      "album": "Dynamite - EP",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/85/49/39/854939f9-ff03-9d1c-e336-52df61921d4f/20UMGIM71057.rgb.jpg/600x600bb.jpg"
+      "title": "虹",
+      "artist": "菅田 将暉",
+      "album": "虹 - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/b0/3e/2eb03e07-08bf-df9e-2815-1b88f8146e79/4547366482928.jpg/600x600bb.jpg",
+      "en": {
+        "title": "rainbow"
+      }
     },
     "お披露目3": {
       "title": "高嶺の花子さん",
