@@ -52,7 +52,7 @@ window.KARAOKE = [
     "duration": 4682,
     "songs": [],
     "en": {
-      "title": "[Song Frame] Can I join you on your lunch break? As much as possible song frame week 〖 Negumo Tsukuri / Millipro 〗"
+      "title": "[Song Frame] Can I join you on your lunch break? Song frame week as much as possible 〖 Negumo Tsukuri / Millipro 〗"
     }
   },
   {
@@ -63,7 +63,7 @@ window.KARAOKE = [
     "duration": 6193,
     "songs": [],
     "en": {
-      "title": "〖 Song frame 〗I want to say goodbye to everyone, song frame week as much as possible 〖 Nemugumo Tsukuri / MilliPro〗"
+      "title": "〖 Song frame 〗I want to say goodbye to everyone, as much as possible during the song frame week 〖 Nemugumo Tsukuri / MilliPro〗"
     }
   },
   {
@@ -576,7 +576,7 @@ window.KARAOKE = [
     "duration": 9408,
     "songs": [],
     "en": {
-      "title": "[Song Frame] We can finally stream!! ️ [Ameya Liz/MilliPro]"
+      "title": "[Song Frame] We can finally stream!! ️ [Ameya Liz/Millipro]"
     }
   },
   {
@@ -620,7 +620,7 @@ window.KARAOKE = [
     "duration": 8407,
     "songs": [],
     "en": {
-      "title": "[Song frame] There might be a lot of request time 🎶 [Rako Otonose / MilliPro]"
+      "title": "[Song frame] There may be a lot of request time 🎶 [Rako Otonose / MilliPro]"
     }
   },
   {
@@ -719,7 +719,7 @@ window.KARAOKE = [
     "duration": 8143,
     "songs": [],
     "en": {
-      "title": "[Song Frame] Last distribution before moving!! ️ [Ameya Liz/MilliPro]"
+      "title": "[Song Frame] Last distribution before moving!! ️ [Ameya Liz/Millipro]"
     }
   },
   {
@@ -895,7 +895,7 @@ window.KARAOKE = [
     "duration": 6973,
     "songs": [],
     "en": {
-      "title": "[Song frame] Today I'm in the mood for rock ⟡. · [Rei Yugiri/MilliPro]"
+      "title": "[Song frame] Today I'm in the mood for rock ⟡.· [Rei Yugiri/MilliPro]"
     }
   },
   {
@@ -972,7 +972,7 @@ window.KARAOKE = [
     "duration": 7184,
     "songs": [],
     "en": {
-      "title": "[Song frame] Looks like there will be a premiere release [Rako Otonose / MilliPro]"
+      "title": "[Song frame] It seems like there will be a premiere release [Rako Otonose / MilliPro]"
     }
   },
   {
@@ -994,7 +994,7 @@ window.KARAOKE = [
     "duration": 5751,
     "songs": [],
     "en": {
-      "title": "[Song frame] Let's do our best in October too ⟡.· [Rei Yugiri/MilliPro]"
+      "title": "[Song frame] Let's do our best in October too ⟡. · [Rei Yugiri/MilliPro]"
     }
   },
   {
@@ -1016,7 +1016,7 @@ window.KARAOKE = [
     "duration": 6892,
     "songs": [],
     "en": {
-      "title": "[Song frame] Super hot announcement! Sing Nyo ⟡.· [Rei Yugiri/MilliPro]"
+      "title": "[Song frame] Super hot announcement! Singing ⟡.· [Rei Yugiri/MilliPro]"
     }
   },
   {
@@ -1181,7 +1181,7 @@ window.KARAOKE = [
     "duration": 7532,
     "songs": [],
     "en": {
-      "title": "[Song frame] Changed to song frame after recovering from illness ┊︎ #Otononono #Nononya"
+      "title": "[Song frame] Changed to song frame after recovery┊︎#Otononono#Nononya"
     }
   },
   {
@@ -1236,7 +1236,7 @@ window.KARAOKE = [
     "duration": 8418,
     "songs": [],
     "en": {
-      "title": "[Song chat] A jumble of people who want to sing and chat [Nemugumo Tsukuri / MilliPro]"
+      "title": "[Song Chat] A jumble of people who want to sing and chat [Nemugumo Tsukuri / MilliPro]"
     }
   },
   {
@@ -3009,7 +3009,7 @@ window.KARAOKE = [
       }
     ],
     "en": {
-      "title": "[Song frame] Yurutto Chilluttari song frame [Komawarikoma/MilliPro]"
+      "title": "[Song frame] Yurutto Chillutari song frame [Komawarikoma/MilliPro]"
     }
   },
   {

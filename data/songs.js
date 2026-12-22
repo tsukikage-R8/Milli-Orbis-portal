@@ -8,10 +8,7 @@ window.SONGS = {
       "publishedAt": "2026-11-21",
       "members": [
         "nono"
-      ],
-      "en": {
-        "title": "Princess Viral / Otononono (namigroove Remix)"
-      }
+      ]
     },
     {
       "id": "MG3I1rUs5v8",
@@ -19,10 +16,7 @@ window.SONGS = {
       "publishedAt": "2026-08-31",
       "members": [
         "liz"
-      ],
-      "en": {
-        "title": "NET CHOOSE SHOW - Ameya Liz (official)"
-      }
+      ]
     },
     {
       "id": "1UdnoJ6qgPs",
@@ -80,10 +74,7 @@ window.SONGS = {
       "publishedAt": "2025-11-22",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[Collapse 3rd] Fairy Winking - Kano [Elysia Image Song]"
-      }
+      ]
     },
     {
       "id": "Xb9MKKcVTK8",
@@ -102,10 +93,7 @@ window.SONGS = {
       "publishedAt": "2025-09-25",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[Narushio] Pale moonlight - Kano"
-      }
+      ]
     },
     {
       "id": "d-IGBfIo3lM",
@@ -121,10 +109,7 @@ window.SONGS = {
       "publishedAt": "2025-07-03",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "Kano “Hiraeth” Music Video"
-      }
+      ]
     },
     {
       "id": "On5N72vpDFU",
@@ -143,10 +128,7 @@ window.SONGS = {
       "publishedAt": "2025-02-10",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "Kano “Doppel original picture and reproduction Gengar” Music Video"
-      }
+      ]
     },
     {
       "id": "YiABCz7hPQE",
@@ -154,10 +136,7 @@ window.SONGS = {
       "publishedAt": "2025-01-02",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[Collapse: Star Rail] To the Moon / Kano [HoYoFair]"
-      }
+      ]
     },
     {
       "id": "uUX8zLoK3TI",
@@ -176,10 +155,7 @@ window.SONGS = {
       "publishedAt": "2024-10-23",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "Kano “Love and Sorrow” Music Video"
-      }
+      ]
     },
     {
       "id": "AayVsZmozVs",
@@ -198,10 +174,7 @@ window.SONGS = {
       "publishedAt": "2024-08-28",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "Kano “Metome” Music Video"
-      }
+      ]
     },
     {
       "id": "Hy4aFw7NHiw",
@@ -220,10 +193,7 @@ window.SONGS = {
       "publishedAt": "2024-04-19",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "Kano “Stereophonic” Music Video"
-      }
+      ]
     },
     {
       "id": "DTF5L6NHBDA",
@@ -231,10 +201,7 @@ window.SONGS = {
       "publishedAt": "2023-11-03",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[Snow Break: Forbidden Region Image Song] Aim! Descending to the sea [Kano]"
-      }
+      ]
     },
     {
       "id": "cJ-eRHxhE6A",
@@ -242,10 +209,7 @@ window.SONGS = {
       "publishedAt": "2023-01-03",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[Genshin MV - Yoimiya] Tonight Dance ~ Fireworks [Kano]"
-      }
+      ]
     },
     {
       "id": "bSibPLEYTY8",
@@ -253,10 +217,7 @@ window.SONGS = {
       "publishedAt": "2022-10-07",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "Kano “Ichigo Ichie Celebration” [OFFICIAL] “Uzaki-chan wants to play! ω” OP"
-      }
+      ]
     },
     {
       "id": "X0QIH_tp4Hg",
@@ -264,10 +225,7 @@ window.SONGS = {
       "publishedAt": "2021-03-22",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “Dear Brave” (short ver.) [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "yvtyw-HAyHA",
@@ -275,10 +233,7 @@ window.SONGS = {
       "publishedAt": "2021-03-22",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “HOPE” (short ver.) [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "GNkPJvVEm0s",
@@ -286,10 +241,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “Stella-rium” [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "UstE6yTlwcU",
@@ -297,10 +249,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “Dear Brave” [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "6BXKh4f6Vhw",
@@ -308,10 +257,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “Primastella” [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "im2tTHtR5YU",
@@ -319,10 +265,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “nameless” [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "l4Rp9GNXhU4",
@@ -330,10 +273,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “RERE” [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "z7EkuWkEyPc",
@@ -341,10 +281,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Sanctuary [Kano]"
-      }
+      ]
     },
     {
       "id": "A8jUgcSgcQg",
@@ -352,10 +289,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “day by day” (short ver.) [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "vDaBppdt5rw",
@@ -363,10 +297,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “29-Q” (short ver.) [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "DdedCMxUBl8",
@@ -374,10 +305,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “Daisy Blue” [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "Fppdf8foYoA",
@@ -385,10 +313,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “Ivy” [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "-J4PaiGgEPA",
@@ -396,10 +321,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “Fall in Spring” [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "XXOEO_i8tMk",
@@ -407,10 +329,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “Q” & “A” [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "QqSDGg_MlTw",
@@ -418,10 +337,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “HOPE” [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "GPo-g6tHH_4",
@@ -429,10 +345,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "[MV] Kano “Luka Luka☆Night Fever” [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "LS61xdsolis",
@@ -440,10 +353,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "Kano “The helpless god at midnight” [OFFICIAL]"
-      }
+      ]
     },
     {
       "id": "34nCX5AEXWY",
@@ -451,10 +361,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "Kano “Nadamesukashi Negotiation” [OFFICIAL] “Uzaki-chan wants to play!” OP"
-      }
+      ]
     },
     {
       "id": "dioEcz621Jg",
@@ -462,10 +369,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "KANO 2020remix"
-      }
+      ]
     },
     {
       "id": "ZkDEkUf6jlg",
@@ -473,10 +377,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "It must have been summer/Kano"
-      }
+      ]
     },
     {
       "id": "UX8_xSOZfUc",
@@ -484,10 +385,7 @@ window.SONGS = {
       "publishedAt": "2021-03-15",
       "members": [
         "mahoro"
-      ],
-      "en": {
-        "title": "Kano “Compass Song” [OFFICIAL] “Armor Musume Senki” ED"
-      }
+      ]
     }
   ],
   "covers": [
@@ -500,10 +398,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-12-20"
         }
-      ],
-      "en": {
-        "title": "When the first love ends / ryo(supercell) - Mahoro Kano cover."
-      }
+      ]
     },
     {
       "title": "アスノヨゾラ哨戒班 arrange ver.",
@@ -514,10 +409,7 @@ window.SONGS = {
           "memberId": "aoi",
           "publishedAt": "2026-12-20"
         }
-      ],
-      "en": {
-        "title": "Asuno Yozora Patrol Team arrange ver."
-      }
+      ]
     },
     {
       "title": "スピカ／小廻こま（cover）",
@@ -528,10 +420,7 @@ window.SONGS = {
           "memberId": "koma",
           "publishedAt": "2026-12-20"
         }
-      ],
-      "en": {
-        "title": "Spica/Komawarikoma (cover)"
-      }
+      ]
     },
     {
       "title": "恥ずかしいか青春は",
@@ -542,10 +431,7 @@ window.SONGS = {
           "memberId": "raco",
           "publishedAt": "2026-12-20"
         }
-      ],
-      "en": {
-        "title": "Is your youth embarrassing?"
-      }
+      ]
     },
     {
       "title": "メランコリーキッチン",
@@ -556,10 +442,7 @@ window.SONGS = {
           "memberId": "nono",
           "publishedAt": "2026-12-20"
         }
-      ],
-      "en": {
-        "title": "melancholy kitchen"
-      }
+      ]
     },
     {
       "title": "キミに100パーセント",
@@ -570,10 +453,7 @@ window.SONGS = {
           "memberId": "nuhu",
           "publishedAt": "2026-11-30"
         }
-      ],
-      "en": {
-        "title": "100% for you"
-      }
+      ]
     },
     {
       "title": "創聖のアクエリオン（AKINO） - 鹿乃まほろ cover.",
@@ -584,10 +464,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-11-28"
         }
-      ],
-      "en": {
-        "title": "Sousei no Aquarion (AKINO) - Mahoro Kano cover."
-      }
+      ]
     },
     {
       "title": "回る空うさぎ（Orangestar） - 鹿乃まほろ cover.",
@@ -598,10 +475,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-11-21"
         }
-      ],
-      "en": {
-        "title": "Spinning Sky Rabbit (Orangestar) - Mahoro Kano cover."
-      }
+      ]
     },
     {
       "title": "ぼうけんのしょがきえました！／夕霧レイ × 小廻こま（cover）",
@@ -617,10 +491,7 @@ window.SONGS = {
           "memberId": "rei",
           "publishedAt": "2026-11-21"
         }
-      ],
-      "en": {
-        "title": "My brain is cleared! / Yugiri Rei × Komaikoma (cover)"
-      }
+      ]
     },
     {
       "title": "しんでしまうとはなさけない！／小廻こま × 夕霧レイ（cover）",
@@ -636,10 +507,7 @@ window.SONGS = {
           "memberId": "rei",
           "publishedAt": "2026-11-21"
         }
-      ],
-      "en": {
-        "title": "Don't worry! /Komakoma × Rei Yugiri (cover)"
-      }
+      ]
     },
     {
       "title": "ニア",
@@ -650,10 +518,7 @@ window.SONGS = {
           "memberId": "yura",
           "publishedAt": "2026-11-21"
         }
-      ],
-      "en": {
-        "title": "Near"
-      }
+      ]
     },
     {
       "title": "真生活",
@@ -664,10 +529,7 @@ window.SONGS = {
           "memberId": "yura",
           "publishedAt": "2026-11-21"
         }
-      ],
-      "en": {
-        "title": "true life"
-      }
+      ]
     },
     {
       "title": "セレナーデ - なとり",
@@ -678,10 +540,7 @@ window.SONGS = {
           "memberId": "liz",
           "publishedAt": "2026-11-16"
         }
-      ],
-      "en": {
-        "title": "Serenade - Natori"
-      }
+      ]
     },
     {
       "title": "鬼ノ宴",
@@ -692,10 +551,7 @@ window.SONGS = {
           "memberId": "aoi",
           "publishedAt": "2026-11-16"
         }
-      ],
-      "en": {
-        "title": "Oni no Banquet"
-      }
+      ]
     },
     {
       "title": "月の浮かぶ海 - ゆらぎゆら",
@@ -706,10 +562,7 @@ window.SONGS = {
           "memberId": "yura",
           "publishedAt": "2026-11-04"
         }
-      ],
-      "en": {
-        "title": "The sea where the moon floats - Yuragi Yura"
-      }
+      ]
     },
     {
       "title": "ただ声一つ / ロクデナシ",
@@ -734,10 +587,7 @@ window.SONGS = {
           "memberId": "akubi",
           "publishedAt": "2026-11-16"
         }
-      ],
-      "en": {
-        "title": "Siren’s Siren – Yawn/Demon Speed (official)"
-      }
+      ]
     },
     {
       "title": "ブルーアンビエンス",
@@ -753,10 +603,7 @@ window.SONGS = {
           "memberId": "rei",
           "publishedAt": "2026-10-30"
         }
-      ],
-      "en": {
-        "title": "blue ambience"
-      }
+      ]
     },
     {
       "title": "Letters To Me - 鹿乃まほろ cover.",
@@ -767,10 +614,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-11-21"
         }
-      ],
-      "en": {
-        "title": "Letters To Me - Mahoro Kano cover."
-      }
+      ]
     },
     {
       "title": "さよーならまたいつか！",
@@ -781,10 +625,7 @@ window.SONGS = {
           "memberId": "akubi",
           "publishedAt": "2026-11-16"
         }
-      ],
-      "en": {
-        "title": "Goodbye, see you someday!"
-      }
+      ]
     },
     {
       "title": "奏（スキマスイッチ） - 鹿乃まほろ cover.",
@@ -795,10 +636,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-11-15"
         }
-      ],
-      "en": {
-        "title": "Kanade (Sukima Switch) - Mahoro Kano cover."
-      }
+      ]
     },
     {
       "title": "ギターと孤独と蒼い惑星 ／眠雲ツクリ（cover）",
@@ -809,10 +647,7 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-10-24"
         }
-      ],
-      "en": {
-        "title": "Guitar, Solitude, and Blue Planet / Nemugumo Tsukuri (cover)"
-      }
+      ]
     },
     {
       "title": "天ノ弱",
@@ -823,10 +658,7 @@ window.SONGS = {
           "memberId": "aoi",
           "publishedAt": "2026-10-18"
         }
-      ],
-      "en": {
-        "title": "Ten no Weak"
-      }
+      ]
     },
     {
       "title": "Henceforth",
@@ -848,10 +680,7 @@ window.SONGS = {
           "memberId": "raco",
           "publishedAt": "2026-09-30"
         }
-      ],
-      "en": {
-        "title": "debit bit"
-      }
+      ]
     },
     {
       "title": "これから",
@@ -862,10 +691,7 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-11-16"
         }
-      ],
-      "en": {
-        "title": "from now"
-      }
+      ]
     },
     {
       "title": "狂乱 Hey Kids!!",
@@ -890,10 +716,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-09-21"
         }
-      ],
-      "en": {
-        "title": "Takamine Hanako-san (back number) - Mahoro Kano cover."
-      }
+      ]
     },
     {
       "title": "ミカヅキ/酸欠少女さユり",
@@ -904,10 +727,7 @@ window.SONGS = {
           "memberId": "yura",
           "publishedAt": "2026-09-20"
         }
-      ],
-      "en": {
-        "title": "Mikazuki/Sayuri the Oxygen-Deficient Girl"
-      }
+      ]
     },
     {
       "title": "サウダージ",
@@ -918,10 +738,7 @@ window.SONGS = {
           "memberId": "akubi",
           "publishedAt": "2026-09-14"
         }
-      ],
-      "en": {
-        "title": "saudade"
-      }
+      ]
     },
     {
       "title": "ラグトレイン",
@@ -937,10 +754,7 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-07-04"
         }
-      ],
-      "en": {
-        "title": "rag train"
-      }
+      ]
     },
     {
       "title": "Surges",
@@ -967,10 +781,7 @@ window.SONGS = {
           "memberId": "koma",
           "publishedAt": "2026-09-04"
         }
-      ],
-      "en": {
-        "title": "Help me, ERINNNNNN!!/Komawarikoma (cover)"
-      }
+      ]
     },
     {
       "title": "ワールド・ランプシェード ／眠雲ツクリ（cover）",
@@ -981,10 +792,7 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-09-03"
         }
-      ],
-      "en": {
-        "title": "World Lampshade / Nemugumo Tsukuri (cover)"
-      }
+      ]
     },
     {
       "title": "おもかげ",
@@ -995,10 +803,7 @@ window.SONGS = {
           "memberId": "nono",
           "publishedAt": "2026-09-22"
         }
-      ],
-      "en": {
-        "title": "Omokage"
-      }
+      ]
     },
     {
       "title": "III",
@@ -1025,10 +830,7 @@ window.SONGS = {
           "memberId": "yura",
           "publishedAt": "2026-09-04"
         }
-      ],
-      "en": {
-        "title": "That summer is saturated. /Kanzaki Iori"
-      }
+      ]
     },
     {
       "title": "八月の夜",
@@ -1039,10 +841,7 @@ window.SONGS = {
           "memberId": "akubi",
           "publishedAt": "2026-08-31"
         }
-      ],
-      "en": {
-        "title": "August night"
-      }
+      ]
     },
     {
       "title": "ハッピーシンセサイザ",
@@ -1053,10 +852,7 @@ window.SONGS = {
           "memberId": "konomi",
           "publishedAt": "2026-08-28"
         }
-      ],
-      "en": {
-        "title": "happy synthesizer"
-      }
+      ]
     },
     {
       "title": "スパークル",
@@ -1067,10 +863,7 @@ window.SONGS = {
           "memberId": "rei",
           "publishedAt": "2026-08-26"
         }
-      ],
-      "en": {
-        "title": "sparkle"
-      }
+      ]
     },
     {
       "title": "ライラック",
@@ -1105,10 +898,7 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-08-23"
         }
-      ],
-      "en": {
-        "title": "Feeling great↑↑/Komawarikoma × Nemugumo Tsukuri × Ameya Riz (cover)"
-      }
+      ]
     },
     {
       "title": "Ready Steady - Giga",
@@ -1150,10 +940,7 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-08-23"
         }
-      ],
-      "en": {
-        "title": "Femme Fatale/Komai Koma × Nemugumo Tsukuri × Ameya Liz (cover)"
-      }
+      ]
     },
     {
       "title": "ハロ/ハワユ - 鹿乃まほろ cover.",
@@ -1164,10 +951,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-08-22"
         }
-      ],
-      "en": {
-        "title": "Hello/Hawayu - Mahoro Kano cover."
-      }
+      ]
     },
     {
       "title": "イケナイ太陽",
@@ -1188,10 +972,7 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-09-10"
         }
-      ],
-      "en": {
-        "title": "naughty sun"
-      }
+      ]
     },
     {
       "title": "夏色えがおで1,2,Jump!",
@@ -1261,10 +1042,7 @@ window.SONGS = {
           "memberId": "akubi",
           "publishedAt": "2026-08-04"
         }
-      ],
-      "en": {
-        "title": "monster with no name"
-      }
+      ]
     },
     {
       "title": "あぶく",
@@ -1497,10 +1275,7 @@ window.SONGS = {
           "memberId": "akubi",
           "publishedAt": "2026-05-03"
         }
-      ],
-      "en": {
-        "title": "Goodnight cry, goodbye diva"
-      }
+      ]
     },
     {
       "title": "ロミオとシンデレラ",
@@ -1516,10 +1291,7 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2025-10-16"
         }
-      ],
-      "en": {
-        "title": "romeo and cinderella"
-      }
+      ]
     },
     {
       "title": "愛言葉Ⅳ",
@@ -1886,10 +1658,7 @@ window.SONGS = {
           "memberId": "akubi",
           "publishedAt": "2025-12-07"
         }
-      ],
-      "en": {
-        "title": "samurai heart"
-      }
+      ]
     },
     {
       "title": "Catch You Catch Me",
@@ -2167,10 +1936,7 @@ window.SONGS = {
           "memberId": "raco",
           "publishedAt": "2025-08-10"
         }
-      ],
-      "en": {
-        "title": "cherry pop"
-      }
+      ]
     },
     {
       "title": "男の子の目的は何？／小廻こま（cover）",
@@ -3374,10 +3140,7 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-11-15"
         }
-      ],
-      "en": {
-        "title": "World's End Dance Hall / wowaka"
-      }
+      ]
     },
     {
       "title": "Bad ∞ End ∞ Night／ひとしずく×やま△",
@@ -3388,10 +3151,7 @@ window.SONGS = {
           "memberId": "tsukuri",
           "publishedAt": "2026-11-15"
         }
-      ],
-      "en": {
-        "title": "Bad ∞ End ∞ Night／Hitoshizuku×Yama△"
-      }
+      ]
     },
     {
       "title": "Tiger  -  HANA",
@@ -3413,10 +3173,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-07-26"
         }
-      ],
-      "en": {
-        "title": "DAYBREAK FRONTLINE (Orangestar)/acoustic cover. Kano"
-      }
+      ]
     },
     {
       "title": "ドライフラワー（優里）/ acoustic cover. 鹿乃",
@@ -3427,10 +3184,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-07-19"
         }
-      ],
-      "en": {
-        "title": "Dried flower (Yuri) / acoustic cover. Kano"
-      }
+      ]
     },
     {
       "title": "雨き声残響（Orangestar）/ acoustic cover. 鹿乃",
@@ -3441,10 +3195,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-07-12"
         }
-      ],
-      "en": {
-        "title": "Rain Voice Reverberation (Orangestar) / acoustic cover. Kano"
-      }
+      ]
     },
     {
       "title": "春を告げる（yama）/ acoustic cover. 鹿乃",
@@ -3455,10 +3206,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-05-02"
         }
-      ],
-      "en": {
-        "title": "Announcement of spring (yama)/acoustic cover. Kano"
-      }
+      ]
     },
     {
       "title": "妄想感傷代償連盟（DECO*27）/ acoustic cover. 鹿乃",
@@ -3469,10 +3217,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-04-11"
         }
-      ],
-      "en": {
-        "title": "Delusional Sentiment Compensation Federation (DECO*27)/acoustic cover. Kano"
-      }
+      ]
     },
     {
       "title": "ライラック（Mrs. GREEN APPLE）/ acoustic cover. 鹿乃",
@@ -3483,10 +3228,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2026-03-29"
         }
-      ],
-      "en": {
-        "title": "Lilac (Mrs. GREEN APPLE) / acoustic cover. Kano"
-      }
+      ]
     },
     {
       "title": "アイロニ（すこっぷ）/ acoustic cover. 鹿乃",
@@ -3497,10 +3239,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2025-12-28"
         }
-      ],
-      "en": {
-        "title": "Ironi (Scop)/acoustic cover. Kano"
-      }
+      ]
     },
     {
       "title": "p.h.  / 鹿乃 cover.",
@@ -3511,10 +3250,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2025-10-11"
         }
-      ],
-      "en": {
-        "title": "p.h. / Kano cover."
-      }
+      ]
     },
     {
       "title": "プロポーズ（なとり）/ 鹿乃 cover.",
@@ -3530,10 +3266,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2025-08-30"
         }
-      ],
-      "en": {
-        "title": "Proposal (Natori)/Kano cover."
-      }
+      ]
     },
     {
       "title": "心拍数#0822（一之瀬ユウ）/ acoustic cover. 鹿乃",
@@ -3544,10 +3277,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2025-08-21"
         }
-      ],
-      "en": {
-        "title": "Heart rate #0822 (Yu Ichinose) / acoustic cover. Kano"
-      }
+      ]
     },
     {
       "title": "チェリーポップ （DECO*27） / 鹿乃 cover.",
@@ -3558,10 +3288,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2025-08-08"
         }
-      ],
-      "en": {
-        "title": "Cherry Pop (DECO*27) / Kano cover."
-      }
+      ]
     },
     {
       "title": "glow（keeno） / acoustic cover. 鹿乃",
@@ -3572,10 +3299,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2025-08-06"
         }
-      ],
-      "en": {
-        "title": "glow (keeno) / acoustic cover. Kano"
-      }
+      ]
     },
     {
       "title": "コノハの世界事情 cover. 鹿乃",
@@ -3586,10 +3310,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2025-07-23"
         }
-      ],
-      "en": {
-        "title": "Konoha's world affairs cover. Kano"
-      }
+      ]
     },
     {
       "title": "ワールズエンド・ダンスホール (World's End Dancehall)  鹿乃cover.",
@@ -3600,10 +3321,7 @@ window.SONGS = {
           "memberId": "mahoro",
           "publishedAt": "2025-07-18"
         }
-      ],
-      "en": {
-        "title": "World's End Dancehall (World's End Dancehall) Kano cover."
-      }
+      ]
     },
     {
       "title": "失恋ソング沢山聴いて 泣いてばかりの私はもう。/ cover. 鹿乃",
@@ -3672,7 +3390,7 @@ window.SONGS = {
         }
       ],
       "en": {
-        "title": "Moe Chakka Fire (Masei) / Kano cover."
+        "title": "Moe Chukka Fire (Masei) / Kano cover."
       }
     },
     {
@@ -4298,7 +4016,7 @@ window.SONGS = {
         }
       ],
       "en": {
-        "title": "Even if it's your happiness acoustic cover.Kano"
+        "title": "Even if it's your happiness, acoustic cover.Kano"
       }
     },
     {
