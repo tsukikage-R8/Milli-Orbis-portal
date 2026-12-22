@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -1107,7 +1107,7 @@ window.SONGS = {
         }
       ],
       "en": {
-        "title": "Feeling great↑↑／Komawarikoma × Nemugumo Tsukuri × Ameya Liz (cover)"
+        "title": "Feeling great↑↑/Komawarikoma × Nemugumo Tsukuri × Ameya Riz (cover)"
       }
     },
     {
@@ -1152,7 +1152,7 @@ window.SONGS = {
         }
       ],
       "en": {
-        "title": "Femme Fatale／Komawarikoma × Nemugumo Tsukuri × Ameya Liz (cover)"
+        "title": "Femme Fatale/Komai Koma × Nemugumo Tsukuri × Ameya Liz (cover)"
       }
     },
     {
@@ -3672,7 +3672,7 @@ window.SONGS = {
         }
       ],
       "en": {
-        "title": "Moe Chukka Fire (Masei) / Kano cover."
+        "title": "Moe Chakka Fire (Masei) / Kano cover."
       }
     },
     {
