@@ -587,7 +587,7 @@ window.KARAOKE = [
     "duration": 9408,
     "songs": [],
     "en": {
-      "title": "[Song Frame] We can finally stream!! ️ [Ameya Liz/Millipro]"
+      "title": "[Song Frame] We can finally stream!! ️ [Ameya Liz/MilliPro]"
     }
   },
   {
@@ -631,7 +631,7 @@ window.KARAOKE = [
     "duration": 8407,
     "songs": [],
     "en": {
-      "title": "[Song frame] There may be a lot of request time 🎶 [Rako Otonose / MilliPro]"
+      "title": "[Song frame] There might be a lot of request time 🎶 [Rako Otonose / MilliPro]"
     }
   },
   {
@@ -730,7 +730,7 @@ window.KARAOKE = [
     "duration": 8143,
     "songs": [],
     "en": {
-      "title": "[Song Frame] Last distribution before moving!! ️ [Ameya Liz/Millipro]"
+      "title": "[Song Frame] Last distribution before moving!! ️ [Ameya Liz/MilliPro]"
     }
   },
   {
@@ -906,7 +906,7 @@ window.KARAOKE = [
     "duration": 6973,
     "songs": [],
     "en": {
-      "title": "[Song frame] Today I'm in the mood for rock ⟡.· [Rei Yugiri/MilliPro]"
+      "title": "[Song frame] Today I'm in the mood for rock ⟡. · [Rei Yugiri/MilliPro]"
     }
   },
   {
@@ -1247,7 +1247,7 @@ window.KARAOKE = [
     "duration": 8418,
     "songs": [],
     "en": {
-      "title": "[Song Chat] A jumble of people who want to sing and chat [Nemugumo Tsukuri / MilliPro]"
+      "title": "[Song chat] A jumble of people who want to sing and chat [Nemugumo Tsukuri / MilliPro]"
     }
   },
   {
@@ -3020,7 +3020,7 @@ window.KARAOKE = [
       }
     ],
     "en": {
-      "title": "[Song frame] Yurutto Chillutari song frame [Komawarikoma/MilliPro]"
+      "title": "[Song frame] Yurutto Chilluttari song frame [Komawarikoma/MilliPro]"
     }
   },
   {
