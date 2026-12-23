@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:07:49.169Z",
+  "updatedAt": "2026-12-23T03:47:57.051Z",
   "streams": [
     {
       "id": "-ED-fYwWpiQ",
@@ -17,6 +17,15 @@
       "title": "【#甘狼このみ4周年】お披露目とケーキと雑談と感謝。",
       "thumb": "https://i.ytimg.com/vi/tbIRzPOq6fE/hqdefault.jpg",
       "scheduledStartTime": "2026-12-23T11:00:00Z",
+      "status": "upcoming"
+    },
+    {
+      "id": "h5lNmJ39jaY",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/h5lNmJ39jaY/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-23T12:00:00Z",
       "status": "upcoming"
     },
     {
@@ -93,6 +102,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "h5lNmJ39jaY",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/h5lNmJ39jaY/hqdefault.jpg?v=6b2b16fb",
+      "publishedAt": "2026-12-23T00:34:00Z",
+      "live": false
+    },
     {
       "id": "56MCACOgYbk",
       "memberId": "konomi",
@@ -381,16 +400,6 @@
       "title": "【 #VCRSTORY🌈Day7 】まったりカフェ経営～💃【虹深°ぬふ/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/ba2EgeYOWLk/hqdefault.jpg",
       "publishedAt": "2026-12-19T18:42:27Z",
-      "live": false
-    },
-    {
-      "id": "IpdL48N8UiM",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #7 VCRSTORY 】パラゴンにV12積むぞ！！！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/IpdL48N8UiM/hqdefault.jpg",
-      "publishedAt": "2026-12-19T18:29:02Z",
       "live": false
     }
   ],
