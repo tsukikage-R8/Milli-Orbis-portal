@@ -1,6 +1,17 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "sQy-OixJy5Q",
+    "memberId": "raco",
+    "publishedAt": "2026-12-24",
+    "title": "【歌枠】メリークリスマスイブ～！48万人耐久🎅🎄【音ノ瀬らこ/ミリプロ】",
+    "duration": 12928,
+    "songs": [],
+    "en": {
+      "title": "[Song frame] Merry Christmas Eve! 480,000 people endurance 🎅🎄 [Rako Otonose/MilliPro]"
+    }
+  },
+  {
     "id": "QNy_nfvNDu8",
     "memberId": "yura",
     "publishedAt": "2026-12-24",
@@ -16,7 +27,7 @@ window.KARAOKE = [
     "memberId": "liz",
     "publishedAt": "2026-12-24",
     "title": "【歌枠】ジングルベル♫ジングルベル♫【雨夜リズ/ミリプロ】",
-    "duration": 0,
+    "duration": 7976,
     "songs": [],
     "en": {
       "title": "[Song frame] Jingle Bells♫Jingle Bells♫ [Ameya Liz/MilliPro]"
@@ -63,7 +74,7 @@ window.KARAOKE = [
     "duration": 8511,
     "songs": [],
     "en": {
-      "title": "[300,000 people endurance singing quota] Important announcement!! I will definitely welcome you!! 〖 Nemugumo Tsukuri / MilliPro 〗"
+      "title": "[300,000 people endurance singing quota] Important announcement!! I will definitely welcome you! 〖 Nemugumo Tsukuri / MilliPro 〗"
     }
   },
   {
@@ -78,17 +89,6 @@ window.KARAOKE = [
     }
   },
   {
-    "id": "ciwhHsKKd8o",
-    "memberId": "tsukuri",
-    "publishedAt": "2026-12-15",
-    "title": "〖 歌枠 〗お昼休憩一緒にいい？可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
-    "duration": 4682,
-    "songs": [],
-    "en": {
-      "title": "[Song Frame] Can I join you on your lunch break? As much as possible song frame week 〖 Negumo Tsukuri / Millipro 〗"
-    }
-  },
-  {
     "id": "q0NJ6eFXIm8",
     "memberId": "tsukuri",
     "publishedAt": "2026-12-15",
@@ -97,6 +97,17 @@ window.KARAOKE = [
     "songs": [],
     "en": {
       "title": "〖 Song frame 〗I want to say goodbye to everyone, as much as possible during the song frame week 〖 Nemugumo Tsukuri / MilliPro〗"
+    }
+  },
+  {
+    "id": "ciwhHsKKd8o",
+    "memberId": "tsukuri",
+    "publishedAt": "2026-12-15",
+    "title": "〖 歌枠 〗お昼休憩一緒にいい？可能な限り歌枠ウィーク〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 4682,
+    "songs": [],
+    "en": {
+      "title": "[Song Frame] Can I join you on your lunch break? As much as possible song frame week 〖 Negumo Tsukuri / Millipro 〗"
     }
   },
   {
@@ -609,7 +620,7 @@ window.KARAOKE = [
     "duration": 9408,
     "songs": [],
     "en": {
-      "title": "[Song Frame] We can finally stream!! ️ [Ameya Liz/Millipro]"
+      "title": "[Song Frame] We can finally stream!! ️ [Ameya Liz/MilliPro]"
     }
   },
   {
@@ -664,7 +675,7 @@ window.KARAOKE = [
     "duration": 12790,
     "songs": [],
     "en": {
-      "title": "[Song Frame] Endurance for 470,000 subscribers! ️ [Rako Otonose / MilliPro]"
+      "title": "[Song Frame] Endurance for 470,000 subscribers!! ️ [Rako Otonose / MilliPro]"
     }
   },
   {
@@ -752,7 +763,7 @@ window.KARAOKE = [
     "duration": 8143,
     "songs": [],
     "en": {
-      "title": "[Song Frame] Last distribution before moving!! ️ [Ameya Liz/Millipro]"
+      "title": "[Song Frame] Last distribution before moving!! ️ [Ameya Liz/MilliPro]"
     }
   },
   {
@@ -840,7 +851,7 @@ window.KARAOKE = [
     "duration": 6516,
     "songs": [],
     "en": {
-      "title": "[Song Frame] It’s been a while since we’ve seen 3D Ameya 🌂 [Ameya Riz/MilliPro]"
+      "title": "[Song frame] It's been a while since I've seen 3D Ameya🌂 [Ameya Liz/MilliPro]"
     }
   },
   {
@@ -895,7 +906,7 @@ window.KARAOKE = [
     "duration": 7415,
     "songs": [],
     "en": {
-      "title": "[Morning song slot] Early risers, gather ⟡.· [Rei Yugiri/MilliPro]"
+      "title": "[Morning song slot] Early risers, gather ⟡. · [Rei Yugiri/MilliPro]"
     }
   },
   {
@@ -994,7 +1005,7 @@ window.KARAOKE = [
     "duration": 8282,
     "songs": [],
     "en": {
-      "title": "〖 Song frame 〗 Singing party to enjoy autumn in 3D at home 〖 Nemugumo Tsukuri / Millipro 〗"
+      "title": "[Song frame] Singing party to enjoy autumn in 3D at home [Nemugumo Tsukuri / Millipro]"
     }
   },
   {
@@ -1005,7 +1016,7 @@ window.KARAOKE = [
     "duration": 7184,
     "songs": [],
     "en": {
-      "title": "[Song frame] Looks like there will be a premiere release [Rako Otonose / MilliPro]"
+      "title": "[Song frame] It seems like there will be a premiere release [Rako Otonose / MilliPro]"
     }
   },
   {
@@ -1027,7 +1038,7 @@ window.KARAOKE = [
     "duration": 5751,
     "songs": [],
     "en": {
-      "title": "[Song frame] Let's do our best in October too ⟡.· [Rei Yugiri/MilliPro]"
+      "title": "[Song frame] Let's do our best in October too ⟡. · [Rei Yugiri/MilliPro]"
     }
   },
   {
@@ -1192,7 +1203,7 @@ window.KARAOKE = [
     "duration": 10428,
     "songs": [],
     "en": {
-      "title": "[Song Frame] Completely released for singing with 6000 high ratings! 🔥Information lifted durability [Yuragiyura/Millipro]"
+      "title": "[Song Frame] Completely released for singing with 6000 high ratings! 🔥Information lifted durability [Yuragiyura/MilliPro]"
     }
   },
   {
@@ -3490,7 +3501,7 @@ window.KARAOKE = [
         "start": 2591,
         "end": 2802,
         "en": {
-          "title": "World's End Dancehall / wowaka"
+          "title": "World's End Dance Hall / wowaka"
         }
       },
       {
