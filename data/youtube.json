@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-23T18:18:42.363Z",
+  "updatedAt": "2026-12-23T23:52:54.760Z",
   "streams": [
-    {
-      "id": "h5lNmJ39jaY",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/h5lNmJ39jaY/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-23T11:16:31Z",
-      "status": "live"
-    },
     {
       "id": "bzOtZWpiXS8",
       "memberId": "mahoro",
@@ -94,13 +85,33 @@
   ],
   "videos": [
     {
+      "id": "ELOOukpRGqg",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【記念雑談】お誕生日カウントダウン！最初にお祝いしてくれる？【鹿乃まほろ/ミリプロ】#鹿乃まほろ誕生日2026",
+      "thumb": "https://i.ytimg.com/vi/ELOOukpRGqg/hqdefault.jpg",
+      "publishedAt": "2026-12-23T18:45:16Z",
+      "live": true
+    },
+    {
+      "id": "h5lNmJ39jaY",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/h5lNmJ39jaY/hqdefault.jpg",
+      "publishedAt": "2026-12-23T18:44:43Z",
+      "live": false
+    },
+    {
       "id": "oxzGGIoW1GQ",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
       "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
       "title": "【 #VCRSTORY🌈Day9 】依頼もらってた釈迦ソードを納品しにいく予定【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/oxzGGIoW1GQ/hqdefault.jpg?v=6b2ba3fe",
-      "publishedAt": "2026-12-23T18:09:30Z",
+      "thumb": "https://i.ytimg.com/vi/oxzGGIoW1GQ/hqdefault.jpg",
+      "publishedAt": "2026-12-23T18:32:01Z",
       "live": false
     },
     {
@@ -109,19 +120,9 @@
       "member": "夕霧レイ",
       "channelTitle": "夕霧レイ / YugiriRay",
       "title": "【 #9 VCRSTORY 】助手席、空いてますよ⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/9EPCqeIM-_g/hqdefault.jpg?v=6b2b5d87",
-      "publishedAt": "2026-12-23T18:05:09Z",
+      "thumb": "https://i.ytimg.com/vi/9EPCqeIM-_g/hqdefault.jpg",
+      "publishedAt": "2026-12-23T18:22:58Z",
       "live": false
-    },
-    {
-      "id": "ELOOukpRGqg",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【記念雑談】お誕生日カウントダウン！最初にお祝いしてくれる？【鹿乃まほろ/ミリプロ】#鹿乃まほろ誕生日2026",
-      "thumb": "https://i.ytimg.com/vi/ELOOukpRGqg/hqdefault.jpg?v=6b2bc069",
-      "publishedAt": "2026-12-23T15:18:58Z",
-      "live": true
     },
     {
       "id": "4hOMgsvtio8",
@@ -151,16 +152,6 @@
       "title": "なにやってもうまくいかない / 甘狼このみ feat.もふまる（cover）",
       "thumb": "https://i.ytimg.com/vi/J7Khr590nZk/hqdefault.jpg",
       "publishedAt": "2026-12-23T12:30:08Z",
-      "live": false
-    },
-    {
-      "id": "h5lNmJ39jaY",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/h5lNmJ39jaY/hqdefault.jpg?v=6b2b16fb",
-      "publishedAt": "2026-12-23T11:16:31Z",
       "live": false
     },
     {
@@ -394,15 +385,5 @@
       "live": false
     }
   ],
-  "live": [
-    {
-      "id": "h5lNmJ39jaY",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/h5lNmJ39jaY/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-23T11:16:31Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }
