@@ -685,15 +685,15 @@ window.KARAOKE_SHAZAM = {
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "ciwhHsKKd8o": {
-    "status": "skip",
-    "attempts": 5,
-    "attemptedAt": "2026-12-16T22:30:29.651319+00:00",
+    "status": "error",
+    "attempts": 1,
+    "attemptedAt": "2026-12-24T00:56:12.733748+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "q0NJ6eFXIm8": {
-    "status": "skip",
-    "attempts": 5,
-    "attemptedAt": "2026-12-16T22:30:38.648929+00:00",
+    "status": "error",
+    "attempts": 1,
+    "attemptedAt": "2026-12-24T00:57:03.267165+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "IBdMd3K9T5s": {
@@ -740,8 +740,8 @@ window.KARAOKE_SHAZAM = {
   },
   "HGnJNqgW3X4": {
     "status": "error",
-    "attempts": 3,
-    "attemptedAt": "2026-12-23T20:27:41.759087+00:00",
+    "attempts": 4,
+    "attemptedAt": "2026-12-24T00:55:13.706862+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   }
 };
