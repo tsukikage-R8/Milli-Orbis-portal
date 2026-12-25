@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-songs.js（変更しないでください） */
 window.SONGS = {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "official": [
     {
       "id": "Dj9D6ZA2bDo",
@@ -3667,7 +3667,7 @@ window.SONGS = {
         }
       ],
       "en": {
-        "title": "Moe Chakka Fire (Masei) / Kano cover."
+        "title": "Moe Chukka Fire (Masei) / Kano cover."
       }
     },
     {
@@ -4153,7 +4153,7 @@ window.SONGS = {
         }
       ],
       "en": {
-        "title": "Liar is the beginning of love arrange ver. / Kano × 40mP"
+        "title": "Liar is the beginning of love arrange ver. /Kano×40mP"
       }
     },
     {
@@ -4251,7 +4251,7 @@ window.SONGS = {
         }
       ],
       "en": {
-        "title": "Is there anything more that love can do?acoustic cover.Kano"
+        "title": "Is there still anything that love can do? acoustic cover.Kano"
       }
     },
     {
@@ -4293,7 +4293,7 @@ window.SONGS = {
         }
       ],
       "en": {
-        "title": "Even if it's your happiness acoustic cover.Kano"
+        "title": "Even if it's your happiness, acoustic cover.Kano"
       }
     },
     {
