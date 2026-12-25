@@ -1,54 +1,6 @@
 {
-  "updatedAt": "2026-12-24T17:58:36.303Z",
+  "updatedAt": "2026-12-24T23:49:12.322Z",
   "streams": [
-    {
-      "id": "Sk2L0lVY4Sw",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 10】メリクリイブ🎄ガチャ運はいかに...！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Sk2L0lVY4Sw/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-24T11:04:59Z",
-      "status": "live",
-      "en": {
-        "title": "[VCR STORY┆DAY 10] Merikuri Live 🎄 How good is your gacha luck...! [Yuragiyura/Millipro]"
-      }
-    },
-    {
-      "id": "t8V15set_9M",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈Day10 】イブはなにする？CassのMV制作だよなあ！！！【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/t8V15set_9M/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-24T11:45:13Z",
-      "status": "live",
-      "en": {
-        "title": "[#VCRSTORY🌈Day10] What will Eve do? Cass's MV production! ! ! [Niji Deep ° Nufu/Millipro]"
-      }
-    },
-    {
-      "id": "2miXO3l51Lw",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #10 VCRSTORY 】クリスマスイブ！！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/2miXO3l51Lw/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-24T14:31:11Z",
-      "status": "live",
-      "en": {
-        "title": "[#10 VCRSTORY] Christmas Eve! ! ⟡.· [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
-      "id": "vtbO0ssSb4I",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "title": "【VCR STORY ￤ 7日目】あまりにも久しぶり過ぎる【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/vtbO0ssSb4I/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-24T15:07:47Z",
-      "status": "live",
-      "en": {
-        "title": "[VCR STORY ￤ Day 7] It’s been too long [#AmakamiLive]"
-      }
-    },
     {
       "id": "DVX-Qc1jp-A",
       "memberId": "official",
@@ -71,6 +23,18 @@
       "status": "upcoming",
       "en": {
         "title": "[Song frame] I have so many dreams┊︎ #Otononono #Nononya"
+      }
+    },
+    {
+      "id": "U36b4gyhw_g",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 11】10億争奪戦！？メカニックでクリパ🎄仕事もする！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/U36b4gyhw_g/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-25T11:45:00Z",
+      "status": "upcoming",
+      "en": {
+        "title": "[VCR STORY┆DAY 11] Battle for 1 billion! ? I also work as a mechanic at Kripa🎄! [Yuragiyura/Millipro]"
       }
     },
     {
@@ -160,6 +124,71 @@
   ],
   "videos": [
     {
+      "id": "Sk2L0lVY4Sw",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 10】メリクリイブ🎄ガチャ運はいかに...！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Sk2L0lVY4Sw/hqdefault.jpg",
+      "publishedAt": "2026-12-24T20:08:59Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆DAY 10] Merikuri Live 🎄 How good is your gacha luck...! [Yuragiyura/Millipro]"
+      }
+    },
+    {
+      "id": "U36b4gyhw_g",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 11】10億争奪戦！？メカニックでクリパ🎄仕事もする！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/U36b4gyhw_g/hqdefault.jpg?v=6b2d74bd",
+      "publishedAt": "2026-12-24T19:35:49Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆DAY 11] Battle for 1 billion! ? I also work as a mechanic at Kripa🎄! [Yuragiyura/Millipro]"
+      }
+    },
+    {
+      "id": "vtbO0ssSb4I",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "【VCR STORY ￤ 7日目】あまりにも久しぶり過ぎる【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/vtbO0ssSb4I/hqdefault.jpg",
+      "publishedAt": "2026-12-24T19:12:51Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY ￤ Day 7] It’s been too long [#AmakamiLive]"
+      }
+    },
+    {
+      "id": "t8V15set_9M",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈Day10 】イブはなにする？CassのMV制作だよなあ！！！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/t8V15set_9M/hqdefault.jpg",
+      "publishedAt": "2026-12-24T18:28:06Z",
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY🌈Day10] What will Eve do? Cass's MV production! ! ! [Rainbow deep °nufu/Millipro]"
+      }
+    },
+    {
+      "id": "2miXO3l51Lw",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #10 VCRSTORY 】クリスマスイブ！！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/2miXO3l51Lw/hqdefault.jpg",
+      "publishedAt": "2026-12-24T18:20:47Z",
+      "live": false,
+      "en": {
+        "title": "[#10 VCRSTORY] Christmas Eve! ! ⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
       "id": "sQy-OixJy5Q",
       "memberId": "raco",
       "member": "音ノ瀬らこ",
@@ -183,32 +212,6 @@
       "live": false,
       "en": {
         "title": "[Song frame] Merry Christmas Eve! 480,000 people endurance 🎅🎄 [Rako Otonose/MilliPro]"
-      }
-    },
-    {
-      "id": "vtbO0ssSb4I",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "【VCR STORY ￤ 7日目】あまりにも久しぶり過ぎる【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/vtbO0ssSb4I/hqdefault.jpg?v=6b2d2d4f",
-      "publishedAt": "2026-12-24T15:07:47Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY ￤ Day 7] It’s been too long [#AmakamiLive]"
-      }
-    },
-    {
-      "id": "2miXO3l51Lw",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #10 VCRSTORY 】クリスマスイブ！！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/2miXO3l51Lw/hqdefault.jpg?v=6b2d2c32",
-      "publishedAt": "2026-12-24T14:31:11Z",
-      "live": false,
-      "en": {
-        "title": "[#10 VCRSTORY] Christmas Eve! ! ⟡.· [Rei Yugiri/MilliPro]"
       }
     },
     {
@@ -264,19 +267,6 @@
       }
     },
     {
-      "id": "t8V15set_9M",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
-      "title": "【 #VCRSTORY🌈Day10 】イブはなにする？CassのMV制作だよなあ！！！【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/t8V15set_9M/hqdefault.jpg?v=6b2d03a9",
-      "publishedAt": "2026-12-24T11:45:13Z",
-      "live": false,
-      "en": {
-        "title": "[#VCRSTORY🌈Day10] What will Eve do? Cass's MV production! ! ! [Niji Deep ° Nufu/Millipro]"
-      }
-    },
-    {
       "id": "DVX-Qc1jp-A",
       "memberId": "official",
       "member": "ミリプロ公式",
@@ -300,19 +290,6 @@
       "live": false,
       "en": {
         "title": "[Commemorative song frame] There will be a small performance! I'll sing with all my heart! [Mahoro Kano/MilliPro] #Mahoro Kano Birthday 2026"
-      }
-    },
-    {
-      "id": "Sk2L0lVY4Sw",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 10】メリクリイブ🎄ガチャ運はいかに...！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Sk2L0lVY4Sw/hqdefault.jpg?v=6b2cc5af",
-      "publishedAt": "2026-12-24T11:04:59Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY┆DAY 10] Merikuri Live 🎄 How good is your gacha luck...! [Yuragiyura/Millipro]"
       }
     },
     {
@@ -494,7 +471,7 @@
       "publishedAt": "2026-12-23T10:37:38Z",
       "live": false,
       "en": {
-        "title": "[Minecraft Relay 2026] It won't end until we can meet up in the frigid world! The sub-zero world was too harsh lol"
+        "title": "[Minecraft Relay 2026] It won't end until we can meet up in this extremely cold world! The sub-zero world was too harsh lol"
       }
     },
     {
@@ -535,69 +512,7 @@
       "en": {
         "title": "“Asuno Yozora Patrol Team arrange ver.” #I tried singing [Aoi Kairin/MilliPro]"
       }
-    },
-    {
-      "id": "FYKx4UUgEnU",
-      "memberId": "tsukuri",
-      "member": "眠雲ツクリ",
-      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
-      "title": "眠雲ツクリ1stシングル『雲上の花』☁️【眠雲ツクリ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/FYKx4UUgEnU/hqdefault.jpg",
-      "publishedAt": "2026-12-23T09:00:35Z",
-      "live": false,
-      "en": {
-        "title": "Nemugumo Tsukuri 1st single “Kumou no Hana”☁️ [Nemugumo Tsukuri/MilliPro]"
-      }
     }
   ],
-  "live": [
-    {
-      "id": "Sk2L0lVY4Sw",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 10】メリクリイブ🎄ガチャ運はいかに...！【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Sk2L0lVY4Sw/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-24T11:04:59Z",
-      "status": "live",
-      "en": {
-        "title": "[VCR STORY┆DAY 10] Merikuri Live 🎄 How good is your gacha luck...! [Yuragiyura/Millipro]"
-      }
-    },
-    {
-      "id": "t8V15set_9M",
-      "memberId": "nuhu",
-      "member": "虹深°ぬふ",
-      "title": "【 #VCRSTORY🌈Day10 】イブはなにする？CassのMV制作だよなあ！！！【虹深°ぬふ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/t8V15set_9M/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-24T11:45:13Z",
-      "status": "live",
-      "en": {
-        "title": "[#VCRSTORY🌈Day10] What will Eve do? Cass's MV production! ! ! [Niji Deep ° Nufu/Millipro]"
-      }
-    },
-    {
-      "id": "2miXO3l51Lw",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #10 VCRSTORY 】クリスマスイブ！！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/2miXO3l51Lw/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-24T14:31:11Z",
-      "status": "live",
-      "en": {
-        "title": "[#10 VCRSTORY] Christmas Eve! ! ⟡.· [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
-      "id": "vtbO0ssSb4I",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "title": "【VCR STORY ￤ 7日目】あまりにも久しぶり過ぎる【#あまかみらいぶ】",
-      "thumb": "https://i.ytimg.com/vi/vtbO0ssSb4I/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-24T15:07:47Z",
-      "status": "live",
-      "en": {
-        "title": "[VCR STORY ￤ Day 7] It’s been too long [#AmakamiLive]"
-      }
-    }
-  ]
+  "live": []
 }

@@ -453,7 +453,7 @@ window.SONGS = {
         "mahoro"
       ],
       "en": {
-        "title": "Kano “Nadamesukashi Negotiation” [OFFICIAL] “Uzaki-chan wants to play!” OP"
+        "title": "Kano “Nadame Sukashi Negotiation” [OFFICIAL] “Uzaki-chan wants to play!” OP"
       }
     },
     {
@@ -4293,7 +4293,7 @@ window.SONGS = {
         }
       ],
       "en": {
-        "title": "Even if it's your happiness, acoustic cover.Kano"
+        "title": "Even if it's your happiness acoustic cover.Kano"
       }
     },
     {
