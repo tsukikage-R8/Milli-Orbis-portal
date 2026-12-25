@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:49:12.322Z",
+  "updatedAt": "2026-12-25T03:36:30.019Z",
   "streams": [
     {
       "id": "DVX-Qc1jp-A",
@@ -35,6 +35,18 @@
       "status": "upcoming",
       "en": {
         "title": "[VCR STORY┆DAY 11] Battle for 1 billion! ? I also work as a mechanic at Kripa🎄! [Yuragiyura/Millipro]"
+      }
+    },
+    {
+      "id": "SEB-_zfTnvc",
+      "memberId": "liz",
+      "member": "雨夜リズ",
+      "title": "【サンリオ パーティランド】クリスマスはこまつくりーずでげーむでしょ【眠雲ツクリ/小廻こま/雨夜リズ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/SEB-_zfTnvc/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-25T12:00:00Z",
+      "status": "upcoming",
+      "en": {
+        "title": "[Sanrio Partyland] Christmas is a top-notch cream game, right? [Nemugumo Tsukuri/Komawari Koma/Ameya Liz/Millipro]"
       }
     },
     {
@@ -123,6 +135,19 @@
     }
   ],
   "videos": [
+    {
+      "id": "SEB-_zfTnvc",
+      "memberId": "liz",
+      "member": "雨夜リズ",
+      "channelTitle": "雨夜リズ / Amayo Liz",
+      "title": "【サンリオ パーティランド】クリスマスはこまつくりーずでげーむでしょ【眠雲ツクリ/小廻こま/雨夜リズ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/SEB-_zfTnvc/hqdefault.jpg?v=6b2de159",
+      "publishedAt": "2026-12-25T03:21:59Z",
+      "live": false,
+      "en": {
+        "title": "[Sanrio Partyland] Christmas is a top-notch cream game, right? [Nemugumo Tsukuri/Komawari Koma/Ameya Liz/Millipro]"
+      }
+    },
     {
       "id": "Sk2L0lVY4Sw",
       "memberId": "yura",
@@ -406,7 +431,7 @@
       "publishedAt": "2026-12-23T18:32:01Z",
       "live": false,
       "en": {
-        "title": "[#VCRSTORY🌈Day9] I am planning to deliver the Shaka Sword that I received a request from [Niji Fuka ° Nufu/MilliPro]"
+        "title": "[#VCRSTORY🌈Day9] I'm planning to deliver the Shaka Sword that I received a request for [Nijibuka°nufu/MilliPro]"
       }
     },
     {
@@ -498,19 +523,6 @@
       "live": false,
       "en": {
         "title": "[Song frame] I have so many dreams┊︎ #Otononono #Nononya"
-      }
-    },
-    {
-      "id": "HBXp5Cb-OXg",
-      "memberId": "aoi",
-      "member": "海琳あおい",
-      "channelTitle": "海琳あおい / Mitama Aoi",
-      "title": "『アスノヨゾラ哨戒班 arrange ver.』 #歌ってみた 【海琳あおい/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/HBXp5Cb-OXg/hqdefault.jpg",
-      "publishedAt": "2026-12-23T09:01:11Z",
-      "live": false,
-      "en": {
-        "title": "“Asuno Yozora Patrol Team arrange ver.” #I tried singing [Aoi Kairin/MilliPro]"
       }
     }
   ],
