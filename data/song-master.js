@@ -8,6 +8,15 @@ window.SONG_MASTER = {
       "album": "1・2・3 - Single",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/27/62/1e/27621e1a-7525-616a-d21b-e4bc0e09a6ff/jacket_SRXX03336B00Z_550.jpg/600x600bb.jpg"
     },
+    "ブラッククリスマス＆": {
+      "title": "ブラック・クリスマス",
+      "artist": "エモーションズ",
+      "album": "The Complete Stax / Volt Soul Singles, Vol. 2: 1968-1971",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/16/0f/e6/160fe68c-3c42-d566-6ab4-12b65cf444d7/18CRGIM07980.rgb.jpg/600x600bb.jpg",
+      "en": {
+        "title": "black christmas"
+      }
+    },
     "初めての恋が終わる時ryo-.": {
       "title": "初めての恋が終わる時",
       "artist": "supercell & 初音ミク",
@@ -259,9 +268,9 @@ window.SONG_MASTER = {
     },
     "surges＆": {
       "title": "Surges",
-      "artist": "Orangestar",
+      "artist": "m",
       "album": "Surges - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/93/65/f8936589-9412-28c5-bba5-5de355fe34b7/859757272648_cover.jpg/600x600bb.jpg"
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/8d/1b/d38d1baf-7312-ee15-f952-8fc668c7a9a3/4562424562909.jpg/600x600bb.jpg"
     },
     "helpme,erinnnnnn!!": {
       "title": "Help me, ERINNNNNN!!",
@@ -372,12 +381,12 @@ window.SONG_MASTER = {
       }
     },
     "夏色えがおで1,2,jump!": {
-      "title": "夏色えがおで1,2,Jump!",
-      "artist": "μ's",
-      "album": "μ's Complete BEST BOX Chapter.01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/42/d5/c642d5f1-c39c-fa71-9e82-0687bb89c8bb/4540774907212.png/600x600bb.jpg",
+      "title": "夏色えがおで1,2,Jump! (ELI Mix)",
+      "artist": "絢瀬絵里(CV.南條愛乃)",
+      "album": "ラブライブ! Solo Live! Collection from μ's 絢瀬絵里 Beloved Ellie",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/5e/a2/1f5ea270-b3ea-bd99-7561-5da49cca4994/4540774200603.png/600x600bb.jpg",
       "en": {
-        "title": "Summer color picture 1,2,Jump!"
+        "title": "Natsuiro Egaode 1,2,Jump! (ELI Mix)"
       }
     },
     "カゲロウデイズfeat.": {
@@ -658,9 +667,9 @@ window.SONG_MASTER = {
     },
     "小悪魔だってかまわない！": {
       "title": "小悪魔だってかまわない!",
-      "artist": "高嶺のなでしこ",
+      "artist": "めいちゃん",
       "album": "小悪魔だってかまわない! - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/45/e5/a145e5c0-602e-658d-e83f-ae7108b55d8d/4571640926181_cover.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/97/3f/42/973f4260-c205-030f-7861-fef0a4340a23/21UMGIM34839.rgb.jpg/600x600bb.jpg",
       "en": {
         "title": "I don't care if you're a little devil!"
       }
@@ -711,12 +720,12 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/2b/64/8e2b64e9-85f2-2486-364d-e4b72c40f4c9/PCSP_06085_A.jpg/600x600bb.jpg"
     },
     "モニタリング-deco*27shortby": {
-      "title": "アゲイン",
-      "artist": "WANIMA",
-      "album": "COMINATCHA!!",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/98/38/40/98384052-d9d8-c8b9-e321-14d785a96e45/190295351496.jpg/600x600bb.jpg",
+      "title": "ライラック",
+      "artist": "美波",
+      "album": "カワキヲアメク - EP",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ab/d6/b1/abd6b1ab-8ced-121a-21ea-5399bb37f536/5054197950636.jpg/600x600bb.jpg",
       "en": {
-        "title": "Again"
+        "title": "lilac"
       }
     },
     "specialz": {
@@ -943,9 +952,9 @@ window.SONG_MASTER = {
     },
     "unravel": {
       "title": "unravel",
-      "artist": "ヨルシカ",
+      "artist": "TK from 凛として時雨",
       "album": "unravel - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/39/72/eb39729f-302e-b75e-7116-b2d88c2cfaff/26UM1IM12728.rgb.jpg/600x600bb.jpg"
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fc/56/26/fc562659-e258-c30e-8dea-2381545a7806/jacket_AICL02706B00Z_550.jpg/600x600bb.jpg"
     },
     "ヤミタイガル-れるりり": {
       "title": "ヤミタイガール",
@@ -1044,10 +1053,10 @@ window.SONG_MASTER = {
       }
     },
     "stay": {
-      "title": "STAY",
-      "artist": "ザ・キッド・ラロイ & ジャスティン・ビーバー",
-      "album": "Hits 2025 - As Mais Tocadas",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/63/56/0663567d-acdb-e1bc-acf6-95b823b09974/196872724431.jpg/600x600bb.jpg"
+      "title": "Stay",
+      "artist": "Zedd & アレッシア・カーラ",
+      "album": "Stay - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/08/90/e50890a8-205e-a810-dcda-44b614f99f5f/00602557442878.rgb.jpg/600x600bb.jpg"
     },
     "粛聖!!ロリ神レクイエム☆": {
       "title": "粛聖!! ロリ神レクイエム☆",
@@ -1410,15 +1419,6 @@ window.SONG_MASTER = {
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/68/f6/5b68f64c-c7d5-e95d-18ac-c13915e44fe7/199999632047.png/600x600bb.jpg",
       "en": {
         "title": "A faint flower"
-      }
-    },
-    "ブラッククリスマス＆": {
-      "title": "ブラック・クリスマス",
-      "artist": "エモーションズ",
-      "album": "The Complete Stax / Volt Soul Singles, Vol. 2: 1968-1971",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/16/0f/e6/160fe68c-3c42-d566-6ab4-12b65cf444d7/18CRGIM07980.rgb.jpg/600x600bb.jpg",
-      "en": {
-        "title": "black christmas"
       }
     },
     "恋するフォチュンクッキ＆あつまる＆ぴこぴこぐらむ＆ほし": {
@@ -1956,12 +1956,12 @@ window.SONG_MASTER = {
       }
     },
     "ハイタ": {
-      "title": "くちばしにチェリー",
+      "title": "カワキヲアメク",
       "artist": "Ado",
       "album": "Adoの歌ってみたアルバム その2",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/84/ff/c184ff11-df0f-1b6d-85c2-939443a3ea4b/26UM1IM45525.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "cherry in the beak"
+        "title": "Kawakiwoameku"
       }
     },
     "打上花火": {
