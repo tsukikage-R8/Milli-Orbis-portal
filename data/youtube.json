@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-26T03:33:52.067Z",
+  "updatedAt": "2026-12-26T10:40:54.276Z",
   "streams": [
+    {
+      "id": "Eh8sPh5o0p0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 12】今日もメカニックに身を捧げる🔧【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Eh8sPh5o0p0/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-26T09:00:29Z",
+      "status": "live",
+      "en": {
+        "title": "[VCR STORY┆DAY 12] Today I dedicate myself to mechanics 🔧 [Yuragi Yura/MilliPro]"
+      }
+    },
+    {
+      "id": "v5JLLk4JIoo",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #12 VCRSTORY 】貨物リベンジ！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/v5JLLk4JIoo/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-26T10:34:59Z",
+      "status": "live",
+      "en": {
+        "title": "[#12 VCRSTORY] Cargo Revenge! ⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
     {
       "id": "V_8Z9GWJRGE",
       "memberId": "nuhu",
@@ -123,6 +147,84 @@
     }
   ],
   "videos": [
+    {
+      "id": "v5JLLk4JIoo",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #12 VCRSTORY 】貨物リベンジ！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/v5JLLk4JIoo/hqdefault.jpg?v=6b2f8bdf",
+      "publishedAt": "2026-12-26T10:34:59Z",
+      "live": false,
+      "en": {
+        "title": "[#12 VCRSTORY] Cargo Revenge! ⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
+      "id": "xFp66H9qJ08",
+      "memberId": "aoi",
+      "member": "海琳あおい",
+      "channelTitle": "海琳あおい / Mitama Aoi",
+      "title": "【ミリプロメンバーで】縛 歌ってみた【海琳あおい/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/xFp66H9qJ08/hqdefault.jpg",
+      "publishedAt": "2026-12-26T09:01:11Z",
+      "live": false,
+      "en": {
+        "title": "[With Millipro members] I tried singing bound [Aoi Kairin/Millipro]"
+      }
+    },
+    {
+      "id": "q3uTHG8Ud_o",
+      "memberId": "raco",
+      "member": "音ノ瀬らこ",
+      "channelTitle": "音ノ瀬らこ / Otonose Raco",
+      "title": "がなりが入ってるボカロ曲メドレー歌ってみた【音ノ瀬らこ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/q3uTHG8Ud_o/hqdefault.jpg",
+      "publishedAt": "2026-12-26T09:00:38Z",
+      "live": false,
+      "en": {
+        "title": "I tried singing a Vocaloid song medley that includes Ganari [Rako Otonose/MilliPro]"
+      }
+    },
+    {
+      "id": "Eh8sPh5o0p0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 12】今日もメカニックに身を捧げる🔧【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Eh8sPh5o0p0/hqdefault.jpg?v=6b2f58e8",
+      "publishedAt": "2026-12-26T09:00:29Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆DAY 12] Today I dedicate myself to mechanics 🔧 [Yuragi Yura/MilliPro]"
+      }
+    },
+    {
+      "id": "X_jmc0trjQ4",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【アニメ】だるまさんが転んだ #ミリプロ #anime",
+      "thumb": "https://i.ytimg.com/vi/X_jmc0trjQ4/hqdefault.jpg",
+      "publishedAt": "2026-12-26T09:00:19Z",
+      "live": false,
+      "en": {
+        "title": "[Anime] Daruma-san fell down #MilliPro #anime"
+      }
+    },
+    {
+      "id": "UlHJKirs2QQ",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラリレー2026】極寒の世界で合流できるまで終われません！氷点下の世界が過酷すぎたｗｗｗ",
+      "thumb": "https://i.ytimg.com/vi/UlHJKirs2QQ/hqdefault.jpg",
+      "publishedAt": "2026-12-26T08:00:06Z",
+      "live": false,
+      "en": {
+        "title": "[Minecraft Relay 2026] It won't end until we can meet up in the frigid world! The sub-zero world was too harsh lol"
+      }
+    },
     {
       "id": "U36b4gyhw_g",
       "memberId": "yura",
@@ -397,19 +499,6 @@
       }
     },
     {
-      "id": "sQy-OixJy5Q",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "【歌枠】メリークリスマスイブ～！48万人耐久🎅🎄【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/sQy-OixJy5Q/hqdefault.jpg",
-      "publishedAt": "2026-12-24T15:23:36Z",
-      "live": false,
-      "en": {
-        "title": "[Song frame] Merry Christmas Eve! 480,000 people endurance 🎅🎄 [Rako Otonose/MilliPro]"
-      }
-    },
-    {
       "id": "90XtmmmREOA",
       "memberId": "liz",
       "member": "雨夜リズ",
@@ -447,72 +536,32 @@
       "en": {
         "title": "[Song frame] Meri~Christmas Eve~🎄✨Request OK! ! [Aoi Kairin/MilliPro]"
       }
-    },
-    {
-      "id": "nG6wfpRVPLg",
-      "memberId": "koma",
-      "member": "小廻こま",
-      "channelTitle": "小廻こま / Komawari Koma",
-      "title": "おこちゃま戦争／小廻こま × P丸様。（cover）",
-      "thumb": "https://i.ytimg.com/vi/nG6wfpRVPLg/hqdefault.jpg",
-      "publishedAt": "2026-12-24T12:00:10Z",
-      "live": false,
-      "en": {
-        "title": "Okochama War/Komakoma x Pmaru-sama. (cover)"
-      }
-    },
-    {
-      "id": "bzOtZWpiXS8",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【記念歌枠】プチお披露目あり！心を込めて歌います！【鹿乃まほろ/ミリプロ】#鹿乃まほろ誕生日2026",
-      "thumb": "https://i.ytimg.com/vi/bzOtZWpiXS8/hqdefault.jpg",
-      "publishedAt": "2026-12-24T11:07:53Z",
-      "live": false,
-      "en": {
-        "title": "[Commemorative song frame] There will be a small performance! I'll sing with all my heart! [Mahoro Kano/MilliPro] #Mahoro Kano Birthday 2026"
-      }
-    },
-    {
-      "id": "1LwEa2L0tFU",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "Departures～あなたにおくるアイの歌～（EGOIST） - 鹿乃まほろ cover.",
-      "thumb": "https://i.ytimg.com/vi/1LwEa2L0tFU/hqdefault.jpg",
-      "publishedAt": "2026-12-24T11:00:07Z",
-      "live": false,
-      "en": {
-        "title": "Departures ~Ai's Song for You~ (EGOIST) - Mahoro Kano cover."
-      }
-    },
-    {
-      "id": "QNy_nfvNDu8",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【 歌枠 】声出し歌枠♪【 #ゆらのやすらぎ 】",
-      "thumb": "https://i.ytimg.com/vi/QNy_nfvNDu8/hqdefault.jpg",
-      "publishedAt": "2026-12-24T10:17:20Z",
-      "live": false,
-      "en": {
-        "title": "[Singing frame] Out-loud singing frame♪ [#YuranoYasuragi]"
-      }
-    },
-    {
-      "id": "S-Qr44e3r60",
-      "memberId": "koma",
-      "member": "小廻こま",
-      "channelTitle": "小廻こま / Komawari Koma",
-      "title": "【心をこめて】Mile Stone歌ってみた！活動開始から2周年ありがとう！【小廻こま/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/S-Qr44e3r60/hqdefault.jpg",
-      "publishedAt": "2026-12-24T09:00:18Z",
-      "live": false,
-      "en": {
-        "title": "[With all my heart] I tried singing Mile Stone! Thank you for the 2nd anniversary since the start of our activities! [Komakoma/MilliPro]"
-      }
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "Eh8sPh5o0p0",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 12】今日もメカニックに身を捧げる🔧【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Eh8sPh5o0p0/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-26T09:00:29Z",
+      "status": "live",
+      "en": {
+        "title": "[VCR STORY┆DAY 12] Today I dedicate myself to mechanics 🔧 [Yuragi Yura/MilliPro]"
+      }
+    },
+    {
+      "id": "v5JLLk4JIoo",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #12 VCRSTORY 】貨物リベンジ！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/v5JLLk4JIoo/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-26T10:34:59Z",
+      "status": "live",
+      "en": {
+        "title": "[#12 VCRSTORY] Cargo Revenge! ⟡.· [Rei Yugiri/MilliPro]"
+      }
+    }
+  ]
 }
