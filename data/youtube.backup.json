@@ -1,23 +1,14 @@
 {
-  "updatedAt": "2026-12-27T17:33:24.029Z",
+  "updatedAt": "2026-12-27T23:21:25.870Z",
   "streams": [
     {
-      "id": "6-PEDjXDAbw",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #13 VCRSTORY 】行くぞ！キッザニア！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/6-PEDjXDAbw/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-27T09:16:50Z",
-      "status": "live"
-    },
-    {
-      "id": "YVnJK4EtmIM",
+      "id": "ONScJoUONn4",
       "memberId": "yura",
       "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 13】やすらぎメカニック！ヘリ出張行けるといいな♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/YVnJK4EtmIM/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-27T10:19:18Z",
-      "status": "live"
+      "title": "【VCR STORY┆DAY 14】とりあえず枠立て！時間変更あるかも！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-28T09:00:00Z",
+      "status": "upcoming"
     },
     {
       "id": "V_8Z9GWJRGE",
@@ -121,14 +112,14 @@
   ],
   "videos": [
     {
-      "id": "CRc271Yj44I",
-      "memberId": "mahoro",
-      "member": "鹿乃まほろ",
-      "channelTitle": "鹿乃まほろ / Kano Mahoro",
-      "title": "【雑談】今年最後の日曜日らしい～早すぎない( ˙▿˙ )？【鹿乃まほろ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/CRc271Yj44I/hqdefault.jpg",
-      "publishedAt": "2026-12-27T14:31:02Z",
-      "live": true
+      "id": "ONScJoUONn4",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 14】とりあえず枠立て！時間変更あるかも！【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg?v=6b316a44",
+      "publishedAt": "2026-12-27T19:42:58Z",
+      "live": false
     },
     {
       "id": "YVnJK4EtmIM",
@@ -136,8 +127,8 @@
       "member": "ゆらぎゆら",
       "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
       "title": "【VCR STORY┆DAY 13】やすらぎメカニック！ヘリ出張行けるといいな♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/YVnJK4EtmIM/hqdefault.jpg?v=6b30be4f",
-      "publishedAt": "2026-12-27T10:19:18Z",
+      "thumb": "https://i.ytimg.com/vi/YVnJK4EtmIM/hqdefault.jpg",
+      "publishedAt": "2026-12-27T19:36:10Z",
       "live": false
     },
     {
@@ -146,9 +137,19 @@
       "member": "夕霧レイ",
       "channelTitle": "夕霧レイ / YugiriRay",
       "title": "【 #13 VCRSTORY 】行くぞ！キッザニア！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/6-PEDjXDAbw/hqdefault.jpg?v=6b30d527",
-      "publishedAt": "2026-12-27T09:16:50Z",
+      "thumb": "https://i.ytimg.com/vi/6-PEDjXDAbw/hqdefault.jpg",
+      "publishedAt": "2026-12-27T18:36:38Z",
       "live": false
+    },
+    {
+      "id": "CRc271Yj44I",
+      "memberId": "mahoro",
+      "member": "鹿乃まほろ",
+      "channelTitle": "鹿乃まほろ / Kano Mahoro",
+      "title": "【雑談】今年最後の日曜日らしい～早すぎない( ˙▿˙ )？【鹿乃まほろ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/CRc271Yj44I/hqdefault.jpg",
+      "publishedAt": "2026-12-27T14:31:02Z",
+      "live": true
     },
     {
       "id": "3IajoPj7UU4",
@@ -409,36 +410,7 @@
       "thumb": "https://i.ytimg.com/vi/RCqhURuhnIk/hqdefault.jpg",
       "publishedAt": "2026-12-25T09:00:23Z",
       "live": false
-    },
-    {
-      "id": "IjUVxjmwp9g",
-      "memberId": "konomi",
-      "member": "甘狼このみ",
-      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
-      "title": "クリスマスなので・・・ケーキをつくるぞ～～～！！！🍰",
-      "thumb": "https://i.ytimg.com/vi/IjUVxjmwp9g/hqdefault.jpg",
-      "publishedAt": "2026-12-25T07:22:41Z",
-      "live": false
     }
   ],
-  "live": [
-    {
-      "id": "6-PEDjXDAbw",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "title": "【 #13 VCRSTORY 】行くぞ！キッザニア！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/6-PEDjXDAbw/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-27T09:16:50Z",
-      "status": "live"
-    },
-    {
-      "id": "YVnJK4EtmIM",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 13】やすらぎメカニック！ヘリ出張行けるといいな♪【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/YVnJK4EtmIM/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-27T10:19:18Z",
-      "status": "live"
-    }
-  ]
+  "live": []
 }
