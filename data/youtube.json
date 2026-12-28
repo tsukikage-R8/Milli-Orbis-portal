@@ -1,13 +1,40 @@
 {
-  "updatedAt": "2026-12-28T03:36:33.974Z",
+  "updatedAt": "2026-12-28T12:35:33.314Z",
   "streams": [
     {
       "id": "ONScJoUONn4",
       "memberId": "yura",
       "member": "ゆらぎゆら",
-      "title": "【VCR STORY┆DAY 14】とりあえず枠立て！時間変更あるかも！【ゆらぎゆら/ミリプロ】",
+      "title": "【VCR STORY┆DAY 14】今日も仕事！🔧【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg",
-      "scheduledStartTime": "2026-12-28T09:00:00Z",
+      "scheduledStartTime": "2026-12-28T09:13:33Z",
+      "status": "live"
+    },
+    {
+      "id": "tQR_JlaOwPk",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/tQR_JlaOwPk/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-28T10:57:16Z",
+      "status": "live"
+    },
+    {
+      "id": "fJEnMlVvjZc",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "title": "〖 Midnight Rest Stop | 深夜ドライブイン 〗年末だしドライブいかね❓〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/fJEnMlVvjZc/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-28T12:02:09Z",
+      "status": "live"
+    },
+    {
+      "id": "jgs4vq6KUVA",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "title": "【VCR STORY ￤ 8日目】絶対に仕事を納めてINしたい日。【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/jgs4vq6KUVA/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-28T15:00:00Z",
       "status": "upcoming"
     },
     {
@@ -112,13 +139,53 @@
   ],
   "videos": [
     {
+      "id": "fJEnMlVvjZc",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 Midnight Rest Stop | 深夜ドライブイン 〗年末だしドライブいかね❓〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/fJEnMlVvjZc/hqdefault.jpg?v=6b32329f",
+      "publishedAt": "2026-12-28T12:02:09Z",
+      "live": true
+    },
+    {
+      "id": "tQR_JlaOwPk",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/tQR_JlaOwPk/hqdefault.jpg?v=6b324002",
+      "publishedAt": "2026-12-28T10:57:16Z",
+      "live": false
+    },
+    {
+      "id": "jgs4vq6KUVA",
+      "memberId": "konomi",
+      "member": "甘狼このみ",
+      "channelTitle": "甘狼このみ / AmakamiKonomi🐺🍫",
+      "title": "【VCR STORY ￤ 8日目】絶対に仕事を納めてINしたい日。【#あまかみらいぶ】",
+      "thumb": "https://i.ytimg.com/vi/jgs4vq6KUVA/hqdefault.jpg?v=6b323d62",
+      "publishedAt": "2026-12-28T10:43:43Z",
+      "live": false
+    },
+    {
       "id": "ONScJoUONn4",
       "memberId": "yura",
       "member": "ゆらぎゆら",
       "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 14】とりあえず枠立て！時間変更あるかも！【ゆらぎゆら/ミリプロ】",
+      "title": "【VCR STORY┆DAY 14】今日も仕事！🔧【ゆらぎゆら/ミリプロ】",
       "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg?v=6b316a44",
-      "publishedAt": "2026-12-27T19:42:58Z",
+      "publishedAt": "2026-12-28T09:13:33Z",
+      "live": false
+    },
+    {
+      "id": "UqepjoXzFsM",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】見た色を信じたら即アウト！？【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/UqepjoXzFsM/hqdefault.jpg",
+      "publishedAt": "2026-12-28T09:00:00Z",
       "live": false
     },
     {
@@ -370,47 +437,35 @@
       "thumb": "https://i.ytimg.com/vi/jNeozCn4o_o/hqdefault.jpg",
       "publishedAt": "2026-12-25T12:00:09Z",
       "live": false
-    },
-    {
-      "id": "lYqiPQ6dSrk",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "W/X/Y / 夕霧レイ(cover)",
-      "thumb": "https://i.ytimg.com/vi/lYqiPQ6dSrk/hqdefault.jpg",
-      "publishedAt": "2026-12-25T11:30:11Z",
-      "live": false
-    },
-    {
-      "id": "DVX-Qc1jp-A",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【重大告知アリ】聖なる夜にかわいいサンタが大集合！🎁わくわくクリスマスプレゼント交換会！",
-      "thumb": "https://i.ytimg.com/vi/DVX-Qc1jp-A/hqdefault.jpg",
-      "publishedAt": "2026-12-25T11:25:15Z",
-      "live": false
-    },
-    {
-      "id": "roM7m61xk98",
-      "memberId": "raco",
-      "member": "音ノ瀬らこ",
-      "channelTitle": "音ノ瀬らこ / Otonose Raco",
-      "title": "『ロミオとシンデレラ』4人で歌ってみた【音ノ瀬らこ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/roM7m61xk98/hqdefault.jpg",
-      "publishedAt": "2026-12-25T09:00:35Z",
-      "live": false
-    },
-    {
-      "id": "RCqhURuhnIk",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラ】掘って逃げ切れ！採掘鬼ごっこ！【#ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/RCqhURuhnIk/hqdefault.jpg",
-      "publishedAt": "2026-12-25T09:00:23Z",
-      "live": false
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "ONScJoUONn4",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆DAY 14】今日も仕事！🔧【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/ONScJoUONn4/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-28T09:13:33Z",
+      "status": "live"
+    },
+    {
+      "id": "tQR_JlaOwPk",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/tQR_JlaOwPk/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-28T10:57:16Z",
+      "status": "live"
+    },
+    {
+      "id": "fJEnMlVvjZc",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "title": "〖 Midnight Rest Stop | 深夜ドライブイン 〗年末だしドライブいかね❓〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/fJEnMlVvjZc/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-28T12:02:09Z",
+      "status": "live"
+    }
+  ]
 }
