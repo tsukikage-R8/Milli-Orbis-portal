@@ -602,14 +602,14 @@ window.KARAOKE_SHAZAM = {
   },
   "TLNp-TOBy7U": {
     "status": "error",
-    "attempts": 2,
-    "attemptedAt": "2026-12-28T00:37:55.637648+00:00",
+    "attempts": 3,
+    "attemptedAt": "2026-12-28T04:38:27.292765+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "lDqoVxt0ZTA": {
-    "status": "error",
-    "attempts": 4,
-    "attemptedAt": "2026-12-28T00:37:46.992722+00:00",
+    "status": "skip",
+    "attempts": 5,
+    "attemptedAt": "2026-12-28T04:38:18.526438+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "AInQgd85za4": {
@@ -727,9 +727,9 @@ window.KARAOKE_SHAZAM = {
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "GOvm2sFV-_Q": {
-    "status": "skip",
-    "attempts": 5,
-    "attemptedAt": "2026-12-21T03:52:41.380747+00:00",
+    "status": "error",
+    "attempts": 1,
+    "attemptedAt": "2026-12-28T04:38:09.439618+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "UPW697-HqGw": {
