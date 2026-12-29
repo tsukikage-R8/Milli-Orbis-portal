@@ -6,10 +6,7 @@ window.KARAOKE = [
     "publishedAt": "2026-12-29",
     "title": "【 歌枠 】一旦やすらぎの歌枠【 #ゆらのやすらぎ 】",
     "duration": 5364,
-    "songs": [],
-    "en": {
-      "title": "[Song frame] Once the song frame of Yasuragi [#YuranoYasuragi]"
-    }
+    "songs": []
   },
   {
     "id": "sQy-OixJy5Q",
