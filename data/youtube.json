@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-30T00:58:55.077Z",
+  "updatedAt": "2026-12-30T11:23:06.540Z",
   "streams": [
+    {
+      "id": "0xP8n4xLl44",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆最終日】メカニックで始まり、メカニックで終わる。忍。【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/0xP8n4xLl44/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-30T08:44:41Z",
+      "status": "live",
+      "en": {
+        "title": "[VCR STORY┆Final day] Starts with a mechanic and ends with a mechanic. Shinobi. [Yuragiyura/Millipro]"
+      }
+    },
+    {
+      "id": "ob-Qz-3q_gM",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #16 VCRSTORY 】神をも喰らう。⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/ob-Qz-3q_gM/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-30T09:04:20Z",
+      "status": "live",
+      "en": {
+        "title": "[#16 VCRSTORY] Even the gods are eaten. ⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
+      "id": "1UPN9wVFLTg",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "title": "【 #VCRSTORY🌈最終日 】みんなで作り上げるストーリー！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/1UPN9wVFLTg/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-30T10:09:36Z",
+      "status": "live",
+      "en": {
+        "title": "[#VCRSTORY🌈Final day] A story created by everyone! [Rainbow deep °nufu/Millipro]"
+      }
+    },
+    {
+      "id": "wOVUKkzbA0U",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "title": "〖 歌枠 〗2026年もありがとうスペシャル〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/wOVUKkzbA0U/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-30T12:00:00Z",
+      "status": "upcoming",
+      "en": {
+        "title": "〖 Song frame 〗Thank you for 2026 special〖 Nemugumo Tsukuri / Millipro〗"
+      }
+    },
     {
       "id": "8F-C9ivtBnE",
       "memberId": "koma",
@@ -124,6 +172,71 @@
   ],
   "videos": [
     {
+      "id": "1UPN9wVFLTg",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "channelTitle": "虹深°ぬふ / Nijipuka Nuhu",
+      "title": "【 #VCRSTORY🌈最終日 】みんなで作り上げるストーリー！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/1UPN9wVFLTg/hqdefault.jpg?v=6b34d76e",
+      "publishedAt": "2026-12-30T10:09:36Z",
+      "live": false,
+      "en": {
+        "title": "[#VCRSTORY🌈Final day] A story created by everyone! [Rainbow deep °nufu/Millipro]"
+      }
+    },
+    {
+      "id": "ob-Qz-3q_gM",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "channelTitle": "夕霧レイ / YugiriRay",
+      "title": "【 #16 VCRSTORY 】神をも喰らう。⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/ob-Qz-3q_gM/hqdefault.jpg?v=6b34c7e3",
+      "publishedAt": "2026-12-30T09:04:20Z",
+      "live": false,
+      "en": {
+        "title": "[#16 VCRSTORY] Even the gods are eaten. ⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
+      "id": "Xhr4Om3tVqs",
+      "memberId": "official",
+      "member": "ミリプロ公式",
+      "channelTitle": "ミリプロ - MillionProduction -",
+      "title": "【マイクラ】掘って隠れて逃げまくれ！白熱の採掘鬼ごっこ！【#ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/Xhr4Om3tVqs/hqdefault.jpg",
+      "publishedAt": "2026-12-30T09:00:15Z",
+      "live": false,
+      "en": {
+        "title": "[Minecraft] Dig, hide, and run away! A heated game of mining tag! [#MilliPro]"
+      }
+    },
+    {
+      "id": "0xP8n4xLl44",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆最終日】メカニックで始まり、メカニックで終わる。忍。【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/0xP8n4xLl44/hqdefault.jpg?v=6b349a66",
+      "publishedAt": "2026-12-30T08:44:41Z",
+      "live": false,
+      "en": {
+        "title": "[VCR STORY┆Final day] Starts with a mechanic and ends with a mechanic. Shinobi. [Yuragiyura/Millipro]"
+      }
+    },
+    {
+      "id": "wOVUKkzbA0U",
+      "memberId": "tsukuri",
+      "member": "眠雲ツクリ",
+      "channelTitle": "眠雲ツクリ / NemukumoTsukuri",
+      "title": "〖 歌枠 〗2026年もありがとうスペシャル〖 眠雲ツクリ / ミリプロ 〗",
+      "thumb": "https://i.ytimg.com/vi/wOVUKkzbA0U/hqdefault.jpg?v=6b34b698",
+      "publishedAt": "2026-12-30T07:45:25Z",
+      "live": false,
+      "en": {
+        "title": "〖 Song frame 〗Thank you for 2026 special〖 Nemugumo Tsukuri / Millipro〗"
+      }
+    },
+    {
       "id": "0t4dfWMfPbI",
       "memberId": "yura",
       "member": "ゆらぎゆら",
@@ -159,7 +272,7 @@
       "publishedAt": "2026-12-29T18:26:17Z",
       "live": false,
       "en": {
-        "title": "[#15 VCRSTORY] Premonition of the arrival of the phantom thief⟡.· [Rei Yugiri/MilliPro]"
+        "title": "[#15 VCRSTORY] Premonition of the arrival of the phantom thief⟡. · [Rei Yugiri/MilliPro]"
       }
     },
     {
@@ -224,7 +337,7 @@
       "publishedAt": "2026-12-29T08:30:19Z",
       "live": false,
       "en": {
-        "title": "[Chorus] I tried singing with everyone⟡.· [Rei Yugiri/MilliPro]"
+        "title": "[Chorus] I tried singing with everyone⟡.·[Rei Yugiri/MilliPro]"
       }
     },
     {
@@ -371,32 +484,6 @@
       }
     },
     {
-      "id": "Eh8sPh5o0p0",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆DAY 12】今日もメカニックに身を捧げる🔧【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/Eh8sPh5o0p0/hqdefault.jpg",
-      "publishedAt": "2026-12-26T20:36:00Z",
-      "live": false,
-      "en": {
-        "title": "[VCR STORY┆DAY 12] Today I dedicate myself to mechanics 🔧 [Yuragi Yura/MilliPro]"
-      }
-    },
-    {
-      "id": "v5JLLk4JIoo",
-      "memberId": "rei",
-      "member": "夕霧レイ",
-      "channelTitle": "夕霧レイ / YugiriRay",
-      "title": "【 #12 VCRSTORY 】貨物リベンジ！⟡.· 【 夕霧レイ/ミリプロ 】",
-      "thumb": "https://i.ytimg.com/vi/v5JLLk4JIoo/hqdefault.jpg",
-      "publishedAt": "2026-12-26T18:23:34Z",
-      "live": false,
-      "en": {
-        "title": "[#12 VCRSTORY] Cargo Revenge! ⟡.· [Rei Yugiri/MilliPro]"
-      }
-    },
-    {
       "id": "Fh9Fo6zzI-A",
       "memberId": "tsukuri",
       "member": "眠雲ツクリ",
@@ -449,19 +536,6 @@
       }
     },
     {
-      "id": "UlHJKirs2QQ",
-      "memberId": "official",
-      "member": "ミリプロ公式",
-      "channelTitle": "ミリプロ - MillionProduction -",
-      "title": "【マイクラリレー2026】極寒の世界で合流できるまで終われません！氷点下の世界が過酷すぎたｗｗｗ",
-      "thumb": "https://i.ytimg.com/vi/UlHJKirs2QQ/hqdefault.jpg",
-      "publishedAt": "2026-12-26T08:00:06Z",
-      "live": false,
-      "en": {
-        "title": "[Minecraft Relay 2026] It won't end until we can meet up in the frigid world! The sub-zero world was too harsh lol"
-      }
-    },
-    {
       "id": "ulPey7oOG30",
       "memberId": "nuhu",
       "member": "虹深°ぬふ",
@@ -486,33 +560,44 @@
       "en": {
         "title": "Hey, I made a cake, so let's eat it together."
       }
-    },
-    {
-      "id": "FVdl3k6fFPA",
-      "memberId": "nono",
-      "member": "音ノ乃のの",
-      "channelTitle": "音ノ乃のの / NononoNono",
-      "title": "【📢お知らせ】音ノ乃のの「オンライン1on1トークイベント」開催決定！",
-      "thumb": "https://i.ytimg.com/vi/FVdl3k6fFPA/hqdefault.jpg?v=6b2e8071",
-      "publishedAt": "2026-12-25T14:40:47Z",
-      "live": false,
-      "en": {
-        "title": "[📢Notice] Otonono's \"Online 1on1 Talk Event\" will be held!"
-      }
-    },
-    {
-      "id": "SEB-_zfTnvc",
-      "memberId": "liz",
-      "member": "雨夜リズ",
-      "channelTitle": "雨夜リズ / Amayo Liz",
-      "title": "【サンリオ パーティランド】クリスマスはこまつくりーずでげーむでしょ【眠雲ツクリ/小廻こま/雨夜リズ/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/SEB-_zfTnvc/hqdefault.jpg",
-      "publishedAt": "2026-12-25T14:33:16Z",
-      "live": false,
-      "en": {
-        "title": "[Sanrio Partyland] Christmas is a top-notch cream game, right? [Nemugumo Tsukuri/Komawari Koma/Ameya Liz/Millipro]"
-      }
     }
   ],
-  "live": []
+  "live": [
+    {
+      "id": "0xP8n4xLl44",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "title": "【VCR STORY┆最終日】メカニックで始まり、メカニックで終わる。忍。【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/0xP8n4xLl44/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-30T08:44:41Z",
+      "status": "live",
+      "en": {
+        "title": "[VCR STORY┆Final day] Starts with a mechanic and ends with a mechanic. Shinobi. [Yuragiyura/Millipro]"
+      }
+    },
+    {
+      "id": "ob-Qz-3q_gM",
+      "memberId": "rei",
+      "member": "夕霧レイ",
+      "title": "【 #16 VCRSTORY 】神をも喰らう。⟡.· 【 夕霧レイ/ミリプロ 】",
+      "thumb": "https://i.ytimg.com/vi/ob-Qz-3q_gM/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-30T09:04:20Z",
+      "status": "live",
+      "en": {
+        "title": "[#16 VCRSTORY] Even the gods are eaten. ⟡.· [Rei Yugiri/MilliPro]"
+      }
+    },
+    {
+      "id": "1UPN9wVFLTg",
+      "memberId": "nuhu",
+      "member": "虹深°ぬふ",
+      "title": "【 #VCRSTORY🌈最終日 】みんなで作り上げるストーリー！【虹深°ぬふ/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/1UPN9wVFLTg/hqdefault.jpg",
+      "scheduledStartTime": "2026-12-30T10:09:36Z",
+      "status": "live",
+      "en": {
+        "title": "[#VCRSTORY🌈Final day] A story created by everyone! [Rainbow deep °nufu/Millipro]"
+      }
+    }
+  ]
 }

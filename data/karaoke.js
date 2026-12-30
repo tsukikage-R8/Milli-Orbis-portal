@@ -1,6 +1,17 @@
 /* 自動生成: node scripts/fetch-karaoke.js（変更しないでください） */
 window.KARAOKE = [
   {
+    "id": "wOVUKkzbA0U",
+    "memberId": "tsukuri",
+    "publishedAt": "2026-12-30",
+    "title": "〖 歌枠 〗2026年もありがとうスペシャル〖 眠雲ツクリ / ミリプロ 〗",
+    "duration": 0,
+    "songs": [],
+    "en": {
+      "title": "〖 Song frame 〗Thank you for 2026 special〖 Nemugumo Tsukuri / Millipro〗"
+    }
+  },
+  {
     "id": "wcwXIGToN-o",
     "memberId": "yura",
     "publishedAt": "2026-12-29",
@@ -85,7 +96,7 @@ window.KARAOKE = [
     "duration": 8511,
     "songs": [],
     "en": {
-      "title": "[300,000 people endurance singing quota] Important announcement!! I will definitely welcome you!! 〖 Nemugumo Tsukuri / MilliPro 〗"
+      "title": "[300,000 people endurance singing quota] Important announcement!! I will definitely welcome you! 〖 Nemugumo Tsukuri / MilliPro 〗"
     }
   },
   {
@@ -631,7 +642,7 @@ window.KARAOKE = [
     "duration": 9408,
     "songs": [],
     "en": {
-      "title": "[Song Frame] We can finally stream!! ️ [Ameya Liz/MilliPro]"
+      "title": "[Song Frame] We can finally stream!! ️ [Ameya Liz/Millipro]"
     }
   },
   {
@@ -774,7 +785,7 @@ window.KARAOKE = [
     "duration": 8143,
     "songs": [],
     "en": {
-      "title": "[Song Frame] Last distribution before moving!! ️ [Ameya Liz/MilliPro]"
+      "title": "[Song Frame] Last distribution before moving!! ️ [Ameya Liz/Millipro]"
     }
   },
   {
@@ -785,7 +796,7 @@ window.KARAOKE = [
     "duration": 10046,
     "songs": [],
     "en": {
-      "title": "【 30万人耐久⁉ 】あと930人いけるのか！ ? ※達成したら告知あり【 #ゆらのやすらぎ 】"
+      "title": "[Endurance for 300,000 people!?] Can we hold 930 more people? ? *An announcement will be made when achieved [#YuranoYasuragi]"
     }
   },
   {
@@ -818,7 +829,7 @@ window.KARAOKE = [
     "duration": 10520,
     "songs": [],
     "en": {
-      "title": "[Song frame] Endurance for 150,000 people!がんばる ⟡.· 【 夕霧レイ/ミリプロ 】"
+      "title": "[Song frame] Endurance for 150,000 people! I'll do my best ⟡.· [Rei Yugiri/MilliPro]"
     }
   },
   {
@@ -906,7 +917,7 @@ window.KARAOKE = [
     "duration": 10617,
     "songs": [],
     "en": {
-      "title": "【歌枠】２３万人ありがとうそして高評価２３００耐久歌枠やるぞ！ [Ameya Liz/MilliPro]"
+      "title": "[Song Frame] Thank you for the 230,000 people and we will do the highly rated 2300 Endurance Singing Frame! [Ameya Liz/MilliPro]"
     }
   },
   {
@@ -1016,7 +1027,7 @@ window.KARAOKE = [
     "duration": 8282,
     "songs": [],
     "en": {
-      "title": "[Song frame] Singing party to enjoy autumn in 3D at home [Nemugumo Tsukuri / Millipro]"
+      "title": "〖 Song frame 〗 Singing party to enjoy autumn in 3D at home 〖 Nemugumo Tsukuri / Millipro 〗"
     }
   },
   {
@@ -1027,7 +1038,7 @@ window.KARAOKE = [
     "duration": 7184,
     "songs": [],
     "en": {
-      "title": "[Song frame] It seems like there will be a premiere release [Rako Otonose / MilliPro]"
+      "title": "[Song frame] Looks like there will be a premiere release [Rako Otonose / MilliPro]"
     }
   },
   {
@@ -1071,7 +1082,7 @@ window.KARAOKE = [
     "duration": 6892,
     "songs": [],
     "en": {
-      "title": "[Song frame] Super hot announcement! Sing Nyo ⟡.· [Rei Yugiri/MilliPro]"
+      "title": "[Song frame] Super hot announcement! Singing ⟡.· [Rei Yugiri/MilliPro]"
     }
   },
   {
@@ -1170,7 +1181,7 @@ window.KARAOKE = [
     "duration": 3559,
     "songs": [],
     "en": {
-      "title": "[Song frame] Announcement! Vaundy縛り歌枠！ ┊︎#Otononono#Nononoya"
+      "title": "[Song frame] Announcement! Vaundy bound song frame! ┊︎#Otononono#Nononoya"
     }
   },
   {
@@ -1181,7 +1192,7 @@ window.KARAOKE = [
     "duration": 7180,
     "songs": [],
     "en": {
-      "title": "[Birthday song slot] Important announcement!初出し＋コーラスマシマシ最強セトリをお届け〖 眠雲ツクリ / ミリプロ 〗"
+      "title": "[Birthday song slot] Important announcement! Delivering the strongest set of first appearance + chorus improvement〖 Negumo Tsukuri / Millipro〗"
     }
   },
   {
@@ -1247,7 +1258,7 @@ window.KARAOKE = [
     "duration": 16169,
     "songs": [],
     "en": {
-      "title": "【歌枠】高評価7000耐久！達成したら告知！ [Rako Otonose/MilliPro]"
+      "title": "[Song frame] Highly rated 7000 durability! Let me know when you achieve it! [Rako Otonose/MilliPro]"
     }
   },
   {
@@ -1258,7 +1269,7 @@ window.KARAOKE = [
     "duration": 23347,
     "songs": [],
     "en": {
-      "title": "【85万人耐久歌枠】達成したら、とってもうれしい告知があります！ ! ! !"
+      "title": "Once we reach the [850,000-person endurance singing limit], we will have a very exciting announcement! ! ! !"
     }
   },
   {
@@ -1269,7 +1280,7 @@ window.KARAOKE = [
     "duration": 12835,
     "songs": [],
     "en": {
-      "title": "[Highly rated 5000 Endurance] I will continue singing until I reach 5000 likes! ! ! 🔥【歌枠 / KARAOKE / ゆらぎゆら】"
+      "title": "[Highly rated 5000 Endurance] I will continue singing until I reach 5000 likes! ! ! 🔥 [Song frame / KARAOKE / Yuragi Yura]"
     }
   },
   {
