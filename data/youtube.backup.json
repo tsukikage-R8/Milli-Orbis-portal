@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:47:15.135Z",
+  "updatedAt": "2026-12-31T00:42:19.075Z",
   "streams": [
     {
       "id": "8F-C9ivtBnE",
@@ -94,6 +94,16 @@
   ],
   "videos": [
     {
+      "id": "0xP8n4xLl44",
+      "memberId": "yura",
+      "member": "ゆらぎゆら",
+      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆最終日】メカニックで始まり、メカニックで終わる。忍。【ゆらぎゆら/ミリプロ】",
+      "thumb": "https://i.ytimg.com/vi/0xP8n4xLl44/hqdefault.jpg",
+      "publishedAt": "2026-12-30T19:03:44Z",
+      "live": false
+    },
+    {
       "id": "ob-Qz-3q_gM",
       "memberId": "rei",
       "member": "夕霧レイ",
@@ -101,16 +111,6 @@
       "title": "【 #16 VCRSTORY 】神をも喰らう。⟡.· 【 夕霧レイ/ミリプロ 】",
       "thumb": "https://i.ytimg.com/vi/ob-Qz-3q_gM/hqdefault.jpg",
       "publishedAt": "2026-12-30T18:41:01Z",
-      "live": false
-    },
-    {
-      "id": "0xP8n4xLl44",
-      "memberId": "yura",
-      "member": "ゆらぎゆら",
-      "channelTitle": "ゆらぎゆら / YuragiYura🌙🫧",
-      "title": "【VCR STORY┆最終日】メカニックで始まり、メカニックで終わる。忍。【ゆらぎゆら/ミリプロ】",
-      "thumb": "https://i.ytimg.com/vi/0xP8n4xLl44/hqdefault.jpg?v=6b349a66",
-      "publishedAt": "2026-12-30T18:37:41Z",
       "live": false
     },
     {
