@@ -668,8 +668,8 @@ window.KARAOKE_SHAZAM = {
   },
   "SKAINMFtxP0": {
     "status": "error",
-    "attempts": 1,
-    "attemptedAt": "2026-12-31T10:14:58.029173+00:00",
+    "attempts": 2,
+    "attemptedAt": "2026-12-31T12:43:13.286660+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "q3tEzgAzLso": {
@@ -740,8 +740,8 @@ window.KARAOKE_SHAZAM = {
   },
   "HGnJNqgW3X4": {
     "status": "error",
-    "attempts": 2,
-    "attemptedAt": "2026-12-31T10:14:48.941665+00:00",
+    "attempts": 3,
+    "attemptedAt": "2026-12-31T12:43:04.348190+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   },
   "QNy_nfvNDu8": {
@@ -772,6 +772,12 @@ window.KARAOKE_SHAZAM = {
     "status": "skip",
     "attempts": 5,
     "attemptedAt": "2026-12-31T10:14:39.985223+00:00",
+    "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
+  },
+  "tDWfnsltbrk": {
+    "status": "error",
+    "attempts": 1,
+    "attemptedAt": "2026-12-31T12:42:55.487396+00:00",
     "error": "ERROR: Piped でも取得できませんでした: https://pipedapi.kavin.rocks: HTTP Error 521: <none> / https://api.piped.private.coffee: HTTP Error 500: Internal Server Error / https://pipedapi.adminforge.de: HTTP Error 410: Gone / https://pipedapi.drgns.space: <urlopen error [Errno -2] Name or service not known> / http"
   }
 };
