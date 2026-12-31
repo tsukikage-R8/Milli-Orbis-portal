@@ -1,6 +1,6 @@
 /* 自動生成: node scripts/fetch-album-arts.js（変更しないでください） */
 window.SONG_MASTER = {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "songs": {
     "123": {
       "title": "1・2・3",
@@ -160,9 +160,9 @@ window.SONG_MASTER = {
     },
     "これから": {
       "title": "これから",
-      "artist": "コレサワ",
-      "album": "コレカラー",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b2/63/32/b26332ff-3199-e549-efa1-54f6996f9f54/CRCP-40522.jpg/600x600bb.jpg"
+      "artist": "乃木坂46",
+      "album": "ここにはないもの (Special Edition)",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cb/91/ae/cb91ae8f-24d7-16b6-374f-322a704cc5cb/4547366595635.jpg/600x600bb.jpg"
     },
     "狂乱heykids!!": {
       "title": "狂乱 Hey Kids!!",
@@ -1334,6 +1334,12 @@ window.SONG_MASTER = {
       "album": "HANA",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/16/2c/5b162ca7-fd06-103b-c8db-344b24fd2a80/4547366806434.jpg/600x600bb.jpg"
     },
+    "daybreakfrontlineacoustic.": {
+      "title": "馬と鹿 (I Love BGM Lab Piano Cover)",
+      "artist": "I LOVE BGM LAB",
+      "album": "白い息の青春ソング J-POPピアノ — 冬の思い出に寄り添う",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/ea/9a/ddea9af4-6453-247c-0b6e-793b6eee7e95/4550797594931_cover.png/600x600bb.jpg"
+    },
     "ドライフラワacoustic.": {
       "title": "ドライフラワー",
       "artist": "Uru",
@@ -1522,6 +1528,12 @@ window.SONG_MASTER = {
       "artist": "小室哲哉",
       "album": "Trust On Me -Theme of E.T.E- (feat. MARiA) - Single",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d6/db/f6/d6dbf678-2d9d-0d39-22a9-f2e60809f800/PCSP_04640_A.jpg/600x600bb.jpg"
+    },
+    "マスタピス.": {
+      "title": "stay with me",
+      "artist": "FOMARE",
+      "album": "stay with me - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/36/af/8136afa9-cf94-f4d5-8460-9510c8f6e99f/PA00077485_0_180113_jacket.jpg/600x600bb.jpg"
     },
     "僕が死のうと思ったのは.": {
       "title": "ブルーアンビエンス (feat. asmi)",
@@ -1758,10 +1770,10 @@ window.SONG_MASTER = {
       }
     },
     "メリュいました": {
-      "title": "人として",
+      "title": "突破口",
       "artist": "SUPER BEAVER",
-      "album": "27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2d/4a/7a/2d4a7a8c-9101-e1f7-9f93-e488f7bbd137/082705_J.jpg/600x600bb.jpg"
+      "album": "突破口 / 自慢になりたい - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5e/a6/f1/5ea6f10f-a8b4-d2ac-2a93-13afdb904358/4547366478778.jpg/600x600bb.jpg"
     },
     "放課後のプレアデスいました": {
       "title": "Stella-rium",
@@ -2289,19 +2301,13 @@ window.SONG_MASTER = {
       "title": "チルノのパーフェクトさんすう教室",
       "artist": "IOSYS",
       "album": "東方氷雪歌集",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/44/59/4d/44594dc2-1de8-42b1-ed03-dfa123da35bf/4580547310139.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Cirno's Perfect Math Classroom"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/44/59/4d/44594dc2-1de8-42b1-ed03-dfa123da35bf/4580547310139.jpg/600x600bb.jpg"
     },
     "男女": {
       "title": "男女",
       "artist": "太郎",
       "album": "男女 - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/07/0c/fb070cae-f75a-357b-9143-4e4a67606784/00600406613929.rgb.jpg/600x600bb.jpg",
-      "en": {
-        "title": "man and woman"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/07/0c/fb070cae-f75a-357b-9143-4e4a67606784/00600406613929.rgb.jpg/600x600bb.jpg"
     },
     "だから僕は音楽をやめた": {
       "title": "だから僕は音楽を辞めた",
@@ -2316,28 +2322,19 @@ window.SONG_MASTER = {
       "title": "マツケンサンバⅡ",
       "artist": "松平健",
       "album": "マツケン・サンバ Ⅱ",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/22/0a/79220a32-369b-50ab-11d6-8e5ae7a9f913/5021732647603.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Matsuken Samba II"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/22/0a/79220a32-369b-50ab-11d6-8e5ae7a9f913/5021732647603.jpg/600x600bb.jpg"
     },
     "俺さ東京さ行ぐだ": {
       "title": "俺ら東京さ行ぐだ",
       "artist": "吉幾三",
       "album": "吉幾三のおもちゃ箱 (~スペシャルエディション~)",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/03/d4/c003d464-8151-7040-1230-75aa7c5b9569/asset.jpg/600x600bb.jpg",
-      "en": {
-        "title": "We're going to Tokyo."
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/03/d4/c003d464-8151-7040-1230-75aa7c5b9569/asset.jpg/600x600bb.jpg"
     },
     "ようこそジャパリパクへ": {
       "title": "ようこそジャパリパークへ",
       "artist": "どうぶつビスケッツ×PPP",
       "album": "ようこそジャパリパークへ ~こんぷりーとべすと~",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3f/f6/b6/3ff6b61e-319a-50e2-98b5-6424468afe4e/VIZL-1599.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Welcome to Japari Park"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3f/f6/b6/3ff6b61e-319a-50e2-98b5-6424468afe4e/VIZL-1599.jpg/600x600bb.jpg"
     },
     "さよならまたいつか!": {
       "title": "さよーならまたいつか!- Sayonara",
@@ -2349,10 +2346,7 @@ window.SONG_MASTER = {
       "title": "ゴーゴー幽霊船",
       "artist": "米津玄師",
       "album": "diorama",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/60/bf/34/60bf34af-a381-79f9-936a-2ac7d64013db/4571192983229.jpg/600x600bb.jpg",
-      "en": {
-        "title": "gogo ghost ship"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/60/bf/34/60bf34af-a381-79f9-936a-2ac7d64013db/4571192983229.jpg/600x600bb.jpg"
     },
     "butter-fly": {
       "title": "Butter-Fly",
@@ -2364,37 +2358,25 @@ window.SONG_MASTER = {
       "title": "生きてこそ",
       "artist": "Kiroro",
       "album": "キロロのいちばんイイ歌あつめました",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/4e/23/ea/mzi.txvabzhq.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Only if you live"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/4e/23/ea/mzi.txvabzhq.jpg/600x600bb.jpg"
     },
     "ひとりごつ": {
       "title": "ひとりごつ",
       "artist": "ハチワレ(CV:田中 誠人)",
       "album": "ひとりごつ - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f7/ab/59/f7ab59d9-760c-f1a5-ffe2-d285b93dcdba/PA00100543_0_150490_jacket.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Soliloquy"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f7/ab/59/f7ab59d9-760c-f1a5-ffe2-d285b93dcdba/PA00100543_0_150490_jacket.jpg/600x600bb.jpg"
     },
     "難聴系男子が倒せない": {
       "title": "難聴系男子が倒せない (feat. 鏡音リン)",
       "artist": "ラマーズP",
       "album": "きがぬけそうなあるばむ。",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/cf/da/41cfdabc-b8e7-1aad-f796-a89ad2f1657e/4511820-94051.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Hearing-impaired boys can't be defeated (feat. Kagamine Rin)"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/cf/da/41cfdabc-b8e7-1aad-f796-a89ad2f1657e/4511820-94051.jpg/600x600bb.jpg"
     },
     "右に曲ガル": {
       "title": "右に曲ガール",
       "artist": "はるふり",
       "album": "EXIT TUNES PRESENTS UTAUMiRAi",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/26/96/e2/2696e2f2-da89-c5e8-fdd5-2122292ff669/QWCE_00661.jpg/600x600bb.jpg",
-      "en": {
-        "title": "song girl on the right"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/26/96/e2/2696e2f2-da89-c5e8-fdd5-2122292ff669/QWCE_00661.jpg/600x600bb.jpg"
     },
     "レモン": {
       "title": "Décolleté",
@@ -2406,46 +2388,31 @@ window.SONG_MASTER = {
       "title": "小さな恋のうた",
       "artist": "MONGOL800",
       "album": "MESSAGE",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3b/85/623b858b-d88f-2c04-cb5d-4923e1d64190/mzi.beiflkay.tif/600x600bb.jpg",
-      "en": {
-        "title": "a small love song"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3b/85/623b858b-d88f-2c04-cb5d-4923e1d64190/mzi.beiflkay.tif/600x600bb.jpg"
     },
     "十面相": {
       "title": "十面相",
       "artist": "Y.M",
       "album": "EXIT TUNES PRESENTS THE BEST OF GUMI from Megpoid",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/94/fd/43/94fd4362-eb5e-26b4-68ee-b58a9d64a10b/QWCE_00428_itunes.png/600x600bb.jpg",
-      "en": {
-        "title": "ten faces"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/94/fd/43/94fd4362-eb5e-26b4-68ee-b58a9d64a10b/QWCE_00428_itunes.png/600x600bb.jpg"
     },
     "パンダヒロ": {
       "title": "パンダヒーロー",
       "artist": "ハチ",
       "album": "OFFICIAL ORANGE",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/fe/3f/43/fe3f43b1-02d2-5549-c614-e4322aa5a089/dj.lhooxknc.jpg/600x600bb.jpg",
-      "en": {
-        "title": "panda hero"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/fe/3f/43/fe3f43b1-02d2-5549-c614-e4322aa5a089/dj.lhooxknc.jpg/600x600bb.jpg"
     },
     "食虫植物": {
       "title": "食虫植物",
       "artist": "理芽",
       "album": "NEW ROMANCER",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/45/26/cc/4526cca0-bd74-5358-eb99-adbd1ef11dfa/ANTCD-46477.jpg/600x600bb.jpg",
-      "en": {
-        "title": "carnivorous plants"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/45/26/cc/4526cca0-bd74-5358-eb99-adbd1ef11dfa/ANTCD-46477.jpg/600x600bb.jpg"
     },
     "貴方の恋人になりたい": {
       "title": "貴方の恋人になりたい",
       "artist": "チョーキューメイ",
       "album": "するどいささくれ",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d9/28/cf/d928cf55-2130-2606-431c-fc286b7d84bc/196922051784_Cover.jpg/600x600bb.jpg",
-      "en": {
-        "title": "I want to be your lover"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d9/28/cf/d928cf55-2130-2606-431c-fc286b7d84bc/196922051784_Cover.jpg/600x600bb.jpg"
     },
     "napori": {
       "title": "napori",
@@ -2457,10 +2424,7 @@ window.SONG_MASTER = {
       "title": "かいしんのいちげき!",
       "artist": "天月-あまつき-",
       "album": "それはきっと恋でした。",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f8/c1/c9/f8c1c960-9b2e-1227-fed3-dcf5df46ed48/KICS-3731-1400.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Kaishin no Ichigeki!"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f8/c1/c9/f8c1c960-9b2e-1227-fed3-dcf5df46ed48/KICS-3731-1400.jpg/600x600bb.jpg"
     },
     "start": {
       "title": "StaRt",
@@ -2574,10 +2538,7 @@ window.SONG_MASTER = {
       "title": "電脳神楽ミコビート",
       "artist": "さくらみこ",
       "album": "Blooming Cinderella",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/79/92/df79927f-1fa6-935c-3fc0-6cfdfaca9612/4580883404769_art.png/600x600bb.jpg",
-      "en": {
-        "title": "Cyber Kagura Miko Beat"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/79/92/df79927f-1fa6-935c-3fc0-6cfdfaca9612/4580883404769_art.png/600x600bb.jpg"
     },
     "告知": {
       "title": "蛾 feat. ハシシ",
@@ -2601,42 +2562,33 @@ window.SONG_MASTER = {
       "title": "セプテンバーさん",
       "artist": "Aimer",
       "album": "蝶々結び - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/62/8e/a7/628ea70a-4680-2579-b0a9-d6fd3c73a5e9/jacket_SECL01969B00Z_550.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Mr. September"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/62/8e/a7/628ea70a-4680-2579-b0a9-d6fd3c73a5e9/jacket_SECL01969B00Z_550.jpg/600x600bb.jpg"
     },
     "千本桜": {
       "title": "千本桜",
       "artist": "Ado",
       "album": "千本桜 - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/21/9e/72219e69-8be3-b67e-f357-1e60a552a7ab/21UM1IM44484.rgb.jpg/600x600bb.jpg",
-      "en": {
-        "title": "Senbonzakura"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/21/9e/72219e69-8be3-b67e-f357-1e60a552a7ab/21UM1IM44484.rgb.jpg/600x600bb.jpg"
     },
     "お披露目1": {
       "title": "お披露目",
       "artist": "末廣健一郎",
       "album": "シャドーハウス Original Soundtrack",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/ab/32/d8ab329d-c809-7049-853f-58a77d7c9bdb/4534530132062.jpg/600x600bb.jpg",
-      "en": {
-        "title": "unveiling"
-      }
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/ab/32/d8ab329d-c809-7049-853f-58a77d7c9bdb/4534530132062.jpg/600x600bb.jpg"
     },
     "お披露目2": {
-      "title": "マリーゴールド",
-      "artist": "あいみょん",
-      "album": "瞬間的シックスセンス",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3c/3b/f6/3c3bf6e8-1947-347e-f6f0-c857ca4c026f/190295490089.jpg/600x600bb.jpg"
+      "title": "虹",
+      "artist": "菅田 将暉",
+      "album": "虹 - Single",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/b0/3e/2eb03e07-08bf-df9e-2815-1b88f8146e79/4547366482928.jpg/600x600bb.jpg"
     },
     "お披露目3": {
-      "title": "PLAY THAT feat. 登坂広臣,Crystal Kay,CRAZYBOY",
-      "artist": "PKCZ(R)",
-      "album": "PLAY THAT feat. 登坂広臣,Crystal Kay,CRAZYBOY - Single",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f2/57/3a/f2573a22-4f06-2e0d-5c0d-eeea0f7e1a96/ANTCD-22188.jpg/600x600bb.jpg",
+      "title": "高嶺の花子さん",
+      "artist": "back number",
+      "album": "アンコール",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/4c/e7/f64ce745-cb2a-c64c-2a18-6089665897ac/00602577303777.rgb.jpg/600x600bb.jpg",
       "en": {
-        "title": "PLAY THAT feat. Hiroomi Tosaka, Crystal Kay, CRAZYBOY"
+        "title": "Hanako from Takamine"
       }
     },
     "クリエイタ様ご紹介": {
